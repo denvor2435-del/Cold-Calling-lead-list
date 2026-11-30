@@ -251,5 +251,55 @@
    "Westerham, Kent",
    "Wimbledon, London"
   ]
+ },
+ {
+  "api_requests": 60,
+  "date": "2026-11-30",
+  "leads": 98,
+  "search_areas_done": [
+   "Ashford, Kent",
+   "Chelsea, London",
+   "Chiswick, London",
+   "Clapham, London",
+   "Ealing, London",
+   "Fulham, London",
+   "Hampstead, London",
+   "Highgate, London",
+   "Islington, London",
+   "Muswell Hill, London",
+   "Putney, London",
+   "Romsey, Hampshire",
+   "Southampton, Hampshire"
+  ]
+ },
+ {
+  "api_requests": 45,
+  "date": "2026-11-30",
+  "leads": 152,
+  "search_areas_done": [
+   "Ashford, Kent",
+   "Battersea, London",
+   "Blackheath, London",
+   "Chelsea, London",
+   "Chiswick, London",
+   "Clapham, London",
+   "Dulwich, London",
+   "Ealing, London",
+   "Enfield, London",
+   "Finchley, London",
+   "Fulham, London",
+   "Greenwich, London",
+   "Hampstead, London",
+   "Harrow, London",
+   "Highgate, London",
+   "Islington, London",
+   "Muswell Hill, London",
+   "Notting Hill, London",
+   "Putney, London",
+   "Romsey, Hampshire",
+   "Southampton, Hampshire",
+   "St Johns Wood, London",
+   "Wandsworth, London"
+  ]
  }
 ]

@@ -31,7 +31,7 @@ OFF_NICHE = re.compile(r"bathroom|tile|ceramic|stone|marble|quartz|granite|workt
                        r"extension|roofing|floor|carpet|curtain|blind|wardrobe|bedroom furniture|garden|"
                        r"outdoor|electrical|appliance|bed\b|sofa|carpent|interior design|handles|\btops\b|"
                        r"home improvement|contruction|conversion|contracts|neatsmith|tinkletorium", re.I)
-ALWAYS_OFF = re.compile(r"kitchen fitting|online kitchen|kitchenalia|kitchen extension|build my kitchen|outdoor kitchen|worktop|cake|builders|windows|kitchen appliances|\btrade\b|renovations? ltd|"
+ALWAYS_OFF = re.compile(r"cook shop|cook school|used kitchen|bbq|barbecue|kitchen door specialist|spray kitchen|kitchen fitting|online kitchen|kitchenalia|kitchen extension|build my kitchen|outdoor kitchen|worktop|cake|builders|windows|kitchen appliances|\btrade\b|renovations? ltd|"
                         r"iyer|wraps?\b|kitchen doors|huws gray|double glazing|"
                         r"igd building|house refurbishment|procook|equipment|makeover|revamp|kitchenfitter|"
                         r"commercial kitchen|catering|steelplan|architect|"

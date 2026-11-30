@@ -98,3 +98,24 @@ Petersfield, Hampshire
 Romsey, Hampshire
 Southampton, Hampshire
 Ashford, Kent
+# Region 5 (my ranking): affluent London areas
+Chelsea, London
+Fulham, London
+Putney, London
+Clapham, London
+Chiswick, London
+Ealing, London
+Hampstead, London
+Highgate, London
+Islington, London
+Muswell Hill, London
+Dulwich, London
+Blackheath, London
+Greenwich, London
+Harrow, London
+Enfield, London
+Wandsworth, London
+Battersea, London
+Notting Hill, London
+St Johns Wood, London
+Finchley, London
