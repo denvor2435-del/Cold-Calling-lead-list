@@ -119,3 +119,32 @@ Battersea, London
 Notting Hill, London
 St Johns Wood, London
 Finchley, London
+# Region 6 (my ranking): more of London + its edge
+Kensington, London
+Hammersmith, London
+Barnes, London
+Teddington, London
+Crouch End, London
+Stoke Newington, London
+Hackney, London
+Walthamstow, London
+Wanstead, London
+Woodford, London
+Chigwell, Essex
+Buckhurst Hill, Essex
+Beckenham, London
+Sutton, London
+Croydon, London
+Purley, London
+Bexleyheath, London
+Romford, London
+Hornchurch, London
+Kenton, London
+# Region 7 (my ranking): Essex/Suffolk + Kent coast
+Colchester, Essex
+Ipswich, Suffolk
+Folkestone, Kent
+Paddock Wood, Kent
+Rochester, Kent
+Southend-on-Sea, Essex
+Woodbridge, Suffolk

@@ -301,5 +301,84 @@
    "St Johns Wood, London",
    "Wandsworth, London"
   ]
+ },
+ {
+  "api_requests": 60,
+  "date": "2026-12-01",
+  "leads": 40,
+  "search_areas_done": [
+   "Barnes, London",
+   "Beckenham, London",
+   "Buckhurst Hill, Essex",
+   "Chigwell, Essex",
+   "Crouch End, London",
+   "Hackney, London",
+   "Hammersmith, London",
+   "Kensington, London",
+   "Stoke Newington, London",
+   "Teddington, London",
+   "Walthamstow, London",
+   "Wanstead, London",
+   "Woodford, London"
+  ]
+ },
+ {
+  "api_requests": 35,
+  "date": "2026-12-01",
+  "leads": 71,
+  "search_areas_done": [
+   "Barnes, London",
+   "Beckenham, London",
+   "Bexleyheath, London",
+   "Buckhurst Hill, Essex",
+   "Chigwell, Essex",
+   "Crouch End, London",
+   "Croydon, London",
+   "Hackney, London",
+   "Hammersmith, London",
+   "Hornchurch, London",
+   "Kensington, London",
+   "Kenton, London",
+   "Purley, London",
+   "Romford, London",
+   "Stoke Newington, London",
+   "Sutton, London",
+   "Teddington, London",
+   "Walthamstow, London",
+   "Wanstead, London",
+   "Woodford, London"
+  ]
+ },
+ {
+  "api_requests": 25,
+  "date": "2026-12-01",
+  "leads": 119,
+  "search_areas_done": [
+   "Barnes, London",
+   "Beckenham, London",
+   "Bexleyheath, London",
+   "Buckhurst Hill, Essex",
+   "Chigwell, Essex",
+   "Colchester, Essex",
+   "Crouch End, London",
+   "Croydon, London",
+   "Folkestone, Kent",
+   "Hackney, London",
+   "Hammersmith, London",
+   "Hornchurch, London",
+   "Ipswich, Suffolk",
+   "Kensington, London",
+   "Kenton, London",
+   "Paddock Wood, Kent",
+   "Purley, London",
+   "Rochester, Kent",
+   "Romford, London",
+   "Stoke Newington, London",
+   "Sutton, London",
+   "Teddington, London",
+   "Walthamstow, London",
+   "Wanstead, London",
+   "Woodford, London"
+  ]
  }
 ]
