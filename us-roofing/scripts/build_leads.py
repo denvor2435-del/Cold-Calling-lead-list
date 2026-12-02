@@ -164,10 +164,14 @@ def main():
     save("data/run_log.json", log)
     print(json.dumps(log[-1]))
 
-SIMPLE = [("Business name", 38), ("Owner name", 22), ("Phone", 16), ("Reviews", 9), ("BBB rating", 11), ("Area", 20)]
+def clean_url(u):
+    """Drop Google tracking tags (?utm_...) so the link is readable."""
+    return re.sub(r"[?&](utm_|UTM_)[^#]*$", "", u or "").rstrip("?&")
+
+SIMPLE = [("Business name", 38), ("Owner name", 22), ("Phone", 16), ("Reviews", 9), ("BBB rating", 11), ("Area", 20), ("Website", 40)]
 def sheet_rows(leads):
     return [[r["Company"], r.get("Owner / principal", ""), r["Phone"], int(r["Google reviews"] or 0),
-             r.get("BBB rating", ""), r["City"]] for r in sorted(leads, key=lambda r: (r["City"], r["Company"]))]
+             r.get("BBB rating", ""), r["City"], clean_url(r.get("Website", ""))] for r in sorted(leads, key=lambda r: (r["City"], r["Company"]))]
 
 def write_xlsx(path, leads, today):
     wb = Workbook(); ws = wb.active; ws.title = today
