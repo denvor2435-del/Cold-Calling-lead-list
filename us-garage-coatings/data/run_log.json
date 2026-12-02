@@ -1,0 +1,52 @@
+[
+ {
+  "api_requests": 150,
+  "date": "2026-12-02",
+  "new": 149,
+  "per_city": {
+   "Arlington, TX": 10,
+   "Austin, TX": 21,
+   "Dallas, TX": 25,
+   "Fort Worth, TX": 7,
+   "Frisco, TX": 4,
+   "Houston, TX": 25,
+   "Katy, TX": 9,
+   "McKinney, TX": 2,
+   "Plano, TX": 1,
+   "Round Rock, TX": 5,
+   "San Antonio, TX": 15,
+   "Sugar Land, TX": 11,
+   "The Woodlands, TX": 1
+  },
+  "reasons": {
+   "duplicate": 14,
+   "irrelevant": 168,
+   "kept": 149,
+   "no phone": 8,
+   "not US address": 2,
+   "plain concrete contractor": 12,
+   "skip": 32,
+   "under 15 reviews": 134
+  }
+ },
+ {
+  "api_requests": 45,
+  "date": "2026-12-02",
+  "new": 53,
+  "per_city": {
+   "Mesa, AZ": 8,
+   "Phoenix, AZ": 19,
+   "Scottsdale, AZ": 5,
+   "Tampa, FL": 21
+  },
+  "reasons": {
+   "duplicate": 9,
+   "irrelevant": 30,
+   "kept": 53,
+   "no coating/garage signal": 3,
+   "no phone": 1,
+   "skip": 13,
+   "under 15 reviews": 45
+  }
+ }
+]

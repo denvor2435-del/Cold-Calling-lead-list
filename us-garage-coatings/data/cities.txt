@@ -1,0 +1,31 @@
+# City order given by the user (2026-12-02)
+Dallas, TX
+Fort Worth, TX
+Plano, TX
+Frisco, TX
+McKinney, TX
+Arlington, TX
+Houston, TX
+Katy, TX
+Sugar Land, TX
+The Woodlands, TX
+Austin, TX
+Round Rock, TX
+San Antonio, TX
+Phoenix, AZ
+Scottsdale, AZ
+Mesa, AZ
+Tampa, FL
+Orlando, FL
+Jacksonville, FL
+Miami, FL
+Fort Myers, FL
+Atlanta, GA
+Charlotte, NC
+Raleigh, NC
+Nashville, TN
+Las Vegas, NV
+Charleston, SC
+Greenville, SC
+Oklahoma City, OK
+Tulsa, OK

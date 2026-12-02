@@ -1,0 +1,70 @@
+{
+ "Arlington, TX": {
+  "date": "2026-12-02",
+  "leads": 3
+ },
+ "Austin, TX": {
+  "date": "2026-12-02",
+  "leads": 17
+ },
+ "Dallas, TX": {
+  "date": "2026-12-02",
+  "leads": 21
+ },
+ "Fort Worth, TX": {
+  "date": "2026-12-02",
+  "leads": 2
+ },
+ "Frisco, TX": {
+  "date": "2026-12-02",
+  "leads": 1
+ },
+ "Houston, TX": {
+  "date": "2026-12-02",
+  "leads": 24
+ },
+ "Katy, TX": {
+  "date": "2026-12-02",
+  "leads": 3
+ },
+ "McKinney, TX": {
+  "date": "2026-12-02",
+  "leads": 0
+ },
+ "Mesa, AZ": {
+  "date": "2026-12-02",
+  "leads": 3
+ },
+ "Phoenix, AZ": {
+  "date": "2026-12-02",
+  "leads": 25
+ },
+ "Plano, TX": {
+  "date": "2026-12-02",
+  "leads": 1
+ },
+ "Round Rock, TX": {
+  "date": "2026-12-02",
+  "leads": 0
+ },
+ "San Antonio, TX": {
+  "date": "2026-12-02",
+  "leads": 14
+ },
+ "Scottsdale, AZ": {
+  "date": "2026-12-02",
+  "leads": 3
+ },
+ "Sugar Land, TX": {
+  "date": "2026-12-02",
+  "leads": 2
+ },
+ "Tampa, FL": {
+  "date": "2026-12-02",
+  "leads": 19
+ },
+ "The Woodlands, TX": {
+  "date": "2026-12-02",
+  "leads": 1
+ }
+}
