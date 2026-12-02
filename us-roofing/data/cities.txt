@@ -1,0 +1,51 @@
+# Search order, highest roofing potential first. My own ranking (not from the course):
+# hail/storm-belt metros with high home values first, warm-weather states first because
+# it's winter (Noah Haupt: avoid seasonal dips), then the rest of the Sun Belt and Midwest.
+Dallas, TX
+Fort Worth, TX
+Plano, TX
+Frisco, TX
+McKinney, TX
+Arlington, TX
+Denton, TX
+Houston, TX
+Katy, TX
+The Woodlands, TX
+Sugar Land, TX
+Austin, TX
+Round Rock, TX
+San Antonio, TX
+Oklahoma City, OK
+Edmond, OK
+Tulsa, OK
+Atlanta, GA
+Marietta, GA
+Alpharetta, GA
+Charlotte, NC
+Raleigh, NC
+Nashville, TN
+Franklin, TN
+Tampa, FL
+Orlando, FL
+Jacksonville, FL
+Phoenix, AZ
+Scottsdale, AZ
+Mesa, AZ
+Denver, CO
+Colorado Springs, CO
+Kansas City, MO
+Omaha, NE
+Wichita, KS
+Birmingham, AL
+Huntsville, AL
+Charleston, SC
+Greenville, SC
+Louisville, KY
+Indianapolis, IN
+Columbus, OH
+Little Rock, AR
+Baton Rouge, LA
+Lubbock, TX
+Amarillo, TX
+Minneapolis, MN
+St. Louis, MO
