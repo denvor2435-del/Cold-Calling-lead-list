@@ -11,5 +11,29 @@
   ],
   "date": "2026-12-02",
   "leads": 0
+ },
+ {
+  "api_requests": 45,
+  "cities_done": [
+   "Denton, TX",
+   "Houston, TX",
+   "Katy, TX",
+   "Sugar Land, TX",
+   "The Woodlands, TX"
+  ],
+  "date": "2026-12-03",
+  "leads": 182
+ },
+ {
+  "api_requests": 0,
+  "cities_done": [
+   "Denton, TX",
+   "Houston, TX",
+   "Katy, TX",
+   "Sugar Land, TX",
+   "The Woodlands, TX"
+  ],
+  "date": "2026-12-03",
+  "leads": 182
  }
 ]

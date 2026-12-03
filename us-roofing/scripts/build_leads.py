@@ -71,7 +71,7 @@ GHOST_NAME = re.compile(r"brothers|& sons|\bsons\b|family", re.I)
 
 def is_ghost(title, website, bbb_rating=None):
     domain = re.sub(r"^https?://(www\.)?", "", website or "").split("/")[0]
-    if GHOST_TLD.search(domain) or "topusabiz" in (website or ""): return True
+    if GHOST_TLD.search(domain) or "topusabiz" in (website or "") or domain in ("roofrepair.day", "thegarciabrothersllc.com", "allprorooftx.com"): return True
     return bool(bbb_rating == "Not on BBB" and GHOST_NAME.search(title) and not website)
 
 def fit(title, website):
