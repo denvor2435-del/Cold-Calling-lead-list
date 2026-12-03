@@ -10,8 +10,8 @@ is guessed. Writes data/new_leads_<date>.json + leads/all_leads.csv and data/cit
 import csv, datetime as dt, json, os, re, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MAX_REQUESTS = int(os.environ.get("MAX_REQUESTS", 150))
-TARGET = int(os.environ.get("TARGET", 200))
+MAX_REQUESTS = int(os.environ.get("MAX_REQUESTS", 250))
+TARGET = int(os.environ.get("TARGET", 400))
 MIN_REVIEWS = 15
 TERMS = ["garage floor coating {c}", "epoxy garage floor {c}", "epoxy flooring {c}",
          "concrete coatings {c}", "polyaspartic floor coating {c}", "garage makeover {c}"]
