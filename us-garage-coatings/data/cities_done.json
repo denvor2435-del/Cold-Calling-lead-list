@@ -3,13 +3,45 @@
   "date": "2026-12-02",
   "leads": 3
  },
+ "Atlanta, GA": {
+  "date": "2026-12-04",
+  "leads": 15
+ },
  "Austin, TX": {
   "date": "2026-12-02",
   "leads": 17
  },
+ "Boise, ID": {
+  "date": "2026-12-04",
+  "leads": 10
+ },
+ "Charleston, SC": {
+  "date": "2026-12-04",
+  "leads": 8
+ },
+ "Charlotte, NC": {
+  "date": "2026-12-04",
+  "leads": 14
+ },
+ "Colorado Springs, CO": {
+  "date": "2026-12-04",
+  "leads": 1
+ },
  "Dallas, TX": {
   "date": "2026-12-02",
   "leads": 21
+ },
+ "Denver, CO": {
+  "date": "2026-12-04",
+  "leads": 13
+ },
+ "Fort Lauderdale, FL": {
+  "date": "2026-12-04",
+  "leads": 13
+ },
+ "Fort Myers, FL": {
+  "date": "2026-12-04",
+  "leads": 19
  },
  "Fort Worth, TX": {
   "date": "2026-12-02",
@@ -19,13 +51,25 @@
   "date": "2026-12-02",
   "leads": 1
  },
+ "Greenville, SC": {
+  "date": "2026-12-04",
+  "leads": 3
+ },
  "Houston, TX": {
   "date": "2026-12-02",
   "leads": 24
  },
+ "Jacksonville, FL": {
+  "date": "2026-12-04",
+  "leads": 9
+ },
  "Katy, TX": {
   "date": "2026-12-02",
   "leads": 3
+ },
+ "Las Vegas, NV": {
+  "date": "2026-12-04",
+  "leads": 9
  },
  "McKinney, TX": {
   "date": "2026-12-02",
@@ -35,6 +79,26 @@
   "date": "2026-12-02",
   "leads": 3
  },
+ "Miami, FL": {
+  "date": "2026-12-04",
+  "leads": 9
+ },
+ "Naples, FL": {
+  "date": "2026-12-04",
+  "leads": 7
+ },
+ "Nashville, TN": {
+  "date": "2026-12-04",
+  "leads": 11
+ },
+ "Oklahoma City, OK": {
+  "date": "2026-12-04",
+  "leads": 7
+ },
+ "Orlando, FL": {
+  "date": "2026-12-04",
+  "leads": 14
+ },
  "Phoenix, AZ": {
   "date": "2026-12-02",
   "leads": 25
@@ -43,13 +107,25 @@
   "date": "2026-12-02",
   "leads": 1
  },
+ "Raleigh, NC": {
+  "date": "2026-12-04",
+  "leads": 8
+ },
  "Round Rock, TX": {
   "date": "2026-12-02",
   "leads": 0
  },
+ "Salt Lake City, UT": {
+  "date": "2026-12-04",
+  "leads": 14
+ },
  "San Antonio, TX": {
   "date": "2026-12-02",
   "leads": 14
+ },
+ "Sarasota, FL": {
+  "date": "2026-12-04",
+  "leads": 9
  },
  "Scottsdale, AZ": {
   "date": "2026-12-02",
@@ -66,5 +142,17 @@
  "The Woodlands, TX": {
   "date": "2026-12-02",
   "leads": 1
+ },
+ "Tucson, AZ": {
+  "date": "2026-12-04",
+  "leads": 4
+ },
+ "Tulsa, OK": {
+  "date": "2026-12-04",
+  "leads": 1
+ },
+ "West Palm Beach, FL": {
+  "date": "2026-12-04",
+  "leads": 9
  }
 }

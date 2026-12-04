@@ -28,7 +28,8 @@ SKIP = re.compile(
     r"concrete (pumping|cutting|contractor|construction)|ready ?mix|asphalt|pool|roofing|plumb|"
     r"garage door|storage units?|self storage|school|training|clothing|automotive|auto garage|auto repair|"
     r"detail garage|car detail|overhead|liquidator|building materials|products?$|coating products|"
-    r"kitchen|bath\b|remodeling$", re.I)
+    r"kitchen|bath\b|remodeling$|classes|deck ?& ?dock|rubberized|roof coating|powder ?coat|racedeck|"
+    r"rhino coatings", re.I)
 # Generic flooring names with no coating word can't be verified as garage-coating installers from
 # here (websites are not reachable), so they are skipped rather than guessed.
 CORE = re.compile(r"epoxy|coating|coat\b|garage ?floor|polyasp|polyurea|resin|flake|metallic|kote", re.I)

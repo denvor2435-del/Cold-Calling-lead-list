@@ -48,5 +48,61 @@
    "skip": 13,
    "under 15 reviews": 45
   }
+ },
+ {
+  "api_requests": 145,
+  "date": "2026-12-04",
+  "new": 129,
+  "per_city": {
+   "Atlanta, GA": 15,
+   "Charleston, SC": 8,
+   "Charlotte, NC": 14,
+   "Fort Myers, FL": 20,
+   "Greenville, SC": 3,
+   "Jacksonville, FL": 9,
+   "Las Vegas, NV": 9,
+   "Miami, FL": 9,
+   "Nashville, TN": 11,
+   "Oklahoma City, OK": 8,
+   "Orlando, FL": 14,
+   "Raleigh, NC": 8,
+   "Tulsa, OK": 1
+  },
+  "reasons": {
+   "duplicate": 36,
+   "irrelevant": 181,
+   "kept": 129,
+   "no floor-coating signal": 83,
+   "no phone": 11,
+   "not US address": 2,
+   "skip": 57,
+   "under 15 reviews": 187
+  }
+ },
+ {
+  "api_requests": 105,
+  "date": "2026-12-04",
+  "new": 87,
+  "per_city": {
+   "Boise, ID": 11,
+   "Colorado Springs, CO": 1,
+   "Denver, CO": 13,
+   "Fort Lauderdale, FL": 13,
+   "Naples, FL": 7,
+   "Salt Lake City, UT": 16,
+   "Sarasota, FL": 9,
+   "Tucson, AZ": 5,
+   "West Palm Beach, FL": 9
+  },
+  "reasons": {
+   "duplicate": 17,
+   "irrelevant": 108,
+   "kept": 87,
+   "no floor-coating signal": 50,
+   "no phone": 6,
+   "not US address": 2,
+   "skip": 19,
+   "under 15 reviews": 122
+  }
  }
 ]

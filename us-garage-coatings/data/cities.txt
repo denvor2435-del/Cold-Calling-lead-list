@@ -29,3 +29,30 @@ Charleston, SC
 Greenville, SC
 Oklahoma City, OK
 Tulsa, OK
+# Added 2026-12-04 after the user's 30 cities (Sun Belt / large homeowner metros first)
+Tucson, AZ
+Fort Lauderdale, FL
+West Palm Beach, FL
+Sarasota, FL
+Naples, FL
+Denver, CO
+Colorado Springs, CO
+Salt Lake City, UT
+Boise, ID
+Albuquerque, NM
+El Paso, TX
+Kansas City, MO
+St. Louis, MO
+Indianapolis, IN
+Columbus, OH
+Cincinnati, OH
+Louisville, KY
+Birmingham, AL
+Memphis, TN
+Knoxville, TN
+Chattanooga, TN
+Richmond, VA
+Virginia Beach, VA
+Savannah, GA
+Myrtle Beach, SC
+Wilmington, NC
