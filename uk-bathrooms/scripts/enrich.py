@@ -5,6 +5,9 @@ import csv, datetime as dt, importlib.util, json, os, re, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location("ch", os.path.join(ROOT, "../scripts/add_directors.py"))
 ch = importlib.util.module_from_spec(spec); spec.loader.exec_module(ch)
+# whole UK now: allow Scottish / NI registrations
+_src = open(os.path.join(ROOT, "../scripts/add_directors.py")).read().split("def best_match")[1].split("def directors")[0]
+exec("def best_match" + _src.replace('re.match(r"(SC|SO|NI|NC|R)\\d", c["no"])', "False"), ch.__dict__)
 ch.STOP |= {"bathrooms", "bathroom", "showers", "shower", "plumbing", "heating", "bristol", "cardiff", "bath",
             "exeter", "cheltenham", "gloucester", "devon", "wales", "south", "solutions", "installations"}
 COLS = ["Date Added", "Business Name", "Owner Name", "Phone", "Website", "Town", "Google Rating", "# Google Reviews",
@@ -25,18 +28,27 @@ DROP = {"Cardiff Kitchen & Bathroom Store": "retail store", "Bathroom Mountain":
         "Kutchenhaus Bath": "franchise/kitchen showroom", "The Honiton Tile and Bathroom": "tile retailer",
         "Bath Repair Services - Bath Enamel Repair Exeter": "repair only", "Riviera Tile & Bathrooms Ltd": "tile retailer",
         "The Bathroom Shop Taunton": "retail shop"}
-BADMATCH = {"EASY LIFE BUILDERS LTD", "WESTCOAST LIMITED", "SOLUTIONS TAILORMADE LTD"}  # wrong company on manual check
+DROP.update({n: "retailer/showroom/trade counter/repair-only/national (manual review 2026-12-06)" for n in [
+    "Mend By Post / Our Bathroom", "Bathrooms At Source", "Bathroom Discount Centre", "AJT Showers Ltd", "Tile & Bathroom Base",
+    "City Tiles Bathrooms & Kitchens", "Sagar Ceramics - Bathrooms l Kitchens l Tiles l Plumbing", "YS Tiles & Bathrooms LTD",
+    "Aica Bathrooms Limited", "Jaquar Midlands Bathrooms", "Blue Sky Luxury Bathrooms", "Clifton Trade Bathrooms Minworth",
+    "Bathroom City", "Master Tiles & Bathrooms", "Leeds Clearance Bathrooms", "Tile Point, Tiles & Bathrooms",
+    "The Bathroom & Shower Centre", "Glasgow Kitchen & Bathroom Centre", "The Bathroom Centre Glasgow",
+    "The Tile and Bathroom Company", "Hamilton Bathroom & Kitchen Centre", "April Shower Repairs", "Bathroom Centre Liverpool",
+    "DSJ Electric Shower Repairs", "The Bathroom Clearance Place Ltd."]})
+DROP_PREFIX = ("PLUMBIE Shop", "Sagar Ceramics")
+BADMATCH = {"JBS LTD", "ELEGANT BATHROOMS", "BATHROOM ENVY LTD", "GLASGOW KITCHEN FITTERS LTD", "A1 BATHROOMS AND KITCHENS LIMITED", "DECORIS LIMITED", "EASY LIFE BUILDERS LTD", "WESTCOAST LIMITED", "SOLUTIONS TAILORMADE LTD"}  # wrong company on manual check
 BORDER = {"Total Bathrooms": "showroom that also fits: confirm they install", "Bathroom Revival": "may be resurfacing only: confirm full fits",
           "Jezzabellas Bathroom Boutique": "showroom-style: confirm they install", "Litchfield Bathrooms": "showroom-style: confirm they install"}
 
 def first(n): return n.split()[0].lower()
 
-def main(date):
-    raw = json.load(open(os.path.join(ROOT, f"data/new_leads_{date}.json")))
+def main(date, src=None, tag=""):
+    raw = json.load(open(os.path.join(ROOT, src or f"data/new_leads_{date}.json")))
     out, dropped = [], {}
     cutoff = (dt.date.fromisoformat(date) - dt.timedelta(days=92)).isoformat()
     for l in raw:
-        if l["Business Name"] in DROP: dropped[l["Business Name"]] = DROP[l["Business Name"]]; continue
+        if l["Business Name"] in DROP or l["Business Name"].startswith(DROP_PREFIX): dropped[l["Business Name"]] = DROP.get(l["Business Name"], "retailer/showroom"); continue
         name = re.split(r"\s\|\s", l["Business Name"])[0]
         ment = {k: v for k, v in l["_mentions"].items() if k not in JUNK}
         role = {k: v for k, v in l["_role"].items() if k not in JUNK}
@@ -80,7 +92,7 @@ def main(date):
                     "Source URL": l["Source URL"], "TPS/CTPS Checked": "", "Call Outcome": "", "Follow-up Date": "",
                     "Notes": ". ".join(note), "Owner Name Confidence": oc, "_search_town": l["_search_town"]})
         print(icp, oc, owner, "|", l["Business Name"], file=sys.stderr)
-    json.dump({"leads": out, "dropped": dropped}, open(os.path.join(ROOT, f"data/sheet_rows_{date}.json"), "w"), indent=1)
+    json.dump({"leads": out, "dropped": dropped}, open(os.path.join(ROOT, f"data/sheet_rows_{date}{tag}.json"), "w"), indent=1)
     os.makedirs(os.path.join(ROOT, "leads"), exist_ok=True)
     p = os.path.join(ROOT, "leads/all_leads.csv"); new = not os.path.exists(p)
     with open(p, "a", newline="") as f:
@@ -89,4 +101,4 @@ def main(date):
         w.writerows(out)
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else dt.date.today().isoformat())
+    main(*(sys.argv[1:] or [dt.date.today().isoformat()]))

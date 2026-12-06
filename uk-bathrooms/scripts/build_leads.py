@@ -99,7 +99,7 @@ def names_from_reviews(p, title):
 
 def main():
     today = os.environ.get("RUN_DATE", dt.date.today().isoformat())
-    towns = [l.strip() for l in open(os.path.join(ROOT, "data/towns.txt")) if l.strip() and not l.startswith("#")]
+    towns = [l.strip() for l in open(os.path.join(ROOT, os.environ.get("TOWNS_FILE", "data/towns.txt"))) if l.strip() and not l.startswith("#")]
     done = load("data/towns_done.json", {})
     keys = load("data/existing_keys.json", {"phones": [], "domains": []})
     phones, domains = set(keys["phones"]), set(keys["domains"])

@@ -35,5 +35,38 @@
    "not bathroom": 172,
    "under 15 reviews": 368
   }
+ },
+ {
+  "api_requests": 150,
+  "date": "2026-12-06",
+  "new": 165,
+  "per_town": {
+   "Barnet": 2,
+   "Birmingham": 21,
+   "Bromley": 1,
+   "Croydon": 5,
+   "East London": 5,
+   "Enfield": 2,
+   "Glasgow": 17,
+   "Harrow": 7,
+   "Kingston upon Thames": 11,
+   "Leeds": 19,
+   "Liverpool": 21,
+   "Manchester": 18,
+   "North London": 15,
+   "South London": 18,
+   "West London": 3
+  },
+  "reasons": {
+   "brand/showroom/repairs": 62,
+   "duplicate": 10,
+   "full bathroom fit not shown": 164,
+   "kept": 165,
+   "no phone": 112,
+   "not UK": 1,
+   "not bathroom": 200,
+   "under 15 reviews": 195
+  },
+  "note": "whole-UK run, cities_uk.txt"
  }
 ]

@@ -1,4 +1,8 @@
 {
+ "Barnet": {
+  "date": "2026-12-06",
+  "leads": 2
+ },
  "Barry": {
   "date": "2026-12-06",
   "leads": 3
@@ -7,6 +11,10 @@
   "date": "2026-12-06",
   "leads": 7
  },
+ "Birmingham": {
+  "date": "2026-12-06",
+  "leads": 21
+ },
  "Bridgend": {
   "date": "2026-12-06",
   "leads": 2
@@ -14,6 +22,10 @@
  "Bristol": {
   "date": "2026-12-06",
   "leads": 15
+ },
+ "Bromley": {
+  "date": "2026-12-06",
+  "leads": 1
  },
  "Caerphilly": {
   "date": "2026-12-06",
@@ -31,17 +43,53 @@
   "date": "2026-12-06",
   "leads": 4
  },
+ "Croydon": {
+  "date": "2026-12-06",
+  "leads": 5
+ },
+ "East London": {
+  "date": "2026-12-06",
+  "leads": 5
+ },
+ "Enfield": {
+  "date": "2026-12-06",
+  "leads": 2
+ },
  "Exeter": {
   "date": "2026-12-06",
   "leads": 6
+ },
+ "Glasgow": {
+  "date": "2026-12-06",
+  "leads": 17
  },
  "Gloucester": {
   "date": "2026-12-06",
   "leads": 4
  },
+ "Harrow": {
+  "date": "2026-12-06",
+  "leads": 7
+ },
+ "Kingston upon Thames": {
+  "date": "2026-12-06",
+  "leads": 11
+ },
+ "Leeds": {
+  "date": "2026-12-06",
+  "leads": 19
+ },
+ "Liverpool": {
+  "date": "2026-12-06",
+  "leads": 21
+ },
  "Llanelli": {
   "date": "2026-12-06",
   "leads": 1
+ },
+ "Manchester": {
+  "date": "2026-12-06",
+  "leads": 18
  },
  "Neath": {
   "date": "2026-12-06",
@@ -50,6 +98,10 @@
  "Newport": {
   "date": "2026-12-06",
   "leads": 1
+ },
+ "North London": {
+  "date": "2026-12-06",
+  "leads": 15
  },
  "Paignton": {
   "date": "2026-12-06",
@@ -63,6 +115,10 @@
   "date": "2026-12-06",
   "leads": 2
  },
+ "South London": {
+  "date": "2026-12-06",
+  "leads": 18
+ },
  "Swansea": {
   "date": "2026-12-06",
   "leads": 5
@@ -72,6 +128,10 @@
   "leads": 1
  },
  "Torquay": {
+  "date": "2026-12-06",
+  "leads": 3
+ },
+ "West London": {
   "date": "2026-12-06",
   "leads": 3
  },

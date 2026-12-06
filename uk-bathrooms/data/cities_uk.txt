@@ -1,0 +1,78 @@
+# Whole-UK order, highest potential first (my ranking: population x homeowners x older residents), set 2026-12-06
+North London
+South London
+East London
+West London
+Croydon
+Bromley
+Kingston upon Thames
+Harrow
+Enfield
+Barnet
+Birmingham
+Manchester
+Leeds
+Glasgow
+Liverpool
+Sheffield
+Edinburgh
+Newcastle upon Tyne
+Nottingham
+Leicester
+Southampton
+Portsmouth
+Brighton
+Reading
+Milton Keynes
+Coventry
+Bradford
+Stoke-on-Trent
+Wolverhampton
+Derby
+Hull
+Plymouth
+Belfast
+Aberdeen
+Oxford
+Cambridge
+York
+Norwich
+Bournemouth
+Poole
+Preston
+Sunderland
+Middlesbrough
+Swindon
+Northampton
+Luton
+Peterborough
+Ipswich
+Chelmsford
+Colchester
+Solihull
+Stockport
+Bolton
+Wigan
+Warrington
+Chester
+Huddersfield
+Wakefield
+Doncaster
+Blackpool
+Southport
+Harrogate
+Scarborough
+Lincoln
+Skegness
+Great Yarmouth
+Eastbourne
+Bexhill
+Worthing
+Bognor Regis
+Truro
+Weymouth
+Llandudno
+Rhyl
+Colwyn Bay
+Dundee
+Inverness
