@@ -1,0 +1,39 @@
+[
+ {
+  "api_requests": 200,
+  "date": "2026-12-06",
+  "new": 71,
+  "per_town": {
+   "Barry": 3,
+   "Bath": 7,
+   "Bridgend": 2,
+   "Bristol": 15,
+   "Caerphilly": 1,
+   "Cardiff": 8,
+   "Carmarthen": 0,
+   "Cheltenham": 4,
+   "Exeter": 6,
+   "Gloucester": 4,
+   "Llanelli": 1,
+   "Neath": 3,
+   "Newport": 1,
+   "Paignton": 0,
+   "Penarth": 0,
+   "Pontypridd": 2,
+   "Swansea": 5,
+   "Taunton": 1,
+   "Torquay": 3,
+   "Weston-super-Mare": 5
+  },
+  "reasons": {
+   "brand/showroom/repairs": 117,
+   "duplicate": 2,
+   "full bathroom fit not shown": 204,
+   "kept": 71,
+   "no phone": 77,
+   "not UK": 2,
+   "not bathroom": 172,
+   "under 15 reviews": 368
+  }
+ }
+]

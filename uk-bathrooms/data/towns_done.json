@@ -1,0 +1,82 @@
+{
+ "Barry": {
+  "date": "2026-12-06",
+  "leads": 3
+ },
+ "Bath": {
+  "date": "2026-12-06",
+  "leads": 7
+ },
+ "Bridgend": {
+  "date": "2026-12-06",
+  "leads": 2
+ },
+ "Bristol": {
+  "date": "2026-12-06",
+  "leads": 15
+ },
+ "Caerphilly": {
+  "date": "2026-12-06",
+  "leads": 1
+ },
+ "Cardiff": {
+  "date": "2026-12-06",
+  "leads": 8
+ },
+ "Carmarthen": {
+  "date": "2026-12-06",
+  "leads": 0
+ },
+ "Cheltenham": {
+  "date": "2026-12-06",
+  "leads": 4
+ },
+ "Exeter": {
+  "date": "2026-12-06",
+  "leads": 6
+ },
+ "Gloucester": {
+  "date": "2026-12-06",
+  "leads": 4
+ },
+ "Llanelli": {
+  "date": "2026-12-06",
+  "leads": 1
+ },
+ "Neath": {
+  "date": "2026-12-06",
+  "leads": 3
+ },
+ "Newport": {
+  "date": "2026-12-06",
+  "leads": 1
+ },
+ "Paignton": {
+  "date": "2026-12-06",
+  "leads": 0
+ },
+ "Penarth": {
+  "date": "2026-12-06",
+  "leads": 0
+ },
+ "Pontypridd": {
+  "date": "2026-12-06",
+  "leads": 2
+ },
+ "Swansea": {
+  "date": "2026-12-06",
+  "leads": 5
+ },
+ "Taunton": {
+  "date": "2026-12-06",
+  "leads": 1
+ },
+ "Torquay": {
+  "date": "2026-12-06",
+  "leads": 3
+ },
+ "Weston-super-Mare": {
+  "date": "2026-12-06",
+  "leads": 5
+ }
+}

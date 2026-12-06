@@ -1,0 +1,41 @@
+# Town order given by the user (2026-12-06)
+Cardiff
+Newport
+Swansea
+Bridgend
+Barry
+Penarth
+Caerphilly
+Pontypridd
+Neath
+Llanelli
+Carmarthen
+Bristol
+Bath
+Weston-super-Mare
+Gloucester
+Cheltenham
+Exeter
+Torquay
+Paignton
+Taunton
+Plymouth
+Truro
+Bournemouth
+Poole
+Weymouth
+Llandudno
+Rhyl
+Colwyn Bay
+Eastbourne
+Bexhill
+Worthing
+Bognor Regis
+Lincoln
+Skegness
+Norwich
+Great Yarmouth
+Southport
+Blackpool
+Harrogate
+Scarborough

@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Clean the day's raw leads, add Companies House owner names + confidence, Ltd flag, ICP score.
+Writes leads/all_leads.csv (append) and data/sheet_rows_<date>.json. Nothing guessed: unknown = "?"."""
+import csv, datetime as dt, importlib.util, json, os, re, sys, time
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+spec = importlib.util.spec_from_file_location("ch", os.path.join(ROOT, "../scripts/add_directors.py"))
+ch = importlib.util.module_from_spec(spec); spec.loader.exec_module(ch)
+ch.STOP |= {"bathrooms", "bathroom", "showers", "shower", "plumbing", "heating", "bristol", "cardiff", "bath",
+            "exeter", "cheltenham", "gloucester", "devon", "wales", "south", "solutions", "installations"}
+COLS = ["Date Added", "Business Name", "Owner Name", "Phone", "Website", "Town", "Google Rating", "# Google Reviews",
+        "Checkatrade Rating/Reviews", "Services", "Ltd company?", "Runs Meta ads?", "ICP Score", "Source URL",
+        "TPS/CTPS Checked", "Call Outcome", "Follow-up Date", "Notes", "Owner Name Confidence"]
+JUNK = {"There", "Delivery", "Having", "Prices", "Everyone", "These", "Things", "Instagram", "Cwmbran", "Oakley",
+        "Interiors", "How", "You", "Any", "Support", "Plumwise", "Competitively", "Symphony", "Fitter", "Snow", "Ashton"}
+# removed by hand after review (reason recorded in run log)
+DROP = {"Cardiff Kitchen & Bathroom Store": "retail store", "Bathroom Mountain": "national retailer/showroom",
+        "N&C Tiles and Bathrooms Cardiff": "tile retail chain", "Newport Bathroom Centre": "showroom",
+        "TW Thomas Bathrooms & Tiles": "showroom/tile retailer", "Tile Rack & Bathrooms Inc": "tile retailer",
+        "P & S Heating & Bathroom Centre": "merchant/showroom", "Project Tile & Bathrooms (Pyle) LTD": "tile retailer",
+        "Bathroom Mobility Manchester": "outside target towns", "Age Care Bathrooms": "national (0800, Chesterfield)",
+        "Whirlpool Spa Bath": "product supplier", "MULTI CHOICE TILES & BATHROOMS PONTYCLUN": "tile retailer",
+        "The Walk In Shower Company": "outside target towns (Tyneside)", "Easiflow Showers": "outside target towns (Tyneside)",
+        "Ripples Bristol": "franchise", "Bristol and Bath Kitchens": "kitchens only ('Bath' = town)",
+        "All Aspect Builders Bath Ltd": "general builder ('Bath' = town)", "Gem Solutions (Bath) Ltd": "general ('Bath' = town)",
+        "Kutchenhaus Bath": "franchise/kitchen showroom", "The Honiton Tile and Bathroom": "tile retailer",
+        "Bath Repair Services - Bath Enamel Repair Exeter": "repair only", "Riviera Tile & Bathrooms Ltd": "tile retailer",
+        "The Bathroom Shop Taunton": "retail shop"}
+BADMATCH = {"EASY LIFE BUILDERS LTD", "WESTCOAST LIMITED", "SOLUTIONS TAILORMADE LTD"}  # wrong company on manual check
+BORDER = {"Total Bathrooms": "showroom that also fits: confirm they install", "Bathroom Revival": "may be resurfacing only: confirm full fits",
+          "Jezzabellas Bathroom Boutique": "showroom-style: confirm they install", "Litchfield Bathrooms": "showroom-style: confirm they install"}
+
+def first(n): return n.split()[0].lower()
+
+def main(date):
+    raw = json.load(open(os.path.join(ROOT, f"data/new_leads_{date}.json")))
+    out, dropped = [], {}
+    cutoff = (dt.date.fromisoformat(date) - dt.timedelta(days=92)).isoformat()
+    for l in raw:
+        if l["Business Name"] in DROP: dropped[l["Business Name"]] = DROP[l["Business Name"]]; continue
+        name = re.split(r"\s\|\s", l["Business Name"])[0]
+        ment = {k: v for k, v in l["_mentions"].items() if k not in JUNK}
+        role = {k: v for k, v in l["_role"].items() if k not in JUNK}
+        conf, c = ch.best_match({"Company": name, "Address": l["Address"]}); time.sleep(0.4)
+        if c and c["name"] in BADMATCH: c = None
+        ds = ch.directors(c["no"]) if c else []; time.sleep(0.4)
+        owner, oc, note, ltd = "?", "None", [], ("Y" if re.search(r"\bltd\b|limited", name, re.I) else "?")
+        if c:
+            ltd = "Y" if conf == "High" else ltd
+            chref = f'Companies House {c["no"]} {c["name"]} ({conf.lower()} match)'
+        if c and ds:
+            pick = next((d for d in ds if first(d).title() in ment or first(d).title() in role), ds[0])
+            reviewed = first(pick).title() in ment or first(pick).title() in role
+            owner = pick
+            oc = "High" if conf == "High" else ("Medium" if reviewed else "Low")
+            note.append(f"Owner: director on {chref}" + (f"; also named in reviews" if reviewed else "")
+                        + (f"; other directors: {', '.join(d for d in ds if d != pick)}" if len(ds) > 1 else ""))
+        else:
+            best = max(list(role.items()) + list(ment.items()), key=lambda kv: kv[1], default=(None, 0))
+            if role:
+                owner, oc = max(role, key=role.get), "Medium"
+                note.append(f"Owner: called owner/boss in Google reviews (first name only)")
+            elif best[1] >= 3:
+                owner, oc = best[0], "Medium"; note.append(f"Owner: named in {best[1]} of {l['_reviews_read']} Google reviews read (first name only)")
+            elif best[1] == 2:
+                owner, oc = best[0], "Low"; note.append(f"Owner?: named in 2 Google reviews; may be a fitter, not owner")
+            else:
+                note.append("Owner: not found" + (" (no Companies House match; likely sole trader)" if not c else " (no active directors listed)"))
+        newest = l["_newest_review"] or ""
+        sig_rev, sig_recent = l["# Google Reviews"] >= 30, newest >= cutoff
+        missing = [s for s, ok in (("<30 reviews", sig_rev), ("no review in last 3 months", sig_recent)) if not ok]
+        if l["Business Name"] in BORDER or newest < "2025-12-06":
+            icp = "C"; note.append(BORDER.get(l["Business Name"], f"latest Google review {newest}: may be inactive"))
+        elif not missing: icp = "A"
+        else: icp = "B"; note.append("B: " + ", ".join(missing))
+        note.append(f"Latest Google review {newest}. Meta ads not checked (Ad Library blocked from here)")
+        out.append({"Date Added": date, "Business Name": l["Business Name"], "Owner Name": owner, "Phone": l["Phone"],
+                    "Website": l["Website"] or "?", "Town": l["Town"], "Google Rating": l["Google Rating"],
+                    "# Google Reviews": l["# Google Reviews"], "Checkatrade Rating/Reviews": "?",
+                    "Services": l["Services"], "Ltd company?": ltd, "Runs Meta ads?": "?", "ICP Score": icp,
+                    "Source URL": l["Source URL"], "TPS/CTPS Checked": "", "Call Outcome": "", "Follow-up Date": "",
+                    "Notes": ". ".join(note), "Owner Name Confidence": oc, "_search_town": l["_search_town"]})
+        print(icp, oc, owner, "|", l["Business Name"], file=sys.stderr)
+    json.dump({"leads": out, "dropped": dropped}, open(os.path.join(ROOT, f"data/sheet_rows_{date}.json"), "w"), indent=1)
+    os.makedirs(os.path.join(ROOT, "leads"), exist_ok=True)
+    p = os.path.join(ROOT, "leads/all_leads.csv"); new = not os.path.exists(p)
+    with open(p, "a", newline="") as f:
+        w = csv.DictWriter(f, COLS, extrasaction="ignore")
+        if new: w.writeheader()
+        w.writerows(out)
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else dt.date.today().isoformat())
