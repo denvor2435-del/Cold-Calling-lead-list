@@ -2,6 +2,6 @@
  "title": "DNVRLEADS \u2013 Bathroom Fitters Call List",
  "spreadsheetId": "1g2xC62e4z-st_qAkN3Co-UHZV2EBI6Dq5K4y3fCkpUU",
  "folder_id": "1JPVcGBkMTVTWdnhbiHP65e7hw_zRxHtZ",
- "layout": "one tab per day YYYY-MM-DD; Business name, Owner name ('(check)' = low confidence), Phone (leading '), Reviews, Area; 07 first then by area",
+ "layout": "Same as the kitchen DNVRLEADS \u2013 Call List: tabs Call Script, Call Tracking, then one tab per day YYYY-MM-DD (newest first, at index 2); Business name, Owner name (blank if unknown, '(verify)' = low confidence), Phone (leading '), Reviews, Area; 07 first then by area; bold frozen header + filter",
  "detail_sheet": "1sfLZooBiEeaLBs-Ey-AAXK9_9x2-Gf-lnIWeh1V2wAg (A-S, first 48 only); full detail in leads/all_leads.csv"
 }
