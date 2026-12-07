@@ -40,6 +40,7 @@
   "api_requests": 150,
   "date": "2026-12-06",
   "new": 165,
+  "note": "whole-UK run, cities_uk.txt",
   "per_town": {
    "Barnet": 2,
    "Birmingham": 21,
@@ -66,7 +67,38 @@
    "not UK": 1,
    "not bathroom": 200,
    "under 15 reviews": 195
+  }
+ },
+ {
+  "api_requests": 150,
+  "date": "2026-12-07",
+  "new": 171,
+  "per_town": {
+   "Bradford": 12,
+   "Brighton": 10,
+   "Coventry": 11,
+   "Derby": 6,
+   "Edinburgh": 15,
+   "Leicester": 19,
+   "Milton Keynes": 3,
+   "Newcastle upon Tyne": 25,
+   "Nottingham": 10,
+   "Portsmouth": 5,
+   "Reading": 8,
+   "Sheffield": 17,
+   "Southampton": 9,
+   "Stoke-on-Trent": 11,
+   "Wolverhampton": 10
   },
-  "note": "whole-UK run, cities_uk.txt"
+  "reasons": {
+   "brand/showroom/repairs": 80,
+   "duplicate": 18,
+   "full bathroom fit not shown": 205,
+   "kept": 171,
+   "no phone": 71,
+   "not UK": 2,
+   "not bathroom": 135,
+   "under 15 reviews": 228
+  }
  }
 ]

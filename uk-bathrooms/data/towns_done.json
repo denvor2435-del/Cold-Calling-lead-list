@@ -15,9 +15,17 @@
   "date": "2026-12-06",
   "leads": 21
  },
+ "Bradford": {
+  "date": "2026-12-07",
+  "leads": 12
+ },
  "Bridgend": {
   "date": "2026-12-06",
   "leads": 2
+ },
+ "Brighton": {
+  "date": "2026-12-07",
+  "leads": 10
  },
  "Bristol": {
   "date": "2026-12-06",
@@ -43,13 +51,25 @@
   "date": "2026-12-06",
   "leads": 4
  },
+ "Coventry": {
+  "date": "2026-12-07",
+  "leads": 11
+ },
  "Croydon": {
   "date": "2026-12-06",
   "leads": 5
  },
+ "Derby": {
+  "date": "2026-12-07",
+  "leads": 6
+ },
  "East London": {
   "date": "2026-12-06",
   "leads": 5
+ },
+ "Edinburgh": {
+  "date": "2026-12-07",
+  "leads": 15
  },
  "Enfield": {
   "date": "2026-12-06",
@@ -79,6 +99,10 @@
   "date": "2026-12-06",
   "leads": 19
  },
+ "Leicester": {
+  "date": "2026-12-07",
+  "leads": 19
+ },
  "Liverpool": {
   "date": "2026-12-06",
   "leads": 21
@@ -91,9 +115,17 @@
   "date": "2026-12-06",
   "leads": 18
  },
+ "Milton Keynes": {
+  "date": "2026-12-07",
+  "leads": 3
+ },
  "Neath": {
   "date": "2026-12-06",
   "leads": 3
+ },
+ "Newcastle upon Tyne": {
+  "date": "2026-12-07",
+  "leads": 25
  },
  "Newport": {
   "date": "2026-12-06",
@@ -102,6 +134,10 @@
  "North London": {
   "date": "2026-12-06",
   "leads": 15
+ },
+ "Nottingham": {
+  "date": "2026-12-07",
+  "leads": 10
  },
  "Paignton": {
   "date": "2026-12-06",
@@ -115,9 +151,29 @@
   "date": "2026-12-06",
   "leads": 2
  },
+ "Portsmouth": {
+  "date": "2026-12-07",
+  "leads": 5
+ },
+ "Reading": {
+  "date": "2026-12-07",
+  "leads": 8
+ },
+ "Sheffield": {
+  "date": "2026-12-07",
+  "leads": 17
+ },
  "South London": {
   "date": "2026-12-06",
   "leads": 18
+ },
+ "Southampton": {
+  "date": "2026-12-07",
+  "leads": 9
+ },
+ "Stoke-on-Trent": {
+  "date": "2026-12-07",
+  "leads": 11
  },
  "Swansea": {
   "date": "2026-12-06",
@@ -138,5 +194,9 @@
  "Weston-super-Mare": {
   "date": "2026-12-06",
   "leads": 5
+ },
+ "Wolverhampton": {
+  "date": "2026-12-07",
+  "leads": 10
  }
 }
