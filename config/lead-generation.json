@@ -170,8 +170,10 @@
   "delivery": {
     "email_to": "OWNER_EMAIL",
     "email_subject": "DNVRLEADS | Daily Verified Lead List | {date}",
-    "google_drive_folder_name": "DNVRLEADS Daily Leads",
-    "fallback": "commit files to the repo and send a push notification"
+    "google_drive_folder_name": "DNVRLEADS \u2013 US Snow Removal",
+    "fallback": "commit files to the repo and send a push notification",
+    "google_drive_folder_id": "18e0CzZt5_bBmLstu2bSeMokgbG_upqaY",
+    "_drive_note": "When the niche changes, SCOUT creates a new folder 'DNVRLEADS \u2013 US <niche label>' and stores its id here."
   },
   "compliance": {
     "auto_contact": false,

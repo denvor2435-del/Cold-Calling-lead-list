@@ -15,8 +15,8 @@ Research costs: $0.35 Google Places list price (10 requests; free-tier covers th
 Shortfall: 191 below target; only fully verified leads included.
 
 Files:
-- Call list (Owner Name, Phone, Business Name): DNVRLEADS_2026-12-08.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/daily/DNVRLEADS_2026-12-08.csv
-- Master workbook (full research): DNVRLEADS_2026-12-08_MASTER.xlsx https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/daily/DNVRLEADS_2026-12-08_MASTER.xlsx
-- GoHighLevel import CSV: DNVRLEADS_2026-12-08_GHL.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/daily/DNVRLEADS_2026-12-08_GHL.csv
-- Backup list (general business lines): DNVRLEADS_2026-12-08_BACKUP.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/backup/DNVRLEADS_2026-12-08_BACKUP.csv
-- Research & verification report: DNVRLEADS_2026-12-08_REPORT.md https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/reports/DNVRLEADS_2026-12-08_REPORT.md
+- Call list (Owner Name, Phone, Business Name): DNVRLEADS_2026-12-08.csv https://drive.google.com/file/d/1fotPsAntnwLez-RIFLcpFA7CaR4rpM-g/view
+- Master workbook (full research): DNVRLEADS_2026-12-08_MASTER.xlsx https://drive.google.com/file/d/1o1abUqCC12wZ7iwMOiBCJ3CnDN7nEE2U/view
+- GoHighLevel import CSV: DNVRLEADS_2026-12-08_GHL.csv https://drive.google.com/file/d/1uASmi867lgf3fpGqdRfBzqJ8vs4s6p1I/view
+- Backup list (general business lines): DNVRLEADS_2026-12-08_BACKUP.csv https://drive.google.com/file/d/1gbM_z3Jz5KJSaUsdt6qvVeYZbOKUxYKu/view
+- Research & verification report: DNVRLEADS_2026-12-08_REPORT.md https://drive.google.com/file/d/1vcH7mch9XQLV5dpTV3_RTdP5OzuKlBRr/view
