@@ -1,4 +1,22 @@
-# Cold-calling lead list: UK kitchen companies
+# DNVRLEADS lead lists
+
+## SCOUT (Agent 04): daily verified-owner leads (current: US snow removal)
+
+SCOUT delivers up to 200 new, verified business owners every morning by 09:00 UK.
+- **Call list:** `leads/daily/DNVRLEADS_YYYY-MM-DD.csv`, with exactly three columns: `Owner Name, Phone, Business Name` (phones in +1 E.164).
+- Also each day: `_MASTER.xlsx` (full research + evidence), `_GHL.csv` (GoHighLevel import), `leads/backup/…_BACKUP.csv`
+  (verified owners on general business lines), and `leads/reports/…_REPORT.md`.
+- Agent: `.claude/agents/scout.md`. Config (niche, locations, scoring, budget): `config/lead-generation.json`.
+- Procedure: `workflows/daily-lead-generation/RUNBOOK.md`. Master database: `leads/master/dnvrleads.db` (SQLite).
+  Opt-outs: `leads/master/suppression.csv`.
+- Scripts: `scripts/lead-research/` (discover, BBB match, queue), `scripts/lead-verification/verify.py`,
+  `scripts/lead-export/export.py`, `scripts/lead-delivery/build_email.py`.
+
+The older lists below are paused.
+
+---
+
+## UK kitchen companies (paused)
 
 Daily list of kitchen design & installation companies (showrooms / supply + fit) with **fewer than 150 Google reviews**, for DNVRLEADS cold calling.
 

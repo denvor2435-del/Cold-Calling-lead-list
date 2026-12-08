@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-08",
+ "niche": "Snow Removal",
+ "target": 200,
+ "total_verified_leads": 9,
+ "backup_leads": 3,
+ "verified_owner_direct": 0,
+ "verified_owner_operated": 9,
+ "general_business_numbers": 3,
+ "a_tier": 4,
+ "b_tier": 5,
+ "c_tier": 0,
+ "states_covered": [
+  "MI",
+  "MN"
+ ],
+ "candidates_researched": 20,
+ "duplicates_removed": 0,
+ "suppressed": 0,
+ "rejected": 8,
+ "rejection_reasons": {
+  "owner not identified": 8
+ },
+ "discovery_filtered": {
+  "kept as candidate": 42,
+  "no phone": 1,
+  "same business returned by several search terms (not a duplicate)": 98,
+  "toll-free number only": 2,
+  "under 8 Google reviews (not established)": 13
+ },
+ "places_api_requests": 10,
+ "research_cost_usd": 0.35,
+ "research_cost_note": "Google Places list price; the first 1,000 Enterprise+Atmosphere requests a month are free. Web research by SCOUT uses the Claude plan (no per-lead charge). No paid data providers used.",
+ "verification_rate_pct": 60.0,
+ "primary_rate_pct": 45.0,
+ "shortfall": 191,
+ "files": {
+  "call_list": "leads/daily/DNVRLEADS_2026-12-08.csv",
+  "master": "leads/daily/DNVRLEADS_2026-12-08_MASTER.xlsx",
+  "ghl": "leads/daily/DNVRLEADS_2026-12-08_GHL.csv",
+  "backup": "leads/backup/DNVRLEADS_2026-12-08_BACKUP.csv",
+  "rejected": "leads/rejected/DNVRLEADS_2026-12-08_REJECTED.csv",
+  "report": "leads/reports/DNVRLEADS_2026-12-08_REPORT.md"
+ }
+}

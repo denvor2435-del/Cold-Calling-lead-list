@@ -1,0 +1,45 @@
+{
+  "_comment": "One JSON array per research batch, one object per business, saved as leads/research/results/<date>_bNN.json. Leave a field null/empty when it was not found. Never guess. Every claim used for verification needs a source URL and a short verbatim quote copied from that page.",
+  "example": [
+    {
+      "place_id": "ChIJ... (copy from the queue file)",
+      "business_name": "Copy from the queue file",
+      "active": true,
+      "in_niche": true,
+      "niche_evidence": "Website services page lists 'Commercial snow plowing, salting, sidewalk clearing'",
+      "franchise_or_national": false,
+      "owner_full_name": "Mike Johnson",
+      "owner_role": "Owner",
+      "owner_sources": [
+        {"type": "company_website", "url": "https://example.com/about", "quote": "Mike Johnson, owner, started the company in 2009"},
+        {"type": "linkedin", "url": "https://www.linkedin.com/in/...", "quote": "Owner at Example Snow & Lawn"}
+      ],
+      "phones": [
+        {"number": "(616) 555-0101", "attributed_to": "owner", "source_url": "https://example.com/contact", "quote": "Call Mike directly: 616-555-0101"},
+        {"number": "(616) 555-0199", "attributed_to": "business", "source_url": "https://example.com/contact", "quote": "Office: 616-555-0199"}
+      ],
+      "owner_operated_evidence": {"url": "https://example.com/about", "quote": "When you call, you talk to me, the owner"},
+      "email": "info@example.com",
+      "zip": "49503",
+      "services": ["Commercial snow plowing", "Residential snow removal", "Salting"],
+      "employees_estimate": "5-10",
+      "employees_basis": "Team page shows 7 staff",
+      "facebook": "https://www.facebook.com/...",
+      "instagram": "",
+      "linkedin": "",
+      "website_quality": "Poor",
+      "website_notes": "Not mobile friendly, no quote form, copyright 2016",
+      "opportunity": "No quote request form",
+      "opportunity_evidence": "Contact page only lists a phone number; no form anywhere on the site",
+      "opening": "Hey Mike, I came across Example Snow & Lawn in Grand Rapids and saw you do commercial plowing, but there's no way to request a quote on the website.",
+      "notes": ""
+    }
+  ],
+  "rules": {
+    "owner_sources.type": ["company_website", "state_registry_officer", "linkedin", "facebook_business", "bbb_profile", "chamber_directory", "industry_directory", "news_article", "google_business_owner_reply", "other_credible"],
+    "owner_role": "Owner, Co-Owner, Founder, Co-Founder, President, CEO, Principal, Proprietor, Managing Member or Operator. A registered agent or organizer alone is NOT an owner.",
+    "phones.attributed_to": "owner = the page ties this number to the named owner (e.g. 'Call Mike: ...', owner's own listing); business = general company number",
+    "owner_operated_evidence": "Only when a source shows the owner personally runs the business and answers its line (sole operator, 'you'll speak with me', owner's name on the listing with this number). Leave empty otherwise.",
+    "opening": "One sentence, first name only, based on something observed. No invented weaknesses, no claims of lost customers."
+  }
+}

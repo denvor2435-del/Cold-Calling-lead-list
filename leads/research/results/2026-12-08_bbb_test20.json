@@ -1,0 +1,479 @@
+[
+ {
+  "place_id": "ChIJ9V0SYlqpGYgRuHGowtB4414",
+  "business_name": "Scotts Snow Plowing LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-rapids/profile/snow-removal-services/scotts-snow-plowing-llc-0372-38305647",
+    "quote": "Mr. Scott Zemaitis, Principal"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 570-8840",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/snow-removal-services/scotts-snow-plowing-llc-0372-38305647",
+    "quote": "Phone: (616) 570-8840"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/grand-rapids/profile/snow-removal-services/scotts-snow-plowing-llc-0372-38305647",
+   "quote": "Customer Contacts: Mr. Scott Zemaitis, Principal (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company states they offer residential and commercial snow plowing.",
+  "owner_full_name": "Scott Zemaitis",
+  "owner_role": "Principal",
+  "facebook": "https://www.facebook.com/scottssnowplowing616/",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Scott, I came across Scotts Snow Plowing LLC while looking at snow removal companies in Grand Rapids, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJgY6I8ua0GYgRUVDz3Ytc244",
+  "business_name": "Jack's Lawn Service and Snowplowing Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/byron-center/profile/lawn-maintenance/jacks-lawn-service-snowplowing-inc-0372-12002884",
+    "quote": "Mr. Bruce VanderVennen, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 698-8616",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/byron-center/profile/lawn-maintenance/jacks-lawn-service-snowplowing-inc-0372-12002884",
+    "quote": "Phone: (616) 698-8616"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Bruce VanderVennen",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Bruce, I came across Jack's Lawn Service and Snowplowing Inc. while looking at snow removal companies in Byron Center and saw you've been going since 1974."
+ },
+ {
+  "place_id": "ChIJLcRu28m1GYgRY2iewNqwtgc",
+  "business_name": "Timmer Lawn & Snow LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/byron-center/profile/fertilizer/timmer-lawn-snow-0372-38215661",
+    "quote": "Mr. Doug Timmer, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 284-7421",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/byron-center/profile/fertilizer/timmer-lawn-snow-0372-38215661",
+    "quote": "Phone: (616) 284-7421"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/byron-center/profile/fertilizer/timmer-lawn-snow-0372-38215661",
+   "quote": "Customer Contacts: Mr. Doug Timmer, Owner (sole customer contact)"
+  },
+  "services": [
+   "Fertilizer"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Fertilizer",
+  "owner_full_name": "Doug Timmer",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Doug, I came across Timmer Lawn & Snow LLC while looking at snow removal companies in Byron Center."
+ },
+ {
+  "place_id": "ChIJxQ4p9K-vGYgR_A9GqHCLQXg",
+  "business_name": "Cutter Lawn Care & Snowplowing",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/cutter-lawn-care-snowplowing-llc-0372-38126653",
+    "quote": "Mr. Chad Wielhouwer, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 735-1194",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/cutter-lawn-care-snowplowing-llc-0372-38126653",
+    "quote": "Phone: (616) 735-1194"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/cutter-lawn-care-snowplowing-llc-0372-38126653",
+   "quote": "Customer Contacts: Mr. Chad Wielhouwer, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Chad Wielhouwer",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "14 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Chad, I came across Cutter Lawn Care & Snowplowing in Grand Rapids and saw you've got a 4.6-star rating on Google, but only 14 reviews so far."
+ },
+ {
+  "place_id": "ChIJieBNg5KRASURZEYKAeryQvM",
+  "business_name": "J and F Lawn and Snow Service",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/kentwood/profile/lawn-maintenance/j-f-lawn-snow-service-0372-38155396",
+    "quote": "Mr. Jack Zylstra, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 644-5524",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/kentwood/profile/lawn-maintenance/j-f-lawn-snow-service-0372-38155396",
+    "quote": "Phone: (616) 644-5524"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/kentwood/profile/lawn-maintenance/j-f-lawn-snow-service-0372-38155396",
+   "quote": "Customer Contacts: Mr. Jack Zylstra, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Jack Zylstra",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jack, I came across J and F Lawn and Snow Service while looking at snow removal companies in Byron Center and saw you've been going since 2009."
+ },
+ {
+  "place_id": "ChIJpTjek39FkG4R3E-qpxCVgxM",
+  "business_name": "Royalty Lawn and Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/allendale/profile/landscape-contractors/royalty-lawn-snow--0372-38321409",
+    "quote": "Mr. Devan C Solorsano, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 308-2636",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/allendale/profile/landscape-contractors/royalty-lawn-snow--0372-38321409",
+    "quote": "Phone: (616) 308-2636"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/allendale/profile/landscape-contractors/royalty-lawn-snow--0372-38321409",
+   "quote": "Customer Contacts: Mr. Devan C Solorsano, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Devan C Solorsano",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Devan, I came across Royalty Lawn and Snow while looking at snow removal companies in Allendale and saw you've been going since 2021."
+ },
+ {
+  "place_id": "ChIJJY_CFW_b6gYRVCNjsosDMX0",
+  "business_name": "Southside Lawn and Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/new-hope/profile/lawn-care/southside-lawn-and-snow-0704-1000071343",
+    "quote": "Jeff M Miller, Owner/Manager"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(612) 501-9489",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/new-hope/profile/lawn-care/southside-lawn-and-snow-0704-1000071343",
+    "quote": "Phone: (612) 501-9489"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/new-hope/profile/lawn-care/southside-lawn-and-snow-0704-1000071343",
+   "quote": "Customer Contacts: Jeff M Miller, Owner/Manager (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "owner_full_name": "Jeff M Miller",
+  "owner_role": "Owner/Manager",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jeff, I came across Southside Lawn and Snow while looking at snow removal companies in Minneapolis."
+ },
+ {
+  "place_id": "ChIJ4cmNd-8q9ocRdgrBCWX4d70",
+  "business_name": "RTD Snow Plowing",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/saint-paul/profile/deck-waterproofing/renew-services-inc-0704-13002360",
+    "quote": "Michael Hilborn, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(651) 699-3504",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/saint-paul/profile/deck-waterproofing/renew-services-inc-0704-13002360",
+    "quote": "Phone: (651) 699-3504"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Deck Waterproofing",
+   "Landscape Maintenance",
+   "Gutter Cleaning",
+   "Pressure Washing",
+   "Roof Cleaning",
+   "Christmas Lights"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: RTD Services provides different services throughout the year.",
+  "owner_full_name": "Michael Hilborn",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Michael, I came across RTD Snow Plowing while looking at snow removal companies in St Paul and saw you've been going since 1995."
+ },
+ {
+  "place_id": "ChIJfcueACso9ocRu8NWlCRxMvg",
+  "business_name": "Lawn & Snow Landscape Complete LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/snow-removal-services/lawn-snow-landscape-complete-llc-0704-96552721",
+    "quote": "Ken Johnson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(612) 490-4500",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/snow-removal-services/lawn-snow-landscape-complete-llc-0704-96552721",
+    "quote": "Phone: (612) 490-4500"
+   },
+   {
+    "number": "(651) 321-4025",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/snow-removal-services/lawn-snow-landscape-complete-llc-0704-96552721",
+    "quote": "Other Phone: (651) 321-4025"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/minneapolis/profile/snow-removal-services/lawn-snow-landscape-complete-llc-0704-96552721",
+   "quote": "Customer Contacts: Ken Johnson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "Ken Johnson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "16 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Ken, I came across Lawn & Snow Landscape Complete LLC in Minneapolis and saw you've got a 4.3-star rating on Google, but only 16 reviews so far."
+ },
+ {
+  "place_id": "ChIJS3HZbHUxs1IRscuotoJR_bk",
+  "business_name": "Fj Lawn Care & Snow Removal",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-maintenance/fj-lawn-care-0704-96372818",
+    "quote": "Jim Thiewes, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(612) 267-4646",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-maintenance/fj-lawn-care-0704-96372818",
+    "quote": "Phone: (612) 267-4646"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-maintenance/fj-lawn-care-0704-96372818",
+   "quote": "Customer Contacts: Jim Thiewes, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Jim Thiewes",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jim, I came across Fj Lawn Care & Snow Removal while looking at snow removal companies in Minneapolis and saw you've been going since 2012."
+ },
+ {
+  "place_id": "ChIJP_rWU4Um9ocRk4Gn4pcNzW4",
+  "business_name": "Joe's lawn and snow corporations",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/edina/profile/lawn-maintenance/joes-lawn-snow-0704-96383523",
+    "quote": "Joe Mather, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(612) 669-2589",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/edina/profile/lawn-maintenance/joes-lawn-snow-0704-96383523",
+    "quote": "Phone: (612) 669-2589"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/edina/profile/lawn-maintenance/joes-lawn-snow-0704-96383523",
+   "quote": "Customer Contacts: Joe Mather, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Joe Mather",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "12 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Joe, I came across Joe's lawn and snow corporations in Richfield and saw you've got a 4.7-star rating on Google, but only 12 reviews so far."
+ },
+ {
+  "place_id": "ChIJVWoSSW9PGIgRQpw5fyg1w0U",
+  "business_name": "Sneller Snow & Grounds",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/byron-center/profile/commercial-snow-removal-service/sneller-snow-grounds-0372-11002629",
+    "quote": "Mr. Jeff Sneller, President/Co-Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 868-4900",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/byron-center/profile/commercial-snow-removal-service/sneller-snow-grounds-0372-11002629",
+    "quote": "Phone: (616) 868-4900"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Commercial Snow Removal Services",
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company offers commercial snow removal, lawn maintenance, and landscape services.",
+  "owner_full_name": "Jeff Sneller",
+  "owner_role": "President/Co-Owner",
+  "facebook": "https://www.facebook.com/snellersg",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jeff, I came across Sneller Snow & Grounds while looking at snow removal companies in Byron Center and saw you've been going since 1984."
+ },
+ {
+  "place_id": "ChIJBa5B6hots1IRJUXoGunj86Y",
+  "business_name": "Andrew's Lawn and Snow",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(612) 778-9379",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-care/lawn-care-and-snow-service-0704-1000052914",
+    "quote": "Phone: (612) 778-9379"
+   },
+   {
+    "number": "(612) 605-1104",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-care/lawn-care-and-snow-service-0704-1000052914",
+    "quote": "Other Phone: (612) 605-1104"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ }
+]

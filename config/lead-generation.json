@@ -1,0 +1,182 @@
+{
+  "_comment": "Central DNVRLEADS config. SCOUT reads this on every run; change the niche block and the whole pipeline (search terms, filters, tags, openings) follows.",
+  "agency": "DNVRLEADS",
+  "timezone": "Europe/London",
+  "delivery_deadline_local": "09:00",
+  "daily_target": 200,
+  "niche": {
+    "key": "snow-removal",
+    "label": "Snow Removal",
+    "description": "Independently owned snow removal, commercial snow plowing, snow & ice management, and landscaping / outdoor property maintenance companies offering winter services.",
+    "search_terms": [
+      "snow removal {city}",
+      "snow plowing {city}",
+      "commercial snow plowing {city}",
+      "snow and ice management {city}",
+      "landscaping and snow removal {city}"
+    ],
+    "relevant_regex": "snow|plow|plough|ice|winter|landscap|lawn|property maint|outdoor|grounds|hardscap|yard",
+    "core_regex": "snow|plow|plough|ice management|winter",
+    "exclude_regex": "rental|rent-?a|equipment|dealer|parts|supply|supplies|salt sales|wholesale|tractor|truck sales|auto|towing|roofing|roof|gutter|hvac|plumb|electric|pool|pest|tree service only|church|school|university|city of|county|township|village of|department|dpw|public works|state of|apartment|realty|real estate|hotel|resort|ski|tubing|snowmobile|golf|nursery|garden center|home depot|lowe|ace hardware|staffing|insurance",
+    "franchises": [
+      "BrightView",
+      "Yellowstone Landscape",
+      "U.S. Lawns",
+      "US Lawns",
+      "The Grounds Guys",
+      "Weed Man",
+      "TruGreen",
+      "Lawn Doctor",
+      "Davey",
+      "SavATree",
+      "Bartlett",
+      "Ferrandino",
+      "SMS Snow",
+      "Kaiser Snow",
+      "Case Snow Management",
+      "Lawn Love",
+      "LawnStarter",
+      "GreenPal",
+      "Mosquito Joe",
+      "Spring-Green",
+      "NaturaLawn",
+      "Sun Belt",
+      "Monster Tree",
+      "Two Men and a Truck",
+      "Juniper",
+      "Brickman",
+      "ValleyCrest",
+      "Gothic Landscape",
+      "LandCare",
+      "Ruppert",
+      "Heaven's Best",
+      "Snow Pros National"
+    ],
+    "require_core_or_evidence": true,
+    "ghl_tags": [
+      "SCOUT",
+      "Cold Outreach",
+      "US",
+      "Snow Removal"
+    ],
+    "seasonal_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "opportunity_examples": [
+      "No website",
+      "Outdated website",
+      "Poor mobile experience",
+      "No quote request form",
+      "Weak call to action",
+      "Limited online reviews",
+      "No dedicated commercial snow removal landing page",
+      "Poor enquiry conversion experience"
+    ]
+  },
+  "locations": {
+    "country": "US",
+    "states_priority": [
+      "MI",
+      "MN",
+      "WI",
+      "IL",
+      "NY",
+      "PA",
+      "MA",
+      "CO",
+      "OH",
+      "NH",
+      "VT",
+      "ME",
+      "ND",
+      "SD"
+    ],
+    "cities_file": "config/locations/us-snow-cities.txt",
+    "max_new_cities_per_state_per_day": 2,
+    "rotation": "round-robin across states so no single market is worked twice in a row"
+  },
+  "icp": {
+    "min_google_reviews": 8,
+    "max_google_reviews": 400,
+    "employees_min": 3,
+    "employees_max": 30,
+    "budget_band_usd_per_month": "750-2000 + ad spend",
+    "require_operational": true,
+    "require_phone": true
+  },
+  "verification": {
+    "primary_phone_types": [
+      "VERIFIED OWNER DIRECT BUSINESS LINE",
+      "VERIFIED OWNER-OPERATED BUSINESS LINE"
+    ],
+    "backup_phone_types": [
+      "VERIFIED GENERAL BUSINESS LINE"
+    ],
+    "owner_roles_accepted": [
+      "owner",
+      "co-owner",
+      "founder",
+      "co-founder",
+      "president",
+      "ceo",
+      "principal",
+      "proprietor",
+      "managing member",
+      "operator"
+    ],
+    "owner_source_types_accepted": [
+      "company_website",
+      "state_registry_officer",
+      "linkedin",
+      "facebook_business",
+      "bbb_profile",
+      "chamber_directory",
+      "industry_directory",
+      "news_article",
+      "google_business_owner_reply",
+      "other_credible"
+    ],
+    "registered_agent_is_not_owner": true,
+    "require_owner_full_name": true,
+    "phone_validation_service": null
+  },
+  "scoring": {
+    "weights": {
+      "owner_verified": 20,
+      "direct_owner_number": 25,
+      "niche_relevance": 15,
+      "purchasing_capacity": 15,
+      "marketing_opportunity": 15,
+      "seasonal_demand": 10
+    },
+    "tiers": {
+      "A": 85,
+      "B": 70,
+      "C": 50
+    },
+    "reject_below": 50
+  },
+  "budget": {
+    "places_api_max_requests_per_day": 33,
+    "places_api_cost_per_request_usd": 0.035,
+    "_places_note": "Text Search (Enterprise SKU: phone + website + rating fields) costs about $35 per 1,000 requests after Google's free 1,000 a month. 33/day stays inside the free tier (~140 candidates, ~60 verified leads a day at the test rate). A full 200/day needs ~110 requests/day (~$80/month). Raise this only after the account owner approves the spend.",
+    "max_paid_spend_per_day_usd": 0,
+    "_paid_note": "0 = SCOUT must ask before buying anything (phone-validation credits, B2B data providers, subscriptions, Places requests above the free tier)."
+  },
+  "delivery": {
+    "email_to": "OWNER_EMAIL",
+    "email_subject": "DNVRLEADS | Daily Verified Lead List | {date}",
+    "google_drive_folder_name": "DNVRLEADS Daily Leads",
+    "fallback": "commit files to the repo and send a push notification"
+  },
+  "compliance": {
+    "auto_contact": false,
+    "dnc_check_required_before_dialling": true,
+    "suppression_file": "leads/master/suppression.csv",
+    "notes": "B2B calls are not automatically exempt from TCPA / state rules (e.g. some state mini-TCPA and DNC laws cover businesses, and cell numbers used for business can be on the National DNC). Scrub against the National DNC and the state lists before dialling, honour opt-outs immediately (add them to the suppression file), and call only within 8am-9pm prospect local time."
+  }
+}

@@ -1,0 +1,22 @@
+DNVRLEADS | Daily Verified Lead List | 2026-12-08
+
+Total verified leads (call list): 9
+Verified owner direct numbers: 0
+Owner-operated business numbers: 9
+General business numbers (backup list): 3
+A-tier leads: 4
+B-tier leads: 5
+States covered: MI, MN
+Duplicates removed: 0
+Rejected leads: 8
+Candidates researched: 20
+Research costs: $0.35 Google Places list price (10 requests; free-tier covers the first 1,000/month). No paid data providers.
+
+Shortfall: 191 below target; only fully verified leads included.
+
+Files:
+- Call list (Owner Name, Phone, Business Name): DNVRLEADS_2026-12-08.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/daily/DNVRLEADS_2026-12-08.csv
+- Master workbook (full research): DNVRLEADS_2026-12-08_MASTER.xlsx https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/daily/DNVRLEADS_2026-12-08_MASTER.xlsx
+- GoHighLevel import CSV: DNVRLEADS_2026-12-08_GHL.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/daily/DNVRLEADS_2026-12-08_GHL.csv
+- Backup list (general business lines): DNVRLEADS_2026-12-08_BACKUP.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/backup/DNVRLEADS_2026-12-08_BACKUP.csv
+- Research & verification report: DNVRLEADS_2026-12-08_REPORT.md https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/reports/DNVRLEADS_2026-12-08_REPORT.md

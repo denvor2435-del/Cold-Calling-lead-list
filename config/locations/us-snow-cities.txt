@@ -1,0 +1,118 @@
+# One "City, ST" per line. SCOUT rotates round-robin across states (config.locations.states_priority)
+# and records each city it has worked in leads/master/dnvrleads.db (locations_done), so no market is
+# hit twice until the whole list has been used. Add cities freely; order within a state = priority.
+Grand Rapids, MI
+Lansing, MI
+Ann Arbor, MI
+Kalamazoo, MI
+Traverse City, MI
+Troy, MI
+Flint, MI
+Saginaw, MI
+Novi, MI
+Marquette, MI
+Minneapolis, MN
+Saint Paul, MN
+Rochester, MN
+Duluth, MN
+St. Cloud, MN
+Bloomington, MN
+Plymouth, MN
+Mankato, MN
+Eden Prairie, MN
+Maple Grove, MN
+Milwaukee, WI
+Madison, WI
+Green Bay, WI
+Appleton, WI
+Waukesha, WI
+Oshkosh, WI
+Eau Claire, WI
+Wausau, WI
+Kenosha, WI
+La Crosse, WI
+Naperville, IL
+Schaumburg, IL
+Rockford, IL
+Aurora, IL
+Elgin, IL
+Joliet, IL
+Arlington Heights, IL
+Peoria, IL
+Lake Forest, IL
+Crystal Lake, IL
+Buffalo, NY
+Rochester, NY
+Syracuse, NY
+Albany, NY
+Binghamton, NY
+Utica, NY
+Saratoga Springs, NY
+Watertown, NY
+Ithaca, NY
+Plattsburgh, NY
+Erie, PA
+Pittsburgh, PA
+Scranton, PA
+Allentown, PA
+Wilkes-Barre, PA
+State College, PA
+Harrisburg, PA
+Williamsport, PA
+Lancaster, PA
+Reading, PA
+Worcester, MA
+Springfield, MA
+Lowell, MA
+Framingham, MA
+Pittsfield, MA
+Andover, MA
+Plymouth, MA
+Marlborough, MA
+Brockton, MA
+Woburn, MA
+Denver, CO
+Colorado Springs, CO
+Fort Collins, CO
+Boulder, CO
+Littleton, CO
+Castle Rock, CO
+Loveland, CO
+Longmont, CO
+Aurora, CO
+Breckenridge, CO
+Cleveland, OH
+Akron, OH
+Toledo, OH
+Columbus, OH
+Canton, OH
+Youngstown, OH
+Mentor, OH
+Dublin, OH
+Medina, OH
+Strongsville, OH
+Manchester, NH
+Nashua, NH
+Concord, NH
+Portsmouth, NH
+Keene, NH
+Laconia, NH
+Burlington, VT
+Rutland, VT
+Montpelier, VT
+St. Johnsbury, VT
+Brattleboro, VT
+Portland, ME
+Bangor, ME
+Lewiston, ME
+Augusta, ME
+Biddeford, ME
+Fargo, ND
+Bismarck, ND
+Grand Forks, ND
+Minot, ND
+Sioux Falls, SD
+Rapid City, SD
+Aberdeen, SD
+Brookings, SD
+Watertown, SD
