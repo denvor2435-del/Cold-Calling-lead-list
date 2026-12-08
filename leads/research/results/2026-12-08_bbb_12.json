@@ -1,0 +1,459 @@
+[
+ {
+  "place_id": "ChIJk1iiRb7OyFIRyKefY1lPIgg",
+  "business_name": "JT Lawn Services & Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/moorhead/profile/lawn-maintenance/jt-lawn-services-and-landscaping-0704-96016173",
+    "quote": "Josh West, Owner/Manager"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 729-5296",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/moorhead/profile/lawn-maintenance/jt-lawn-services-and-landscaping-0704-96016173",
+    "quote": "Phone: (701) 729-5296"
+   },
+   {
+    "number": "(218) 233-0750",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/moorhead/profile/lawn-maintenance/jt-lawn-services-and-landscaping-0704-96016173",
+    "quote": "Phone: (218) 233-0750"
+   },
+   {
+    "number": "(701) 200-0456",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/moorhead/profile/lawn-maintenance/jt-lawn-services-and-landscaping-0704-96016173",
+    "quote": "Phone: (701) 200-0456"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: J T Lawnservice, Inc. is a full service lawn company that provides mowing, weed control, fertilizer",
+  "owner_full_name": "Josh West",
+  "owner_role": "Owner/Manager",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Josh, I came across JT Lawn Services & Landscaping while looking at snow removal companies in Moorhead and saw you've been going since 1997."
+ },
+ {
+  "place_id": "ChIJK0d8V1K0jocRAQ3tcw0XRWE",
+  "business_name": "Lawn and Snow Company",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/lawn-snow-company-llc-0714-300073186",
+    "quote": "Melisa Nichols, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 782-4898",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/lawn-snow-company-llc-0714-300073186",
+    "quote": "Phone: (605) 782-4898"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company offers commercial and residential seasonal lawn care, irrigation, parking lot, and other grounds keeping services.",
+  "owner_full_name": "Melisa Nichols",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Melisa, I came across Lawn and Snow Company while looking at snow removal companies in Sioux Falls and saw you've been going since 2013."
+ },
+ {
+  "place_id": "ChIJIZ_VkE_VgU0R5GOWs84Cu4Y",
+  "business_name": "Nelson Bros LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/sioux-falls/profile/landscape-contractors/nelson-bros-llc-0714-1000055976",
+    "quote": "Caleb Nelson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 360-7985",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/landscape-contractors/nelson-bros-llc-0714-1000055976",
+    "quote": "Phone: (605) 360-7985"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/sd/sioux-falls/profile/landscape-contractors/nelson-bros-llc-0714-1000055976",
+   "quote": "Customer Contacts: Caleb Nelson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Nelson Bros, LLC provides lawn and landscaping services including mowing, edging, trimming, mulch, deck and fence staining",
+  "owner_full_name": "Caleb Nelson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Caleb, I came across Nelson Bros LLC while looking at snow removal companies in Sioux Falls and saw you've been going since 2020."
+ },
+ {
+  "place_id": "ChIJQ5Y2CVe1jocRctPE7zMiUVk",
+  "business_name": "Yard Smart Lawn & Snow Services",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(605) 370-4826",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-care/yard-smart-lawn-snow-services-0714-300281090",
+    "quote": "Phone: (605) 370-4826"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Care",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Care, Snow Removal Services",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJtwddyVe0jocRpa4lenfxV34",
+  "business_name": "Absolute Green Inc Lawn Care & Snow Removal",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/absolute-green-inc-0714-300169429",
+    "quote": "Jeremy J. Fink, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 376-5316",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/absolute-green-inc-0714-300169429",
+    "quote": "Phone: (605) 376-5316"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company provides commercial and residential lawn care, landscaping and snow removal services.",
+  "owner_full_name": "Jeremy J. Fink",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "20 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Jeremy, I came across Absolute Green Inc Lawn Care & Snow Removal in Sioux Falls and saw you've got a 4.5-star rating on Google, but only 20 reviews so far."
+ },
+ {
+  "place_id": "ChIJgSN19eGJk4cRwAVUq7WGhC0",
+  "business_name": "Benson's Lawn and Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/bensons-lawn-landscaping-0714-300053513",
+    "quote": "Adam Benson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 929-7668",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/bensons-lawn-landscaping-0714-300053513",
+    "quote": "Phone: (605) 929-7668"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/bensons-lawn-landscaping-0714-300053513",
+   "quote": "Customer Contacts: Adam Benson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company provides lawn care, grounds maintenance, landscaping and snow removal services.",
+  "owner_full_name": "Adam Benson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Adam, I came across Benson's Lawn and Landscaping while looking at snow removal companies in Sioux Falls and saw you've been going since 2008."
+ },
+ {
+  "place_id": "ChIJ2yQlc_G0jocRUV4XL3rCkxk",
+  "business_name": "605 Outdoor Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/sioux-falls/profile/land-clearing/605-outdoor-services-0714-1000066995",
+    "quote": "Mr. Daniel James Larson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 321-9594",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/land-clearing/605-outdoor-services-0714-1000066995",
+    "quote": "Phone: (605) 321-9594"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/sd/sioux-falls/profile/land-clearing/605-outdoor-services-0714-1000066995",
+   "quote": "Customer Contacts: Mr. Daniel James Larson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Land Clearing"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Land Clearing",
+  "owner_full_name": "Daniel James Larson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Daniel, I came across 605 Outdoor Services while looking at snow removal companies in Sioux Falls and saw you've been going since 2020."
+ },
+ {
+  "place_id": "ChIJubfqQQabooIRL8KfgE8cxYA",
+  "business_name": "Dakota Landscape",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(605) 413-2464",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/landscape-contractors/dakota-landscape-llc-0714-1000080114",
+    "quote": "Phone: (605) 413-2464"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJVWZq7lTKjocRGxZD4SRCCZ4",
+  "business_name": "Madison Lawn & Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/madison-lawn-landscape-of-sioux-falls-inc-0714-300277291",
+    "quote": "Nicholas Bahr, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 336-7744",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/madison-lawn-landscape-of-sioux-falls-inc-0714-300277291",
+    "quote": "Phone: (605) 336-7744"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company provides commercial and residential lawn care and grounds maintenance including mowing",
+  "owner_full_name": "Nicholas Bahr",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Nicholas, I came across Madison Lawn & Landscape while looking at snow removal companies in Sioux Falls and saw you've been going since 2015."
+ },
+ {
+  "place_id": "ChIJvQsQ2P23jocRxfu5X6syaPQ",
+  "business_name": "Black Sheep Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/harrisburg/profile/lawn-maintenance/black-sheep-landscaping-0714-300080837",
+    "quote": "Tate M. Eining, Owner/Partner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 759-4959",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/harrisburg/profile/lawn-maintenance/black-sheep-landscaping-0714-300080837",
+    "quote": "Phone: (605) 759-4959"
+   },
+   {
+    "number": "(605) 359-2900",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/harrisburg/profile/lawn-maintenance/black-sheep-landscaping-0714-300080837",
+    "quote": "Phone: (605) 359-2900"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company provides commercial and residential lawn and landscaping services and pest control.",
+  "owner_full_name": "Tate M. Eining",
+  "owner_role": "Owner/Partner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tate, I came across Black Sheep Landscape while looking at snow removal companies in Harrisburg and saw you've been going since 2012."
+ },
+ {
+  "place_id": "ChIJ9aqFquGzjocRvrQmCjU5fkQ",
+  "business_name": "The Yard Barbers",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/tea/profile/lawn-maintenance/the-yard-barbers-llc-0714-300100112",
+    "quote": "Bo D. Berke, Co-Founder"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 370-5084",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/tea/profile/lawn-maintenance/the-yard-barbers-llc-0714-300100112",
+    "quote": "Phone: (605) 370-5084"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company provides residential lawn care services including mowing, lawn maintenance, fertilization",
+  "owner_full_name": "Bo D. Berke",
+  "owner_role": "Co-Founder",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Bo, I came across The Yard Barbers while looking at snow removal companies in Tea and saw you've been going since 2014."
+ },
+ {
+  "place_id": "ChIJQ9M9OZ63jocREH7FRjmjDlI",
+  "business_name": "All Seasons Property Maintenance",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/sd/harrisburg/profile/landscape-maintenance/all-seasons-property-maintenance-0714-141000297",
+    "quote": "Art Hansen, Jr., Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(605) 743-5912",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/harrisburg/profile/landscape-maintenance/all-seasons-property-maintenance-0714-141000297",
+    "quote": "Phone: (605) 743-5912"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Maintenance",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company provides commercial and residential lawn care services including: sodding, tree, bush and hedge trimming",
+  "owner_full_name": "Art Hansen",
+  "owner_role": "Jr., Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Art, I came across All Seasons Property Maintenance while looking at snow removal companies in Harrisburg and saw you've been going since 1990."
+ },
+ {
+  "place_id": "ChIJD6nUYqSn7g8Ra21psjM52Qs",
+  "business_name": "Kerwin Property Maintenance",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(605) 321-2733",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/landscape-contractors/kerwin-property-maintenance-0714-1000083329",
+    "quote": "Phone: (605) 321-2733"
+   },
+   {
+    "number": "(605) 553-7496",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/sd/sioux-falls/profile/landscape-contractors/kerwin-property-maintenance-0714-1000083329",
+    "quote": "Phone: (605) 553-7496"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "22 Google reviews (Google Business Profile, 2026-12-08)"
+ }
+]

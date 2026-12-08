@@ -1,0 +1,484 @@
+[
+ {
+  "place_id": "ChIJP3Nhnp0I5IkRJvH9AeyM6fo",
+  "business_name": "Falcone Enterprises",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/worcester/profile/garbage-removal/falcone-enterprises-inc-0261-294898",
+    "quote": "Mr. Joe Falcone, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 791-0000",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/garbage-removal/falcone-enterprises-inc-0261-294898",
+    "quote": "Phone: (508) 791-0000"
+   },
+   {
+    "number": "(508) 791-0002",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/garbage-removal/falcone-enterprises-inc-0261-294898",
+    "quote": "Other Phone: (508) 791-0002"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/worcester/profile/garbage-removal/falcone-enterprises-inc-0261-294898",
+   "quote": "Customer Contacts: Mr. Joe Falcone, Owner (sole customer contact)"
+  },
+  "services": [
+   "Garbage Removal",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Dumpster Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Falcone Enterprises provides dumpster rentals and snow removal services",
+  "owner_full_name": "Joe Falcone",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Joe, I came across Falcone Enterprises while looking at snow removal companies in Worcester and saw you've been going since 1994."
+ },
+ {
+  "place_id": "ChIJk9p2gzkH5IkR4kZcfSkpgFA",
+  "business_name": "Black Belt Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/holden/profile/landscape-maintenance/black-belt-landscaping-0261-329040",
+    "quote": "Mr. Alex Bickerstaff, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 868-6719",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/holden/profile/landscape-maintenance/black-belt-landscaping-0261-329040",
+    "quote": "Phone: (508) 868-6719"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/holden/profile/landscape-maintenance/black-belt-landscaping-0261-329040",
+   "quote": "Customer Contacts: Mr. Alex Bickerstaff, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Maintenance",
+   "Landscape Contractors",
+   "Landscaping Clean Up",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: services are lawn care, yard cleanups, bed preparation, over seeding, aeration, pruning",
+  "owner_full_name": "Alex Bickerstaff",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Alex, I came across Black Belt Landscaping while looking at snow removal companies in Holden and saw you've been going since 2012."
+ },
+ {
+  "place_id": "ChIJ6wEg4ogH5IkRAuCqMtoeDWo",
+  "business_name": "Twins Lawn Service",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/sterling/profile/landscape-contractors/twins-lawn-service-llc-0261-321624",
+    "quote": "Mr. Brandon Fusaro, Co-Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 459-1534",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/sterling/profile/landscape-contractors/twins-lawn-service-llc-0261-321624",
+    "quote": "Phone: (508) 459-1534"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Twins Lawn Service provides lawn and landscape services, including residential and commercial maintenance",
+  "owner_full_name": "Brandon Fusaro",
+  "owner_role": "Co-Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Brandon, I came across Twins Lawn Service while looking at snow removal companies in Sterling and saw you've been going since 2005."
+ },
+ {
+  "place_id": "ChIJCUgYEK4a5IkRqFb8DgEQdb8",
+  "business_name": "Windle Landscaping & Construction, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/sutton/profile/landscape-design/windle-landscaping-construction-inc-0261-216721",
+    "quote": "Mr. Christopher Windle, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 865-5999",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/sutton/profile/landscape-design/windle-landscaping-construction-inc-0261-216721",
+    "quote": "Phone: (508) 865-5999"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/sutton/profile/landscape-design/windle-landscaping-construction-inc-0261-216721",
+   "quote": "Customer Contacts: Mr. Christopher Windle, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Design"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Design",
+  "owner_full_name": "Christopher Windle",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Christopher, I came across Windle Landscaping & Construction, Inc. while looking at snow removal companies in Millbury and saw you've been going since 2004."
+ },
+ {
+  "place_id": "ChIJuZ-XQEs2sKMRYFLGDy5m6Jg",
+  "business_name": "Augusta Lawn Care & Snow Removal Services of South Denver",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/denver/profile/lawn-care/augusta-lawn-care-snow-removal-services-of-south-denver-1296-1000196084",
+    "quote": "Thomas E. Salazar, Member"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 626-8525",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/denver/profile/lawn-care/augusta-lawn-care-snow-removal-services-of-south-denver-1296-1000196084",
+    "quote": "Phone: (303) 626-8525"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/denver/profile/lawn-care/augusta-lawn-care-snow-removal-services-of-south-denver-1296-1000196084",
+   "quote": "Customer Contacts: Thomas E. Salazar, Member (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "owner_full_name": "Thomas E. Salazar",
+  "owner_role": "Member",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Thomas, I came across Augusta Lawn Care & Snow Removal Services of South Denver while looking at snow removal companies in Denver and saw you've been going since 2019."
+ },
+ {
+  "place_id": "ChIJMRdqy4J4bIcR3k8celfMAvY",
+  "business_name": "Snow Plowing Denver",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/golden/profile/snow-removal-services/rocky-mountain-snow-removal-1296-90169599",
+    "quote": "Mr. Gregory Bennett, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(720) 238-1359",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/golden/profile/snow-removal-services/rocky-mountain-snow-removal-1296-90169599",
+    "quote": "Phone: (720) 238-1359"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/golden/profile/snow-removal-services/rocky-mountain-snow-removal-1296-90169599",
+   "quote": "Customer Contacts: Mr. Gregory Bennett, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "Gregory Bennett",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "8 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Gregory, I came across Snow Plowing Denver in Wheat Ridge and saw you've got a 4.0-star rating on Google, but only 8 reviews so far."
+ },
+ {
+  "place_id": "ChIJ_SV8YeyAa4cRTQ2MbRSJRgU",
+  "business_name": "Sabell's Snow Plowing & Landscaping Service Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/lakewood/profile/snow-removal-services/sabells-snow-plowing-landscaping-service-inc-1296-31529",
+    "quote": "Mr. Nicholas R. Sabell, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 936-9455",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/lakewood/profile/snow-removal-services/sabells-snow-plowing-landscaping-service-inc-1296-31529",
+    "quote": "Phone: (303) 936-9455"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/lakewood/profile/snow-removal-services/sabells-snow-plowing-landscaping-service-inc-1296-31529",
+   "quote": "Customer Contacts: Mr. Nicholas R. Sabell, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services",
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services, Lawn Maintenance",
+  "owner_full_name": "Nicholas R. Sabell",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "24 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Nicholas, I came across Sabell's Snow Plowing & Landscaping Service Inc in Denver and saw you've got a 3.8-star rating on Google, but only 24 reviews so far."
+ },
+ {
+  "place_id": "ChIJpa3BpcKHa4cRJQHQXS8byY8",
+  "business_name": "Martinson Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/thornton/profile/snow-removal-services/martinson-snow-removal-inc-1296-9037016",
+    "quote": "Mr. Larry Martinson, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 424-3708",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/thornton/profile/snow-removal-services/martinson-snow-removal-inc-1296-9037016",
+    "quote": "Phone: (303) 424-3708"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/thornton/profile/snow-removal-services/martinson-snow-removal-inc-1296-9037016",
+   "quote": "Customer Contacts: Mr. Larry Martinson, President (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services",
+   "Landscape Maintenance",
+   "Commercial Landscape Contractors",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Martinson Snow Removal offers snow removal and landscaping services.",
+  "owner_full_name": "Larry Martinson",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "20 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Larry, I came across Martinson Services in Thornton and saw you've got a 4.4-star rating on Google, but only 20 reviews so far."
+ },
+ {
+  "place_id": "ChIJm3s7aHZ_bIcRoXKxouoC7lM",
+  "business_name": "Denver Sprinkler and Landscape inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/denver/profile/landscape-contractors/denver-sprinkler-and-landscape-inc-1296-90227429",
+    "quote": "Mr. Ramon Robles, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 993-8717",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/denver/profile/landscape-contractors/denver-sprinkler-and-landscape-inc-1296-90227429",
+    "quote": "Phone: (303) 993-8717"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/denver/profile/landscape-contractors/denver-sprinkler-and-landscape-inc-1296-90227429",
+   "quote": "Customer Contacts: Mr. Ramon Robles, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services, Commercial Snow Removal Services",
+  "owner_full_name": "Ramon Robles",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Ramon, I came across Denver Sprinkler and Landscape inc. while looking at snow removal companies in Englewood and saw you've been going since 2011."
+ },
+ {
+  "place_id": "ChIJ4zH4gVt3bIcRVT6BRwJeegc",
+  "business_name": "D J's Snowplowing & Maintenance Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/denver/profile/excavating-contractors/djs-snowplowing-maintenance-inc-1296-3083",
+    "quote": "Mr. Lee DeJohngh, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 289-7000",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/denver/profile/excavating-contractors/djs-snowplowing-maintenance-inc-1296-3083",
+    "quote": "Phone: (303) 289-7000"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Excavating Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Excavating Contractors, Snow Removal Services",
+  "owner_full_name": "Lee DeJohngh",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Lee, I came across D J's Snowplowing & Maintenance Inc while looking at snow removal companies in Denver, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJiaD_RHaGbIcRU_pZLjaSyrs",
+  "business_name": "Ace of Spades Gardening & Design",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/englewood/profile/landscape-design/ace-of-spades-garden-design-1296-90258713",
+    "quote": "Mr. Zack Fanth, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(720) 665-5458",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/englewood/profile/landscape-design/ace-of-spades-garden-design-1296-90258713",
+    "quote": "Phone: (720) 665-5458"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/englewood/profile/landscape-design/ace-of-spades-garden-design-1296-90258713",
+   "quote": "Customer Contacts: Mr. Zack Fanth, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Design",
+   "Landscape Contractors",
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape and Design",
+  "owner_full_name": "Zack Fanth",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Zack, I came across Ace of Spades Gardening & Design while looking at snow removal companies in Denver and saw you've been going since 2017."
+ },
+ {
+  "place_id": "ChIJPaFxpSGHa4cRta14iKba1gk",
+  "business_name": "Elite Landscape Pro",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/denver/profile/landscape-contractors/aylor-landscape-1296-90270572",
+    "quote": "Mr. Mark Aylor, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 888-9122",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/denver/profile/landscape-contractors/aylor-landscape-1296-90270572",
+    "quote": "Phone: (303) 888-9122"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/denver/profile/landscape-contractors/aylor-landscape-1296-90270572",
+   "quote": "Customer Contacts: Mr. Mark Aylor, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Mark Aylor",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mark, I came across Elite Landscape Pro while looking at snow removal companies in Wheat Ridge and saw you've been going since 2017."
+ },
+ {
+  "place_id": "ChIJh6DWMC54bIcRobiKmc3pbj0",
+  "business_name": "DCPS | Commercial Property Services",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(720) 575-3277",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/commerce-city/profile/commercial-property-management/denver-commercial-property-services-1296-1000126392",
+    "quote": "Phone: (720) 575-3277"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Commercial Property Management",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Commercial Property Management",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ }
+]

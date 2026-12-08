@@ -51,7 +51,11 @@ def main():
                       "mime": MIME.get(os.path.splitext(p)[1], "application/octet-stream"),
                       "file_ref": f"sha256:{h}:{p}", "drive_link": drive.get(key, ""), "repo_link": repo_link(rel)})
     subject = cfg["delivery"]["email_subject"].format(date=date)
-    rows = [("Total verified leads (call list)", s["total_verified_leads"]),
+    blank = s.get("owner_name_blank_rows", 0)
+    rows = [("Numbers to dial (call list)", s.get("call_list_rows", s["total_verified_leads"])),
+            ("  with verified Owner Name", s.get("call_list_rows", 0) - blank),
+            ("  Owner Name blank (ask for the owner)", blank),
+            ("Verified owner leads (owner line)", s["total_verified_leads"]),
             ("Verified owner direct numbers", s["verified_owner_direct"]),
             ("Owner-operated business numbers", s["verified_owner_operated"]),
             ("General business numbers (backup list)", s["general_business_numbers"]),
@@ -63,7 +67,11 @@ def main():
                                f"free-tier covers the first 1,000/month). No paid data providers.")]
     shortfall = (f"<p><b>Shortfall: {s['shortfall']} below the {s['target']} target.</b> Only leads that passed every "
                  f"owner and phone check are included. Top reasons: " +
-                 html.escape("; ".join(f"{k} ({v})" for k, v in list(s["rejection_reasons"].items())[:4])) + "</p>") if s["shortfall"] else ""
+                 html.escape("; ".join(f"{k} ({v})" for k, v in list(s["rejection_reasons"].items())[:4])) + "</p>") if s["shortfall"] and not blank else ""
+    if blank:
+        shortfall = (f"<p><b>{s['call_list_rows']} numbers to dial.</b> Verified owners come first. The last {blank} rows are "
+                     "real numbers each business publishes on its Google Business Profile, but no source confirmed the owner, "
+                     "so Owner Name is blank: ask for the owner on the call. Nothing was guessed.</p>")
     links = "".join(
         f"<li>{html.escape(f['label'])}: <b>{html.escape(f['filename'])}</b>"
         + (f" (<a href=\"{f['drive_link']}\">Google Drive</a>)" if f["drive_link"] else "")
@@ -75,7 +83,8 @@ def main():
                  "<p style='color:#666'>Before dialling: scrub against the National DNC Registry and state lists; honour "
                  "opt-outs (add them to leads/master/suppression.csv). SCOUT never calls, texts or emails prospects.</p>")
     body_txt = subject + "\n\n" + "\n".join(f"{k}: {v}" for k, v in rows) + "\n\n" + \
-        (f"Shortfall: {s['shortfall']} below target; only fully verified leads included.\n\n" if s["shortfall"] else "") + \
+        (f"Last {blank} rows: real Google-listed business numbers, owner not yet verified, Owner Name blank (ask for the owner).\n\n" if blank else
+         f"Shortfall: {s['shortfall']} below target; only fully verified leads included.\n\n" if s["shortfall"] else "") + \
         "Files:\n" + "\n".join(f"- {f['label']}: {f['filename']} {f['drive_link'] or f['repo_link']}" for f in files)
     hp = os.path.join(sc.ROOT, "leads", "reports", f"{pre}_EMAIL.html")
     tp = os.path.join(sc.ROOT, "leads", "reports", f"{pre}_EMAIL.txt")

@@ -1,0 +1,429 @@
+[
+ {
+  "place_id": "ChIJL_MYbAJvykwRIPjxmVUYyfI",
+  "business_name": "Eric's Excavating, Inc.",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(802) 863-9027",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/colchester/profile/excavating-contractors/erics-excavating-inc-0021-181916",
+    "quote": "Phone: (802) 863-9027"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Excavating Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Excavating Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "11 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJLfRPZWhwykwRyV6yb3PD9OA",
+  "business_name": "All Seasons Excavating Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/vt/colchester/profile/excavating-contractors/all-seasons-excavating-0021-124144",
+    "quote": "Mr. Robby E Mazza, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(802) 655-3976",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/colchester/profile/excavating-contractors/all-seasons-excavating-0021-124144",
+    "quote": "Phone: (802) 655-3976"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/vt/colchester/profile/excavating-contractors/all-seasons-excavating-0021-124144",
+   "quote": "Customer Contacts: Mr. Robby E Mazza, President (sole customer contact)"
+  },
+  "services": [
+   "Excavating Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Excavating Contractors",
+  "owner_full_name": "Robby E Mazza",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Robby, I came across All Seasons Excavating Inc. while looking at snow removal companies in Colchester, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJbwFXnwubskwRAWjK96O9g1Y",
+  "business_name": "L S T Landscaping Inc.",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(207) 878-1578",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/portland/profile/landscape-contractors/l-s-t-landscaping-inc-0021-62832",
+    "quote": "Phone: (207) 878-1578"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: a landscaping contractor specializing in condos, commercial and residential lawn care and maintenance",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJ_7PcwCeRskwRj5LKWKV1yJA",
+  "business_name": "207 Landscaping Tree Service, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/saco/profile/arborist/207-landscaping-tree-service-llc-0021-136332",
+    "quote": "Mr. Celedonio Chinchilla, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 332-7048",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/saco/profile/arborist/207-landscaping-tree-service-llc-0021-136332",
+    "quote": "Phone: (207) 332-7048"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/saco/profile/arborist/207-landscaping-tree-service-llc-0021-136332",
+   "quote": "Customer Contacts: Mr. Celedonio Chinchilla, Owner (sole customer contact)"
+  },
+  "services": [
+   "Arborist"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Arborist",
+  "owner_full_name": "Celedonio Chinchilla",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Celedonio, I came across 207 Landscaping Tree Service, LLC while looking at snow removal companies in Gorham and saw you've been going since 2012."
+ },
+ {
+  "place_id": "ChIJT7Z-98OfskwRPlNWP2mSf7A",
+  "business_name": "Evergreen Yard Care Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/waterville/profile/landscape-architect/evergreen-yard-care-inc-0021-515616",
+    "quote": "Rocky Gravel, Founder"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 216-1995",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/waterville/profile/landscape-architect/evergreen-yard-care-inc-0021-515616",
+    "quote": "Phone: (207) 216-1995"
+   },
+   {
+    "number": "(207) 877-3143",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/waterville/profile/landscape-architect/evergreen-yard-care-inc-0021-515616",
+    "quote": "Phone: (207) 877-3143"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/waterville/profile/landscape-architect/evergreen-yard-care-inc-0021-515616",
+   "quote": "Customer Contacts: Rocky Gravel, Founder (sole customer contact)"
+  },
+  "services": [
+   "Landscape Architect"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Architect",
+  "owner_full_name": "Rocky Gravel",
+  "owner_role": "Founder",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "19 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Rocky, I came across Evergreen Yard Care Inc. in South Portland and saw you've got a 4.8-star rating on Google, but only 19 reviews so far."
+ },
+ {
+  "place_id": "ChIJpajrDgWNskwRgEGutCIufAQ",
+  "business_name": "AC Yard Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/gorham/profile/landscape-contractors/ac-yard-services-llc-0021-126200",
+    "quote": "Mr. Justin Hayden, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 712-5554",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/gorham/profile/landscape-contractors/ac-yard-services-llc-0021-126200",
+    "quote": "Phone: (207) 712-5554"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/gorham/profile/landscape-contractors/ac-yard-services-llc-0021-126200",
+   "quote": "Customer Contacts: Mr. Justin Hayden, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Many of our commercial & residential customers are on annual plans where we provide service for all seasons",
+  "owner_full_name": "Justin Hayden",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Justin, I came across AC Yard Services while looking at snow removal companies in Windham and saw you've been going since 2007."
+ },
+ {
+  "place_id": "ChIJccXL9AibskwR0Vu_JcO2Y70",
+  "business_name": "Piscataqua Landscaping & Tree Service",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/portland/profile/landscape-contractors/seabreeze-property-services-0021-92783",
+    "quote": "Mr. Chris Raifsnider, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 775-3454",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/portland/profile/landscape-contractors/seabreeze-property-services-0021-92783",
+    "quote": "Phone: (207) 775-3454"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Chris Raifsnider",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Chris, I came across Piscataqua Landscaping & Tree Service while looking at snow removal companies in Portland and saw you've been going since 1988."
+ },
+ {
+  "place_id": "ChIJ723-qM2eskwR3ChqZZ0-1lw",
+  "business_name": "J.L.P. Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/south-portland/profile/property-maintenance/j-l-p-services-0021-119669",
+    "quote": "Mr. Joe Peck, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 773-3605",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/south-portland/profile/property-maintenance/j-l-p-services-0021-119669",
+    "quote": "Phone: (207) 773-3605"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/south-portland/profile/property-maintenance/j-l-p-services-0021-119669",
+   "quote": "Customer Contacts: Mr. Joe Peck, Owner (sole customer contact)"
+  },
+  "services": [
+   "Property Maintenance",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: J.L.P. Services provides property maintenance services, including lawn care, landscaping, snow plowing",
+  "owner_full_name": "Joe Peck",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "10 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Joe, I came across J.L.P. Services in South Portland and saw you've got a 4.3-star rating on Google, but only 10 reviews so far."
+ },
+ {
+  "place_id": "ChIJtdbBjC2askwRsDxVg4bTEeQ",
+  "business_name": "T.W. Enterprises, Inc Tree & Landscaping Co.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/westbrook/profile/landscape-contractors/tw-enterprises-inc-tree-landscape-company-0021-92296",
+    "quote": "Mr. Tom Wight, Principal"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 856-0046",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/westbrook/profile/landscape-contractors/tw-enterprises-inc-tree-landscape-company-0021-92296",
+    "quote": "Phone: (207) 856-0046"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/westbrook/profile/landscape-contractors/tw-enterprises-inc-tree-landscape-company-0021-92296",
+   "quote": "Customer Contacts: Mr. Tom Wight, Principal (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Tom Wight",
+  "owner_role": "Principal",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tom, I came across T.W. Enterprises, Inc Tree & Landscaping Co. while looking at snow removal companies in Westbrook and saw you've been going since 2002."
+ },
+ {
+  "place_id": "ChIJPXMGgT2bskwRkv2qIGwhe-E",
+  "business_name": "Willie C. & Sons Landscaping",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(207) 319-2038",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/topsham/profile/landscape-contractors/willie-c-sons-landscaping-0021-513289",
+    "quote": "Phone: (207) 319-2038"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJ7Sjtp6qbskwRPVAtxdnw2AI",
+  "business_name": "Nelson Company",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/portland/profile/construction-services/nelson-property-services-0021-331838",
+    "quote": "Mr. Bob Nelson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 887-9468",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/portland/profile/construction-services/nelson-property-services-0021-331838",
+    "quote": "Phone: (207) 887-9468"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/portland/profile/construction-services/nelson-property-services-0021-331838",
+   "quote": "Customer Contacts: Mr. Bob Nelson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Construction Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Construction Services",
+  "owner_full_name": "Bob Nelson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Bob, I came across Nelson Company while looking at snow removal companies in Portland and saw you've been going since 2014."
+ },
+ {
+  "place_id": "ChIJtXN5WxicskwRfIV-OHcG5AI",
+  "business_name": "West End Property Preservation",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(207) 318-1904",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/portland/profile/handyman/west-end-property-preservation-0021-438767",
+    "quote": "Phone: (207) 318-1904"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Handyman"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Handyman",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "10 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJjRCT58eeskwRdoVyf1qf1kI",
+  "business_name": "Spiritual Workers in a Physical World, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/s-portland/profile/property-maintenance/spiritual-workers-in-a-physical-world-inc-0021-142227",
+    "quote": "Mr. John Pinette, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 773-4660",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/s-portland/profile/property-maintenance/spiritual-workers-in-a-physical-world-inc-0021-142227",
+    "quote": "Phone: (207) 773-4660"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/s-portland/profile/property-maintenance/spiritual-workers-in-a-physical-world-inc-0021-142227",
+   "quote": "Customer Contacts: Mr. John Pinette, Owner (sole customer contact)"
+  },
+  "services": [
+   "Property Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Property Maintenance",
+  "owner_full_name": "John Pinette",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "20 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey John, I came across Spiritual Workers in a Physical World, Inc. in South Portland and saw you've got a 4.5-star rating on Google, but only 20 reviews so far."
+ }
+]

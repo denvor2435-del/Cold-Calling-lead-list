@@ -1,0 +1,452 @@
+[
+ {
+  "place_id": "ChIJ47daF5f7DogR4Ai749LndH0",
+  "business_name": "Lockhart's Landscaping & Maintenance, Inc.",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(630) 499-1326",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/aurora/profile/lawn-maintenance/lockharts-landscaping-maintnance-0654-88031887",
+    "quote": "Phone: (630) 499-1326"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Maintenance, Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJpeOshTz3DogRufcrXbUHA-M",
+  "business_name": "Willow Glen Landscape, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/il/naperville/profile/lawn-maintenance/willow-glen-lawn-landscape-inc-0654-88261495",
+    "quote": "Tom Behrendt, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(630) 742-8460",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/naperville/profile/lawn-maintenance/willow-glen-lawn-landscape-inc-0654-88261495",
+    "quote": "Phone: (630) 742-8460"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/il/naperville/profile/lawn-maintenance/willow-glen-lawn-landscape-inc-0654-88261495",
+   "quote": "Customer Contacts: Tom Behrendt, President (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance",
+   "Landscape Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Maintenance, Landscape Maintenance",
+  "owner_full_name": "Tom Behrendt",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tom, I came across Willow Glen Landscape, Inc. while looking at snow removal companies in Naperville and saw you've been going since 2002."
+ },
+ {
+  "place_id": "ChIJeX7gMdJVDogR0U-MpO9xqJE",
+  "business_name": "Schmitt's Landscape Company",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/il/wheaton/profile/landscape-contractors/schmitts-landscape-company-0654-88280554",
+    "quote": "Mr. Mark Schmitt, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(630) 469-0607",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/wheaton/profile/landscape-contractors/schmitts-landscape-company-0654-88280554",
+    "quote": "Phone: (630) 469-0607"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/il/wheaton/profile/landscape-contractors/schmitts-landscape-company-0654-88280554",
+   "quote": "Customer Contacts: Mr. Mark Schmitt, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Mark Schmitt",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mark, I came across Schmitt's Landscape Company while looking at snow removal companies in Wheaton and saw you've been going since 1991."
+ },
+ {
+  "place_id": "ChIJLS2KLDVRDogR4ULkNfx-tl4",
+  "business_name": "Montano's Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/il/lisle/profile/landscape-contractors/montanos-nursery-landscape-0654-88269641",
+    "quote": "JUAN MONTANO, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(630) 271-9709",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/lisle/profile/landscape-contractors/montanos-nursery-landscape-0654-88269641",
+    "quote": "Phone: (630) 271-9709"
+   },
+   {
+    "number": "(630) 906-9100",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/lisle/profile/landscape-contractors/montanos-nursery-landscape-0654-88269641",
+    "quote": "Phone: (630) 906-9100"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/il/lisle/profile/landscape-contractors/montanos-nursery-landscape-0654-88269641",
+   "quote": "Customer Contacts: JUAN MONTANO, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "JUAN MONTANO",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey JUAN, I came across Montano's Landscaping while looking at snow removal companies in Naperville."
+ },
+ {
+  "place_id": "ChIJ_6n9VCYL04kRqYb6kGapZCE",
+  "business_name": "Nick's Mowing Service Complete Landscaping Service LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(716) 523-0219",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/west-seneca/profile/lawn-maintenance/nicks-mowing-service-0041-235976067",
+    "quote": "Phone: (716) 523-0219"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJ7TsMlPKosiIRMs84OdlcMGY",
+  "business_name": "Starlite Snow Removal & Lawn Care LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ny/buffalo/profile/landscape-contractors/starlite-snow-removal-lawn-care-0041-236013994",
+    "quote": "Mr. Rasson Humphrey, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(716) 348-8597",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/buffalo/profile/landscape-contractors/starlite-snow-removal-lawn-care-0041-236013994",
+    "quote": "Phone: (716) 348-8597"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ny/buffalo/profile/landscape-contractors/starlite-snow-removal-lawn-care-0041-236013994",
+   "quote": "Customer Contacts: Mr. Rasson Humphrey, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractor, Lawn Maintenance, Spring/Fall Cleanups, Snow Removal Services",
+  "owner_full_name": "Rasson Humphrey",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Rasson, I came across Starlite Snow Removal & Lawn Care LLC while looking at snow removal companies in Buffalo, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJJzQo3ZUP04kRqxtFxH3mpJs",
+  "business_name": "Carsons Snow Plowing LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ny/buffalo/profile/commercial-snow-removal-service/carsons-snowplowing-0041-236012930",
+    "quote": "Mr. Kyle D Carson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(716) 939-7257",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/buffalo/profile/commercial-snow-removal-service/carsons-snowplowing-0041-236012930",
+    "quote": "Phone: (716) 939-7257"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ny/buffalo/profile/commercial-snow-removal-service/carsons-snowplowing-0041-236012930",
+   "quote": "Customer Contacts: Mr. Kyle D Carson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Commercial Snow Removal Services",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal. Commercial Snow Removal. Sidewalk Shoveling.",
+  "owner_full_name": "Kyle D Carson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Kyle, I came across Carsons Snow Plowing LLC while looking at snow removal companies in Buffalo, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJG-xVFmty04kRaCHMB5HYfCo",
+  "business_name": "Stonish's Lawn Care & Snowplowing, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ny/amherst/profile/commercial-snow-removal-service/stonishs-lawn-care-snowplowing-inc-0041-63000804",
+    "quote": "Mr. Mark Stonish, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(716) 835-1858",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/amherst/profile/commercial-snow-removal-service/stonishs-lawn-care-snowplowing-inc-0041-63000804",
+    "quote": "Phone: (716) 835-1858"
+   },
+   {
+    "number": "(716) 836-8160",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/amherst/profile/commercial-snow-removal-service/stonishs-lawn-care-snowplowing-inc-0041-63000804",
+    "quote": "Phone: (716) 836-8160"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ny/amherst/profile/commercial-snow-removal-service/stonishs-lawn-care-snowplowing-inc-0041-63000804",
+   "quote": "Customer Contacts: Mr. Mark Stonish, President (sole customer contact)"
+  },
+  "services": [
+   "Commercial Snow Removal Services",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn maintenance, landscape installation and maintenance, hardscaping, snow plowing, snow removal, salting.",
+  "owner_full_name": "Mark Stonish",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mark, I came across Stonish's Lawn Care & Snowplowing, Inc. while looking at snow removal companies in Amherst and saw you've been going since 1985."
+ },
+ {
+  "place_id": "ChIJZT9yU7Zz04kRMW9sW_KfrOE",
+  "business_name": "Big Rock Landscaping and Snowplowing, Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ny/tonawanda/profile/landscape-maintenance/big-rock-landscaping-snowplowing-inc-0041-236028446",
+    "quote": "Ms. Michelle Lee-Wyzykowski, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(716) 807-5430",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/tonawanda/profile/landscape-maintenance/big-rock-landscaping-snowplowing-inc-0041-236028446",
+    "quote": "Phone: (716) 807-5430"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ny/tonawanda/profile/landscape-maintenance/big-rock-landscaping-snowplowing-inc-0041-236028446",
+   "quote": "Customer Contacts: Ms. Michelle Lee-Wyzykowski, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: About: landscaping, lawn maintenance, snow plowing. Products and Services: Landscaping, Snow Removal",
+  "owner_full_name": "Michelle Lee-Wyzykowski",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "20 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Michelle, I came across Big Rock Landscaping and Snowplowing, Inc in Tonawanda and saw you've got a 4.8-star rating on Google, but only 20 reviews so far."
+ },
+ {
+  "place_id": "ChIJE_YHFoYN04kRWq6z1byeIsY",
+  "business_name": "Calandra Landscaping and Snowplow",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(716) 559-6554",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/buffalo/profile/landscape-contractors/calandra-landscaping-and-snowplow-0041-236017223",
+    "quote": "Phone: (716) 559-6554"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJl1Tk-nhz04kR4ORSk1zWxvs",
+  "business_name": "Knight\u2019s Landscaping & Snow Removal",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(716) 390-6166",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/tonawanda/profile/landscape-contractors/knights-landscaping-snow-removal-0041-236007380",
+    "quote": "Phone: (716) 390-6166"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Leaf Removal, Snow Removal, Ice Prevention and more!",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "9 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJr1xQV8xz04kRZx_Dw33GMXo",
+  "business_name": "Tolsma Landscaping Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ny/buffalo/profile/commercial-landscape-contractors/tolsma-landscaping-services-nursery-0041-236001138",
+    "quote": "Mr. Griffin Tolsma, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(716) 480-9262",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/buffalo/profile/commercial-landscape-contractors/tolsma-landscaping-services-nursery-0041-236001138",
+    "quote": "Phone: (716) 480-9262"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ny/buffalo/profile/commercial-landscape-contractors/tolsma-landscaping-services-nursery-0041-236001138",
+   "quote": "Customer Contacts: Mr. Griffin Tolsma, Owner (sole customer contact)"
+  },
+  "services": [
+   "Commercial Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Commercial & Residential, Landscaping, Hardscape, Lawn Maintenance, Snow & Ice Management",
+  "owner_full_name": "Griffin Tolsma",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "24 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Griffin, I came across Tolsma Landscaping Services in Amherst and saw you've got a 4.7-star rating on Google, but only 24 reviews so far."
+ },
+ {
+  "place_id": "ChIJO_lCG-Vy04kRoTMs3-XZkOE",
+  "business_name": "Reinhart Enterprises Landscaping and Lawn Care, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ny/buffalo/profile/landscape-contractors/reinhart-enterprises-landscaping-and-lawn-care-llc-0041-235967708",
+    "quote": "Mr. Nicholas J. Reinhart, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(716) 207-2352",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ny/buffalo/profile/landscape-contractors/reinhart-enterprises-landscaping-and-lawn-care-llc-0041-235967708",
+    "quote": "Phone: (716) 207-2352"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal, Snow Plowing And Sidewalk Services And Salting",
+  "owner_full_name": "Nicholas J. Reinhart",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Nicholas, I came across Reinhart Enterprises Landscaping and Lawn Care, LLC while looking at snow removal companies in Amherst and saw you've been going since 2009."
+ }
+]

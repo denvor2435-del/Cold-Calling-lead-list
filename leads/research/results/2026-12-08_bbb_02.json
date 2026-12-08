@@ -1,0 +1,422 @@
+[
+ {
+  "place_id": "ChIJNW75IEkus1IRD2LKdPDjucA",
+  "business_name": "KG Landscape Management",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-maintenance/kg-landscape-management-0704-96341403",
+    "quote": "Kent Gliadon, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(763) 568-7251",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-maintenance/kg-landscape-management-0704-96341403",
+    "quote": "Phone: (763) 568-7251"
+   },
+   {
+    "number": "(612) 669-9607",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-maintenance/kg-landscape-management-0704-96341403",
+    "quote": "Other Phone: (612) 669-9607"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-maintenance/kg-landscape-management-0704-96341403",
+   "quote": "Customer Contacts: Kent Gliadon, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: has offered landscaping, lawn care, snow removal, and landscape design to Minneapolis properties since 2003",
+  "owner_full_name": "Kent Gliadon",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Kent, I came across KG Landscape Management while looking at snow removal companies in Minneapolis and saw you've been going since 2003."
+ },
+ {
+  "place_id": "ChIJk5a9htQn9ocR1c0DOwk9EYI",
+  "business_name": "3 Bears Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-contractors/3-bears-landscaping--0704-1000048339",
+    "quote": "Brandon Serpette, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(612) 806-3012",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-contractors/3-bears-landscaping--0704-1000048339",
+    "quote": "Phone: (612) 806-3012"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Brandon Serpette",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Brandon, I came across 3 Bears Landscaping while looking at snow removal companies in Minneapolis and saw you've been going since 2015."
+ },
+ {
+  "place_id": "ChIJRez7XUpKs1IRrQNdR8QR_SU",
+  "business_name": "TCOS (Twin City Outdoor Services)",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/snow-removal-services/twin-city-outdoor-services-inc-0704-96155163",
+    "quote": "John Hanks, Owner / Manager"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(763) 235-2400",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/snow-removal-services/twin-city-outdoor-services-inc-0704-96155163",
+    "quote": "Phone: (763) 235-2400"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: the business offers snow removal services",
+  "owner_full_name": "John Hanks",
+  "owner_role": "Owner / Manager",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "23 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey John, I came across TCOS (Twin City Outdoor Services) in Plymouth and saw you've got a 4.6-star rating on Google, but only 23 reviews so far."
+ },
+ {
+  "place_id": "ChIJjX37he4xs1IRW_XRBKKBjfk",
+  "business_name": "Arise Outdoor Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-design/arise-outdoor-services-llc-0704-1000079204",
+    "quote": "Joshua Prescher, Co-Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(763) 219-5148",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-design/arise-outdoor-services-llc-0704-1000079204",
+    "quote": "Phone: (763) 219-5148"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/minneapolis/profile/landscape-design/arise-outdoor-services-llc-0704-1000079204",
+   "quote": "Customer Contacts: Joshua Prescher, Co-Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Design"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Design",
+  "owner_full_name": "Joshua Prescher",
+  "owner_role": "Co-Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Joshua, I came across Arise Outdoor Services while looking at snow removal companies in Minneapolis."
+ },
+ {
+  "place_id": "ChIJt4-Zi6sDBYgRaovCSBUDJNE",
+  "business_name": "Snow Watchers Solutions LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/wi/milwaukee/profile/commercial-snow-removal-service/snow-watchers-solutions-0694-1000074281",
+    "quote": "Shadell L. Burks, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(262) 685-8880",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/milwaukee/profile/commercial-snow-removal-service/snow-watchers-solutions-0694-1000074281",
+    "quote": "Phone: (262) 685-8880"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/wi/milwaukee/profile/commercial-snow-removal-service/snow-watchers-solutions-0694-1000074281",
+   "quote": "Customer Contacts: Shadell L. Burks, Owner (sole customer contact)"
+  },
+  "services": [
+   "Commercial Snow Removal Services",
+   "Landscape Maintenance",
+   "Snow Removal Services",
+   "Salt",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: provides Snow removal services for commercial businesses includes snow removal and salt services",
+  "owner_full_name": "Shadell L. Burks",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "9 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Shadell, I came across Snow Watchers Solutions LLC in Milwaukee and saw you've got a 5.0-star rating on Google, but only 9 reviews so far."
+ },
+ {
+  "place_id": "ChIJSRNoWwUDBYgRxjq95K08DIY",
+  "business_name": "Lawn and Snow Pros",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(414) 308-2704",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/milwaukee/profile/not-elsewhere-classified/lawn-and-snow-pros-0694-1000074682",
+    "quote": "Phone: (414) 308-2704"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Not Elsewhere Classified"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: We offer landscape maintenance packages throughout the Milwaukee, WI area.",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJnQD9I8oCBYgRN6JIXX--Dnk",
+  "business_name": "WayBetter Landscaping & Snowplowing LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(414) 795-3610",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/milwaukee/profile/landscape-contractors/waybetter-landscaping-snowplowing-llc-0694-1000036150",
+    "quote": "Phone: (414) 795-3610"
+   },
+   {
+    "number": "(414) 356-1651",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/milwaukee/profile/landscape-contractors/waybetter-landscaping-snowplowing-llc-0694-1000036150",
+    "quote": "Other Phone: (414) 356-1651"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJAQAAAAMZBYgRpfQIn5RyB0s",
+  "business_name": "Tree & Snow Removal Services",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(414) 215-4499",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/menomonee-falls/profile/tree-service/tree-snow-removal-services-0694-1000067170",
+    "quote": "Phone: (414) 215-4499"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Tree Services",
+   "Tree Pruning Service",
+   "Tree Removal"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Tree, stump and snow removal service, located in Menomonee Falls, WI.",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJlxlTBocBBYgR7tjoYW2ErII",
+  "business_name": "JL Property Services, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/wi/menomonee-falls/profile/landscape-contractors/jl-property-services-llc-0694-1000000882",
+    "quote": "Jacob Lutzow, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(262) 853-5621",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/menomonee-falls/profile/landscape-contractors/jl-property-services-llc-0694-1000000882",
+    "quote": "Phone: (262) 853-5621"
+   },
+   {
+    "number": "(414) 531-8715",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/menomonee-falls/profile/landscape-contractors/jl-property-services-llc-0694-1000000882",
+    "quote": "Other Phone: (414) 531-8715"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Lawn Maintenance",
+   "Landscape Maintenance",
+   "Snow Removal Services",
+   "Decorative Concrete",
+   "Lawn Installation"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: offers landscape services, lawn fertilizing, and decorative concrete curb edging for residences and businesses",
+  "owner_full_name": "Jacob Lutzow",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jacob, I came across JL Property Services, LLC while looking at snow removal companies in Menomonee Falls and saw you've been going since 2004."
+ },
+ {
+  "place_id": "ChIJf6ZJbEQdBYgRlkpU1G9Vo9A",
+  "business_name": "Details Premium Lawn Care and Snow Removal",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/wi/milwaukee/profile/snow-removal-services/details-affordable-lawn-care-and-snow-removal-llc-0694-1000046700",
+    "quote": "Billie C. Smith, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(414) 458-4796",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/milwaukee/profile/snow-removal-services/details-affordable-lawn-care-and-snow-removal-llc-0694-1000046700",
+    "quote": "Phone: (414) 458-4796"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/wi/milwaukee/profile/snow-removal-services/details-affordable-lawn-care-and-snow-removal-llc-0694-1000046700",
+   "quote": "Customer Contacts: Billie C. Smith, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services",
+   "Lawn Maintenance",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: offers snow removal, lawn care, Spring and Fall Clean up. Residential and Commercial.",
+  "owner_full_name": "Billie C. Smith",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Billie, I came across Details Premium Lawn Care and Snow Removal while looking at snow removal companies in Milwaukee and saw you've been going since 2019."
+ },
+ {
+  "place_id": "ChIJ2QlOo_QDBYgReWLWuBAfa2E",
+  "business_name": "Wells Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/wi/butler/profile/lawn-care/wells-landscaping-0694-1000060107",
+    "quote": "Damion L. Wells, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(414) 639-6171",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/butler/profile/lawn-care/wells-landscaping-0694-1000060107",
+    "quote": "Phone: (414) 639-6171"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/wi/butler/profile/lawn-care/wells-landscaping-0694-1000060107",
+   "quote": "Customer Contacts: Damion L. Wells, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care",
+   "Landscape Contractors",
+   "Lawn Maintenance",
+   "Landscape Maintenance",
+   "Gutter Cleaning",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: provides services for residential and commercial customers, including lawn care, landscape maintenance",
+  "owner_full_name": "Damion L. Wells",
+  "owner_role": "Owner",
+  "employees_estimate": "6",
+  "employees_basis": "BBB profile: number of employees",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Damion, I came across Wells Landscaping while looking at snow removal companies in Butler and saw you've been going since 2018."
+ },
+ {
+  "place_id": "ChIJy1JfJvIVBYgRpim-KbMy4VU",
+  "business_name": "E K Construction LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(414) 764-1100",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/south-milwaukee/profile/snow-removal-equipment/ek-construction-0694-44047109",
+    "quote": "Phone: (414) 764-1100"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Snow Removal Equipment"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Equipment",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website"
+ }
+]

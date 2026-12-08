@@ -90,8 +90,8 @@ def main():
         "SELECT * FROM leads WHERE status=? AND (delivered_date IS NULL OR delivered_date=?) "
         "ORDER BY score DESC, reviews DESC", (st, date))]  # same-day re-runs rebuild that day's files
     suppressed = 0
-    prim, back = [], []
-    for st, out in (("verified", prim), ("backup", back)):
+    prim, back, nums = [], [], []
+    for st, out in (("verified", prim), ("backup", back), ("number_only", nums)):
         for r in q(st):
             if call_phone(r) in sp or (r["domain"] and r["domain"] in sd) or r["norm_name"] in sn:
                 con.execute("UPDATE leads SET status='suppressed' WHERE id=?", (r["id"],)); suppressed += 1; continue
@@ -120,13 +120,18 @@ def main():
         return out
     prim = unique(prim)[: cfg["daily_target"]]
     back = unique(back)
+    fill = cfg.get("call_list", {}).get("fill_to_target_with_unverified_owner", False)
+    nums = unique(nums)[: max(0, cfg["daily_target"] - len(prim) - len(back))] if fill else []
+    # call list: verified owner lines, then verified owners on general lines, then published numbers (owner blank)
+    calls = (prim + back + nums)[: cfg["daily_target"]] if fill else prim
+    owner_name = lambda r: f"{r['owner_first']} {r['owner_last']}" if r.get("owner_first") and r["status"] != "number_only" else ""
     rejected = [dict(r) for r in con.execute("SELECT * FROM leads WHERE status='rejected' AND researched_date=?", (date,))]
 
     D = lambda *p: os.path.join(sc.ROOT, "leads", *p)
     pre = f"DNVRLEADS_{date}"
     # 1. clean call list: exactly three columns
     write_csv(D("daily", f"{pre}.csv"), ["Owner Name", "Phone", "Business Name"],
-              [[f"{r['owner_first']} {r['owner_last']}", call_phone(r), r["business_name"]] for r in prim])
+              [[owner_name(r), call_phone(r), r["business_name"]] for r in calls])
     # 2. master workbook
     mh = [h for h, _ in MASTER_COLS]
     rej_h = ["Business Name", "Phone", "Website", "City", "State", "Reason", "Owner (if found)", "Phone Type"]
@@ -135,13 +140,16 @@ def main():
     write_xlsx(D("daily", f"{pre}_MASTER.xlsx"), [
         ("Primary (owner line)", mh, [[val(r, s) for _, s in MASTER_COLS] for r in prim]),
         ("Backup (general line)", mh, [[val(r, s) for _, s in MASTER_COLS] for r in back]),
+        ("Number only (owner TBC)", mh, [[val(r, s) for _, s in MASTER_COLS] + [] for r in nums]),
         ("Rejected today", rej_h, rej_rows)])
     # 3. GoHighLevel
     tags_base = cfg["niche"]["ghl_tags"]
     ghl = []
-    for r in prim:
+    for r in calls:
         tags = tags_base + [f"Tier {r['tier']}", f"Added {date}"]
-        ghl.append([r["owner_first"], r["owner_last"], r["business_name"], call_phone(r), r["email"] or "", r["website"] or "",
+        if r["status"] == "number_only":
+            tags = tags + ["Owner Unverified"]
+        ghl.append([r["owner_first"] if r["status"] != "number_only" else "", r["owner_last"] if r["status"] != "number_only" else "", r["business_name"], call_phone(r), r["email"] or "", r["website"] or "",
                     r["city"], r["state"], r["zip"] or "", "US", ",".join(tags), r["score"], r["phone_type"],
                     r["opening"] or "", r["owner_source_url"]])
     write_csv(D("daily", f"{pre}_GHL.csv"), GHL_COLS, ghl)
@@ -168,12 +176,14 @@ def main():
     summary = {
         "date": date, "niche": cfg["niche"]["label"], "target": cfg["daily_target"],
         "total_verified_leads": len(prim), "backup_leads": len(back),
+        "call_list_rows": len(calls), "owner_name_blank_rows": max(0, len(calls) - len(prim) - len(back)),
+        "number_only_held_over": max(0, len(nums) - max(0, len(calls) - len(prim) - len(back))),
         "verified_owner_direct": cnt(prim, lambda r: r["phone_type"] == sc.PHONE_TYPES[0]),
         "verified_owner_operated": cnt(prim, lambda r: r["phone_type"] == sc.PHONE_TYPES[1]),
         "general_business_numbers": len(back),
         "a_tier": cnt(prim, lambda r: r["tier"] == "A"), "b_tier": cnt(prim, lambda r: r["tier"] == "B"),
         "c_tier": cnt(prim, lambda r: r["tier"] == "C"),
-        "states_covered": sorted({r["state"] for r in prim + back}),
+        "states_covered": sorted({r["state"] for r in prim + back + nums}),
         "candidates_researched": researched_today,
         "duplicates_removed": dup_disc + dupes, "suppressed": suppressed,
         "rejected": len(rejected), "rejection_reasons": dict(sorted(rej_reasons.items(), key=lambda x: -x[1])),
@@ -194,6 +204,9 @@ def main():
     L = [f"# DNVRLEADS | Daily research & verification report | {date}", "",
          f"Niche: **{summary['niche']}**. Target {summary['target']} verified owner leads.", "",
          "| Metric | Count |", "|---|---|",
+         f"| **Call list rows (numbers to dial)** | **{summary['call_list_rows']}** |",
+         f"| of which Owner Name filled (verified owner) | {summary['call_list_rows'] - summary['owner_name_blank_rows']} |",
+         f"| of which Owner Name blank (real Google-listed number, owner not yet verified) | {summary['owner_name_blank_rows']} |",
          f"| Primary leads (verified owner + owner line) | {summary['total_verified_leads']} |",
          f"| of which VERIFIED OWNER DIRECT BUSINESS LINE | {summary['verified_owner_direct']} |",
          f"| of which VERIFIED OWNER-OPERATED BUSINESS LINE | {summary['verified_owner_operated']} |",
@@ -206,7 +219,12 @@ def main():
          f"| Google Places requests | {places_req} (≈ ${summary['research_cost_usd']} list price) |",
          f"| Verification rate (primary + backup / researched) | {summary['verification_rate_pct']}% |",
          "", f"States covered: {', '.join(summary['states_covered']) or 'none'}", ""]
-    if summary["shortfall"]:
+    if summary["owner_name_blank_rows"]:
+        L += [f"**Call list filled to {summary['call_list_rows']} numbers.** Verified owners come first. The last "
+              f"{summary['owner_name_blank_rows']} rows are real numbers each business publishes on its Google Business Profile, "
+              "but no source confirmed the owner, so Owner Name is left blank (ask for the owner on the call). "
+              "No names or numbers were guessed.", ""]
+    elif summary["shortfall"]:
         L += [f"**Shortfall: {summary['shortfall']} below target.** Only leads that passed every check were delivered; "
               "nothing was padded with unverified owners or numbers. Main reasons below.", ""]
     L += ["## Why researched leads were rejected", ""] + [f"- {k}: {v}" for k, v in summary["rejection_reasons"].items()]
@@ -222,7 +240,8 @@ def main():
 
     if not a.no_mark:
         con.executemany("UPDATE leads SET delivered_date=?, delivered_list=? WHERE id=?",
-                        [(date, "primary", r["id"]) for r in prim] + [(date, "backup", r["id"]) for r in back])
+                        [(date, "primary", r["id"]) for r in prim] + [(date, "backup", r["id"]) for r in back]
+                        + [(date, "number_only", r["id"]) for r in nums])
     con.commit()
     sc.log_run(con, date, "export", {k: summary[k] for k in ("total_verified_leads", "backup_leads", "rejected", "duplicates_removed")})
     print(json.dumps(summary, indent=1))

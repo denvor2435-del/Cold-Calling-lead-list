@@ -1,0 +1,67 @@
+[
+ {
+  "place_id": "ChIJP3Nhnp0I5IkRJvH9AeyM6fo",
+  "business_name": "Falcone Enterprises",
+  "phone_on_google": "+15087910000",
+  "website": "https://www.falconeenterprise.com/",
+  "address": "9 Sutton Ln, Worcester, MA 01603",
+  "google_maps_url": "https://maps.google.com/?cid=18080137124329156902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 4.5,
+  "google_reviews": 51,
+  "bbb_url": "https://www.bbb.org/us/ma/worcester/profile/garbage-removal/falcone-enterprises-inc-0261-294898",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ },
+ {
+  "place_id": "ChIJF8Pl05DLyFIR0qiz-_6GqMo",
+  "business_name": "S & S Landscaping",
+  "phone_on_google": "+17012351515",
+  "website": "https://www.sandslandscaping.com/",
+  "address": "2777 Fiechtner Dr, Fargo, ND 58103",
+  "google_maps_url": "https://maps.google.com/?cid=14603070221451503826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 4.5,
+  "google_reviews": 154,
+  "bbb_url": "https://www.bbb.org/us/nd/fargo/profile/snow-removal-services/s-s-landscaping-company-inc-0704-96163600",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ },
+ {
+  "place_id": "ChIJVWZq7lTKjocRGxZD4SRCCZ4",
+  "business_name": "Madison Lawn & Landscape",
+  "phone_on_google": "+16053367744",
+  "website": "https://madison-lawns.com/",
+  "address": "27057 Sunrise Avenue, Sioux Falls, SD 57106",
+  "google_maps_url": "https://maps.google.com/?cid=11387705858948535835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 4.2,
+  "google_reviews": 86,
+  "bbb_url": "https://www.bbb.org/us/sd/sioux-falls/profile/lawn-maintenance/madison-lawn-landscape-of-sioux-falls-inc-0714-300277291",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ },
+ {
+  "place_id": "ChIJhQOCVERz04kRxokGt24fP1A",
+  "business_name": "Hensley's Landscaping & Snowplowing",
+  "phone_on_google": "+17168174105",
+  "website": "",
+  "address": "116 Treadwell Rd, Tonawanda, NY 14150",
+  "google_maps_url": "https://maps.google.com/?cid=5782375006944528838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "bbb_url": "",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ },
+ {
+  "place_id": "ChIJGaTjbrd_LYgRLuC9cxC8R_8",
+  "business_name": "Boss Landscaping",
+  "phone_on_google": "+18148982677",
+  "website": "http://www.bosslandscaping.com/",
+  "address": "1522 E 12th St, Erie, PA 16511",
+  "google_maps_url": "https://maps.google.com/?cid=18394877981865402414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 3.9,
+  "google_reviews": 23,
+  "bbb_url": "https://www.bbb.org/us/pa/erie/profile/landscape-contractors/boss-landscaping-0141-14002091",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ }
+]

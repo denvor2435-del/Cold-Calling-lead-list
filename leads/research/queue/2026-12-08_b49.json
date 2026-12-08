@@ -1,0 +1,28 @@
+[
+ {
+  "place_id": "ChIJpa3BpcKHa4cRJQHQXS8byY8",
+  "business_name": "Martinson Services",
+  "phone_on_google": "+13034243708",
+  "website": "https://www.martinsonservices.com/",
+  "address": "8640 Welby Rd, Thornton, CO 80229",
+  "google_maps_url": "https://maps.google.com/?cid=10360842307993862437&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 4.4,
+  "google_reviews": 20,
+  "bbb_url": "https://www.bbb.org/us/co/thornton/profile/snow-removal-services/martinson-snow-removal-inc-1296-9037016",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ },
+ {
+  "place_id": "ChIJtXN5WxicskwRfIV-OHcG5AI",
+  "business_name": "West End Property Preservation",
+  "phone_on_google": "+12073181904",
+  "website": "https://westendpropertypre.wixsite.com/mysite",
+  "address": "15 Salem St, Portland, ME 04102",
+  "google_maps_url": "https://maps.google.com/?cid=208298591884576124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "google_rating": 5.0,
+  "google_reviews": 10,
+  "bbb_url": "https://www.bbb.org/us/me/portland/profile/handyman/west-end-property-preservation-0021-438767",
+  "owner_hint_from_reviews": "",
+  "review_snippets": []
+ }
+]

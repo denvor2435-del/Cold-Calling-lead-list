@@ -1,22 +1,25 @@
 DNVRLEADS | Daily Verified Lead List | 2026-12-08
 
-Total verified leads (call list): 9
+Numbers to dial (call list): 200
+  with verified Owner Name: 122
+  Owner Name blank (ask for the owner): 78
+Verified owner leads (owner line): 96
 Verified owner direct numbers: 0
-Owner-operated business numbers: 9
-General business numbers (backup list): 3
-A-tier leads: 4
-B-tier leads: 5
-States covered: MI, MN
-Duplicates removed: 0
+Owner-operated business numbers: 96
+General business numbers (backup list): 26
+A-tier leads: 14
+B-tier leads: 58
+States covered: CO, IL, MA, ME, MI, MN, ND, NH, NY, OH, PA, SD, VT, WI
+Duplicates removed: 3
 Rejected leads: 8
-Candidates researched: 20
-Research costs: $0.35 Google Places list price (10 requests; free-tier covers the first 1,000/month). No paid data providers.
+Candidates researched: 240
+Research costs: $2.45 Google Places list price (70 requests; free-tier covers the first 1,000/month). No paid data providers.
 
-Shortfall: 191 below target; only fully verified leads included.
+Last 78 rows: real Google-listed business numbers, owner not yet verified, Owner Name blank (ask for the owner).
 
 Files:
-- Call list (Owner Name, Phone, Business Name): DNVRLEADS_2026-12-08.csv https://drive.google.com/file/d/1fotPsAntnwLez-RIFLcpFA7CaR4rpM-g/view
-- Master workbook (full research): DNVRLEADS_2026-12-08_MASTER.xlsx https://drive.google.com/file/d/1o1abUqCC12wZ7iwMOiBCJ3CnDN7nEE2U/view
-- GoHighLevel import CSV: DNVRLEADS_2026-12-08_GHL.csv https://drive.google.com/file/d/1uASmi867lgf3fpGqdRfBzqJ8vs4s6p1I/view
-- Backup list (general business lines): DNVRLEADS_2026-12-08_BACKUP.csv https://drive.google.com/file/d/1gbM_z3Jz5KJSaUsdt6qvVeYZbOKUxYKu/view
-- Research & verification report: DNVRLEADS_2026-12-08_REPORT.md https://drive.google.com/file/d/1vcH7mch9XQLV5dpTV3_RTdP5OzuKlBRr/view
+- Call list (Owner Name, Phone, Business Name): DNVRLEADS_2026-12-08.csv https://drive.google.com/file/d/1HMxPv5I0ZjRHPwdW3Q_2xdkcR8BZwXnS/view
+- Master workbook (full research): DNVRLEADS_2026-12-08_MASTER.xlsx https://drive.google.com/file/d/1JX63I-jmVH31ZhLWT0ws-25QFWj2rvt3/view
+- GoHighLevel import CSV: DNVRLEADS_2026-12-08_GHL.csv https://drive.google.com/file/d/1iqfq7CFBoWmYllW1ZGcZuT84lFJ_BrjZ/view
+- Backup list (general business lines): DNVRLEADS_2026-12-08_BACKUP.csv https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/backup/DNVRLEADS_2026-12-08_BACKUP.csv
+- Research & verification report: DNVRLEADS_2026-12-08_REPORT.md https://github.com/denvor2435-del/Cold-Calling-lead-list/blob/claude/gifted-bell-6thi08/leads/reports/DNVRLEADS_2026-12-08_REPORT.md

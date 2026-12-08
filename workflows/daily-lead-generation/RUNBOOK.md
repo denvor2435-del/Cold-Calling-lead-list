@@ -24,7 +24,7 @@ Everything below is driven by `config/lead-generation.json`; change the niche th
 
 Loop steps 3–9 until the primary list reaches `daily_target`, the Places cap
 (`budget.places_api_max_requests_per_day`) is used, or it is **08:15 UK**. Then export and deliver whatever is verified.
-A shortfall is reported, never padded.
+A shortfall of verified owners is reported; the call list is topped up only with `number_only` rows (blank Owner Name), see below.
 
 ## Commands
 
@@ -70,3 +70,15 @@ Carrier or line-type lookups (if a validation service is configured later) are s
 Add a row to `leads/master/suppression.csv` (`business_name,phone,website,date_added,reason`). It is applied at discovery and again at export.
 SCOUT never calls, texts or emails prospects. Scrub every call list against the National DNC Registry (and state lists, e.g.
 Colorado, Pennsylvania, Massachusetts) before dialling. B2B calls are **not** automatically exempt.
+
+## Call list: always 200 numbers to dial
+
+`config/lead-generation.json` → `call_list.fill_to_target_with_unverified_owner: true` (the owner asked for 200 dialable
+numbers a day). The daily CSV is filled in this order, up to `daily_target`:
+1. Verified owner on an owner / owner-operated line (Owner Name filled).
+2. Verified owner on a general business line (Owner Name filled).
+3. `number_only`: an active, in-niche, independent business whose real Google Business Profile number is known but whose
+   owner no source confirmed. **Owner Name is left blank** — the caller asks for the owner. Names are never guessed.
+Unused `number_only` rows carry over to the next day. Hard rejects (inactive, off-niche, franchise, no phone, opt-out)
+never enter the call list. To reach 200 a day, discovery needs about 75 Places requests (≈ $2.60/day list price, inside the
+free 1,000/month for ~13 days); `budget.places_api_max_requests_per_day` stays at 33 until the owner approves more.

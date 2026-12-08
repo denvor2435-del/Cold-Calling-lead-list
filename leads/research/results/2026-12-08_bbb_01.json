@@ -1,0 +1,465 @@
+[
+ {
+  "place_id": "ChIJ2Z1QLWmrGYgRNdOTVs6Vnqo",
+  "business_name": "Mr Bill's",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/mr-bills-lawn-service-0372-38155413",
+    "quote": "Mr. William (Bill) P Souffrou, President/Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 361-2883",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/mr-bills-lawn-service-0372-38155413",
+    "quote": "Phone: (616) 361-2883"
+   },
+   {
+    "number": "(616) 292-8482",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/mr-bills-lawn-service-0372-38155413",
+    "quote": "Phone: (616) 292-8482"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Mr. Bills Lawn Service offers landscape installation, maintenance, property management of residential and commercial",
+  "owner_full_name": "William P Souffrou",
+  "owner_role": "President/Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey William, I came across Mr Bill's while looking at snow removal companies in Grand Rapids, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJgQ2_e-StGYgRXpwKm4nboZ0",
+  "business_name": "MI Lawn and Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/ada/profile/lawn-care/mi-lawn-and-landscape--0372-38320824",
+    "quote": "Mr. Jonathan Rozeboom, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 325-7205",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/ada/profile/lawn-care/mi-lawn-and-landscape--0372-38320824",
+    "quote": "Phone: (616) 325-7205"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/ada/profile/lawn-care/mi-lawn-and-landscape--0372-38320824",
+   "quote": "Customer Contacts: Mr. Jonathan Rozeboom, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "owner_full_name": "Jonathan Rozeboom",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jonathan, I came across MI Lawn and Landscape while looking at snow removal companies in Grand Rapids and saw you've been going since 2017."
+ },
+ {
+  "place_id": "ChIJDZCNWCKzGYgR7xb2Lczgr50",
+  "business_name": "MJR Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/wyoming/profile/landscape-contractors/mjr-landscape-0372-38266452",
+    "quote": "Mr. Michael Riske, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 432-9876",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/wyoming/profile/landscape-contractors/mjr-landscape-0372-38266452",
+    "quote": "Phone: (616) 432-9876"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/wyoming/profile/landscape-contractors/mjr-landscape-0372-38266452",
+   "quote": "Customer Contacts: Mr. Michael Riske, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Michael Riske",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Michael, I came across MJR Landscape while looking at snow removal companies in Grand Rapids and saw you've been going since 2011."
+ },
+ {
+  "place_id": "ChIJFQKc8-iyGYgRFD5fLdJ-Ecw",
+  "business_name": "Jay's Lawn Care and snowplowing",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/jays-lawncare-llc-0372-25004862",
+    "quote": "Mr. Jason Nebbeling, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 247-7858",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/lawn-maintenance/jays-lawncare-llc-0372-25004862",
+    "quote": "Phone: (616) 247-7858"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Jason Nebbeling",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Jason, I came across Jay's Lawn Care and snowplowing while looking at snow removal companies in Grand Rapids, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJ_e-4tJusGYgRCISS9z3HMTA",
+  "business_name": "All Season Lawn Care, Landscape, & Tree Care",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/comstock-park/profile/lawn-maintenance/all-season-lawn-care-0372-38122754",
+    "quote": "Mr. Mark Donaker, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 617-6916",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/comstock-park/profile/lawn-maintenance/all-season-lawn-care-0372-38122754",
+    "quote": "Phone: (616) 617-6916"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/comstock-park/profile/lawn-maintenance/all-season-lawn-care-0372-38122754",
+   "quote": "Customer Contacts: Mr. Mark Donaker, President (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Mark Donaker",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mark, I came across All Season Lawn Care, Landscape, & Tree Care while looking at snow removal companies in Comstock Park and saw you've been going since 2006."
+ },
+ {
+  "place_id": "ChIJ1_PW-NGyGYgRMJOSxihu21U",
+  "business_name": "Meadowgreen Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/kentwood/profile/snow-removal-services/meadowgreen-inc-0372-38122383",
+    "quote": "Mr. Carl Mast, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 956-1550",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/kentwood/profile/snow-removal-services/meadowgreen-inc-0372-38122383",
+    "quote": "Phone: (616) 956-1550"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/kentwood/profile/snow-removal-services/meadowgreen-inc-0372-38122383",
+   "quote": "Customer Contacts: Mr. Carl Mast, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "Carl Mast",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Carl, I came across Meadowgreen Inc while looking at snow removal companies in Grand Rapids and saw you've been going since 1990."
+ },
+ {
+  "place_id": "ChIJ9UpHnqmzGYgRe0sRrgZwuoc",
+  "business_name": "Larry's Lawn and Tree Service",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/wyoming/profile/lawn-maintenance/larrys-stump-grinding-tree-service-0372-13001028",
+    "quote": "Mr. Larry M. Ditkof, Co-Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 241-5203",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/wyoming/profile/lawn-maintenance/larrys-stump-grinding-tree-service-0372-13001028",
+    "quote": "Phone: (616) 241-5203"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company offers lawn maintenance, cutting, spring and fall clean up, trimming, edging, snowplowing",
+  "owner_full_name": "Larry M. Ditkof",
+  "owner_role": "Co-Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Larry, I came across Larry's Lawn and Tree Service while looking at snow removal companies in Grand Rapids and saw you've been going since 1976."
+ },
+ {
+  "place_id": "ChIJNyP38Yz_GIgRPOsBSkv3K44",
+  "business_name": "Rockford Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/cedar-springs/profile/pressure-washing/pressuretech-house-washing-0372-38284973",
+    "quote": "Mr. Fred Bennett, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 326-1604",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/cedar-springs/profile/pressure-washing/pressuretech-house-washing-0372-38284973",
+    "quote": "Phone: (616) 326-1604"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/cedar-springs/profile/pressure-washing/pressuretech-house-washing-0372-38284973",
+   "quote": "Customer Contacts: Mr. Fred Bennett, President (sole customer contact)"
+  },
+  "services": [
+   "Pressure Washing"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: a full service pressure washing firm offering house washing and exterior building washing",
+  "owner_full_name": "Fred Bennett",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Fred, I came across Rockford Snow while looking at snow removal companies in Rockford, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJk7rXDFtLGIgRiyo-IdRjEIY",
+  "business_name": "Oomkes Landscape Management",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-rapids/profile/landscape-contractors/oomkes-landscape-management-inc-0372-25004870",
+    "quote": "Mr. Mark Oomkes, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 541-4445",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/landscape-contractors/oomkes-landscape-management-inc-0372-25004870",
+    "quote": "Phone: (616) 541-4445"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Mark Oomkes",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mark, I came across Oomkes Landscape Management while looking at snow removal companies in Grand Rapids and saw you've been going since 1932."
+ },
+ {
+  "place_id": "ChIJgUthcm9MGIgRSWX3ZjVCXSw",
+  "business_name": "DJ's Landscape Management",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-rapids/profile/landscape-contractors/djs-lawn-service-inc-0372-24002645",
+    "quote": "Mr. David (D.J.) Vander Slik Jr., President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 698-2700",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-rapids/profile/landscape-contractors/djs-lawn-service-inc-0372-24002645",
+    "quote": "Phone: (616) 698-2700"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company offers commercial and residential landscape and snow management services.",
+  "owner_full_name": "David Vander Slik Jr.",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey David, I came across DJ's Landscape Management while looking at snow removal companies in Grand Rapids and saw you've been going since 1992."
+ },
+ {
+  "place_id": "ChIJFU-eot6C2G4RaHHYmE9mH80",
+  "business_name": "All American Landscape Management",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/comstock-park/profile/landscape-contractors/all-american-landscape-management-llc-0372-38316473",
+    "quote": "Mr. Curt A Rasch, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(616) 915-1274",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/comstock-park/profile/landscape-contractors/all-american-landscape-management-llc-0372-38316473",
+    "quote": "Phone: (616) 915-1274"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/comstock-park/profile/landscape-contractors/all-american-landscape-management-llc-0372-38316473",
+   "quote": "Customer Contacts: Mr. Curt A Rasch, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Curt A Rasch",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Curt, I came across All American Landscape Management while looking at snow removal companies in Comstock Park and saw you've been going since 2023."
+ },
+ {
+  "place_id": "ChIJKVrctdUts1IRWl7Gs_xprkY",
+  "business_name": "Twin Cities Lawn and Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/general-contractor/upnorth-builders-llc-0704-1000066396",
+    "quote": "Jerome Hofer, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(763) 567-3885",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/general-contractor/upnorth-builders-llc-0704-1000066396",
+    "quote": "Phone: (763) 567-3885"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mn/minneapolis/profile/general-contractor/upnorth-builders-llc-0704-1000066396",
+   "quote": "Customer Contacts: Jerome Hofer, Owner (sole customer contact)"
+  },
+  "services": [
+   "General Contractor"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: General Contractor",
+  "owner_full_name": "Jerome Hofer",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Jerome, I came across Twin Cities Lawn and Snow while looking at snow removal companies in Minneapolis, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJDRSk8msm9ocRWs7kAx6sv_k",
+  "business_name": "Parkway Lawn Service Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-maintenance/parkway-lawn-service-inc-0704-13001121",
+    "quote": "Ryan Kroth, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(612) 869-5878",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mn/minneapolis/profile/lawn-maintenance/parkway-lawn-service-inc-0704-13001121",
+    "quote": "Phone: (612) 869-5878"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: weekly mowing, spring & fall clean-up, fertilizing, weed spraying, lawn aeration, seeding & lawn rejuvenation",
+  "owner_full_name": "Ryan Kroth",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Ryan, I came across Parkway Lawn Service Inc. while looking at snow removal companies in Minneapolis and saw you've been going since 1980."
+ }
+]

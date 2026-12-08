@@ -1,0 +1,480 @@
+[
+ {
+  "place_id": "ChIJo-NY1nnP8AYRN5X41vQ1kqM",
+  "business_name": "Grounds Maintenance LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/co/centennial/profile/snow-removal-services/grounds-maintenance-llc-1296-1000204294",
+    "quote": "Mr. Nicholas Bien, Member"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(303) 351-1874",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/co/centennial/profile/snow-removal-services/grounds-maintenance-llc-1296-1000204294",
+    "quote": "Phone: (303) 351-1874"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/co/centennial/profile/snow-removal-services/grounds-maintenance-llc-1296-1000204294",
+   "quote": "Customer Contacts: Mr. Nicholas Bien, Member (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: We are commercial only, no residential.",
+  "owner_full_name": "Nicholas Bien",
+  "owner_role": "Member",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Nicholas, I came across Grounds Maintenance LLC while looking at snow removal companies in Centennial and saw you've been going since 2015."
+ },
+ {
+  "place_id": "ChIJ5-Jq87dVMIgRSxxWs8Wd1R8",
+  "business_name": "Khalil's Landscaping and Snow Removal",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(216) 386-0951",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/cleveland/profile/lawn-care/khalils-landscaping-and-snow-removal-0312-92054766",
+    "quote": "Phone: (216) 386-0951"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJN8phNyDmMIgRzJsNDVkNsiI",
+  "business_name": "4-Seasons Landscaping & Snow Plowing",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/parma/profile/lawn-maintenance/4-seasons-landscaping--0312-92005453",
+    "quote": "Mr. Ismail A. Odeh, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(440) 212-3840",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/parma/profile/lawn-maintenance/4-seasons-landscaping--0312-92005453",
+    "quote": "Phone: (440) 212-3840"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/parma/profile/lawn-maintenance/4-seasons-landscaping--0312-92005453",
+   "quote": "Customer Contacts: Mr. Ismail A. Odeh, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "owner_full_name": "Ismail A. Odeh",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Ismail, I came across 4-Seasons Landscaping & Snow Plowing while looking at snow removal companies in Parma and saw you've been going since 2004."
+ },
+ {
+  "place_id": "ChIJ0-Naml3tMIgRN6e_BK-xw1M",
+  "business_name": "MVP Snow n' Lawn",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-maintenance/mvp-snow-n-lawn-0312-92011645",
+    "quote": "Mr. Tyler Lombardo, Partner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(216) 472-1366",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-maintenance/mvp-snow-n-lawn-0312-92011645",
+    "quote": "Phone: (216) 472-1366"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-maintenance/mvp-snow-n-lawn-0312-92011645",
+   "quote": "Customer Contacts: Mr. Tyler Lombardo, Partner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Maintenance",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: MVP Snow n' Lawn is a residential and commercial landscaping and snow removal company.",
+  "owner_full_name": "Tyler Lombardo",
+  "owner_role": "Partner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tyler, I came across MVP Snow n' Lawn while looking at snow removal companies in Cleveland and saw you've been going since 2012."
+ },
+ {
+  "place_id": "ChIJX-Cj7uUfMYgRp0Jguve_E1M",
+  "business_name": "Reliable Snowplowing Specialists Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/macedonia/profile/snow-removal-services/reliable-snowplowing-specialists-0272-183931343",
+    "quote": "Mr. Norm Detrick Sr., Founder/CEO"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(330) 467-7273",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/macedonia/profile/snow-removal-services/reliable-snowplowing-specialists-0272-183931343",
+    "quote": "Phone: (330) 467-7273"
+   },
+   {
+    "number": "(216) 467-7273",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/macedonia/profile/snow-removal-services/reliable-snowplowing-specialists-0272-183931343",
+    "quote": "Phone: (216) 467-7273"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/macedonia/profile/snow-removal-services/reliable-snowplowing-specialists-0272-183931343",
+   "quote": "Customer Contacts: Mr. Norm Detrick Sr., Founder/CEO (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "Norm Detrick Sr.",
+  "owner_role": "Founder/CEO",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Norm, I came across Reliable Snowplowing Specialists Inc. while looking at snow removal companies in Macedonia and saw you've been going since 1994."
+ },
+ {
+  "place_id": "ChIJVVWZ7O7-MIgReg85sNYxWmc",
+  "business_name": "Dreamscape Landscaping & Snow Removal Llc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-contractors/dreamscape-landscaping-snow-removal-0312-92050981",
+    "quote": "Chase Mitchell, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(216) 772-9009",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-contractors/dreamscape-landscaping-snow-removal-0312-92050981",
+    "quote": "Phone: (216) 772-9009"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-contractors/dreamscape-landscaping-snow-removal-0312-92050981",
+   "quote": "Customer Contacts: Chase Mitchell, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Chase Mitchell",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Chase, I came across Dreamscape Landscaping & Snow Removal Llc while looking at snow removal companies in Cleveland, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJX4AC-oXuMIgR_PhdHfGeQ7k",
+  "business_name": "Abraxus Snow and Ice Management",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/cleveland/profile/snow-removal-services/abraxus-snow-removal-inc-0312-33001267",
+    "quote": "Mr. Frank DeDon, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(216) 321-7669",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/cleveland/profile/snow-removal-services/abraxus-snow-removal-inc-0312-33001267",
+    "quote": "Phone: (216) 321-7669"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/cleveland/profile/snow-removal-services/abraxus-snow-removal-inc-0312-33001267",
+   "quote": "Customer Contacts: Mr. Frank DeDon, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "Frank DeDon",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Frank, I came across Abraxus Snow and Ice Management while looking at snow removal companies in Cleveland and saw you've been going since 1990."
+ },
+ {
+  "place_id": "ChIJb8Qdl2ABMYgR0PJa7C4c2X8",
+  "business_name": "Rocscape Landscaping, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/chesterland/profile/landscape-contractors/rocscape-landscaping-llc-0312-92012049",
+    "quote": "Rocco A. Laurie, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(216) 409-4040",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/chesterland/profile/landscape-contractors/rocscape-landscaping-llc-0312-92012049",
+    "quote": "Phone: (216) 409-4040"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/chesterland/profile/landscape-contractors/rocscape-landscaping-llc-0312-92012049",
+   "quote": "Customer Contacts: Rocco A. Laurie, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: provides landscape design, construction, and maintenance alongside snow plowing and removal services",
+  "owner_full_name": "Rocco A. Laurie",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Rocco, I came across Rocscape Landscaping, LLC while looking at snow removal companies in Chesterland and saw you've been going since 2014."
+ },
+ {
+  "place_id": "ChIJP1Iq5vsBMYgRMb7H_EV57Bk",
+  "business_name": "CLE Landscaping Co., LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-contractors/cle-landscaping-co-llc-0312-92014936",
+    "quote": "Mr. Robert J Petrovic Jr., Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(216) 438-3253",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-contractors/cle-landscaping-co-llc-0312-92014936",
+    "quote": "Phone: (216) 438-3253"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/cleveland/profile/landscape-contractors/cle-landscaping-co-llc-0312-92014936",
+   "quote": "Customer Contacts: Mr. Robert J Petrovic Jr., Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services",
+  "owner_full_name": "Robert J Petrovic Jr.",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Robert, I came across CLE Landscaping Co., LLC while looking at snow removal companies in South Euclid and saw you've been going since 2014."
+ },
+ {
+  "place_id": "ChIJWyajLu_BMIgRcmI5KHvtz9Q",
+  "business_name": "A&M General Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/oh/north-royalton/profile/snow-removal-services/am-general-services-0312-92059675",
+    "quote": "April Morgan, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(440) 628-9501",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/oh/north-royalton/profile/snow-removal-services/am-general-services-0312-92059675",
+    "quote": "Phone: (440) 628-9501"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/oh/north-royalton/profile/snow-removal-services/am-general-services-0312-92059675",
+   "quote": "Customer Contacts: April Morgan, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "April Morgan",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey April, I came across A&M General Services while looking at snow removal companies in North Royalton and saw you've been going since 2021."
+ },
+ {
+  "place_id": "ChIJ9zUGiM1O4okRGfrS7iWiGDk",
+  "business_name": "Reliable Snow Plowing Llc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/snow-removal-services/reliable-snow-plowing-llc-0051-92049903",
+    "quote": "John M Rousseau, Managing Member"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 361-3528",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/snow-removal-services/reliable-snow-plowing-llc-0051-92049903",
+    "quote": "Phone: (603) 361-3528"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nh/manchester/profile/snow-removal-services/reliable-snow-plowing-llc-0051-92049903",
+   "quote": "Customer Contacts: John M Rousseau, Managing Member (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "John M Rousseau",
+  "owner_role": "Managing Member",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey John, I came across Reliable Snow Plowing Llc while looking at snow removal companies in Manchester, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJbQU-GmNO4okRO7l32Rxo2OQ",
+  "business_name": "A & J Lawn Care",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/lawn-care/a-j-lawn-care-llc-0051-92069424",
+    "quote": "Mr. Jordan Labrie, Member"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 935-8758",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/lawn-care/a-j-lawn-care-llc-0051-92069424",
+    "quote": "Phone: (603) 935-8758"
+   },
+   {
+    "number": "(603) 289-8403",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/lawn-care/a-j-lawn-care-llc-0051-92069424",
+    "quote": "Phone: (603) 289-8403"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nh/manchester/profile/lawn-care/a-j-lawn-care-llc-0051-92069424",
+   "quote": "Customer Contacts: Mr. Jordan Labrie, Member (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: offers a variety of services such as lawn care, lawn mowing, landscaping, snow-plowing and more",
+  "owner_full_name": "Jordan Labrie",
+  "owner_role": "Member",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jordan, I came across A & J Lawn Care while looking at snow removal companies in Manchester and saw you've been going since 2016."
+ },
+ {
+  "place_id": "ChIJaTLvdMxI4okR57LY-fuzASk",
+  "business_name": "Giant Landscaping Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/landscape-contractors/giant-landscaping-services-llc-0051-92009748",
+    "quote": "Mr. Tim Boyle, Co-Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 625-0094",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/landscape-contractors/giant-landscaping-services-llc-0051-92009748",
+    "quote": "Phone: (603) 625-0094"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Tim Boyle",
+  "owner_role": "Co-Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tim, I came across Giant Landscaping Services while looking at snow removal companies in Manchester and saw you've been going since 2003."
+ }
+]

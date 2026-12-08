@@ -1,0 +1,413 @@
+[
+ {
+  "place_id": "ChIJWQabfEuZskwRqIxFVi0Syf4",
+  "business_name": "Precision Landscape & Excavation",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(207) 939-8757",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/scarborough/profile/landscape-contractors/precision-landscape-excavation-0021-327098",
+    "quote": "Phone: (207) 939-8757"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "employees_estimate": "2",
+  "employees_basis": "BBB profile: number of employees",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJo1OX2SKfskwRDjmEutgPJGc",
+  "business_name": "Greencare Landscape Management",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/pine-point/profile/landscape-contractors/greencare-landscape-management-0021-140110",
+    "quote": "Mr. Alex Beaver, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 699-4240",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/pine-point/profile/landscape-contractors/greencare-landscape-management-0021-140110",
+    "quote": "Phone: (207) 699-4240"
+   },
+   {
+    "number": "(207) 699-4239",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/pine-point/profile/landscape-contractors/greencare-landscape-management-0021-140110",
+    "quote": "Other Phone: (207) 699-4239"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/pine-point/profile/landscape-contractors/greencare-landscape-management-0021-140110",
+   "quote": "Customer Contacts: Mr. Alex Beaver, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: offers residential landscape maintenance and design services throughout the Greater Portland area",
+  "owner_full_name": "Alex Beaver",
+  "owner_role": "Owner",
+  "employees_estimate": "1",
+  "employees_basis": "BBB profile: number of employees",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Alex, I came across Greencare Landscape Management while looking at snow removal companies in Scarborough and saw you've been going since 2009."
+ },
+ {
+  "place_id": "ChIJtXymwO8fskwRSA9H4xqrjzQ",
+  "business_name": "Monark Snow Removal",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/me/readfield/profile/snow-removal-services/monark-snow-removal-0021-558644",
+    "quote": "Mark Ostroot, Partner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(207) 430-7777",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/me/readfield/profile/snow-removal-services/monark-snow-removal-0021-558644",
+    "quote": "Phone: (207) 430-7777"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/me/readfield/profile/snow-removal-services/monark-snow-removal-0021-558644",
+   "quote": "Customer Contacts: Mark Ostroot, Partner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Monark Snow Removal specializes in residential and commercial snow removal. Products and Services: treated salt, Winter Sand",
+  "owner_full_name": "Mark Ostroot",
+  "owner_role": "Partner",
+  "employees_estimate": "1",
+  "employees_basis": "BBB profile: number of employees",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mark, I came across Monark Snow Removal while looking at snow removal companies in Readfield."
+ },
+ {
+  "place_id": "ChIJraHwYdnLyFIR0Pl3oAUijjc",
+  "business_name": "Next Level Lawn and Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nd/fargo/profile/lawn-mowing-services/next-level-lawn-and-snow-0704-1000077323",
+    "quote": "Hunter Thoreson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 404-0940",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/fargo/profile/lawn-mowing-services/next-level-lawn-and-snow-0704-1000077323",
+    "quote": "Phone: (701) 404-0940"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nd/fargo/profile/lawn-mowing-services/next-level-lawn-and-snow-0704-1000077323",
+   "quote": "Customer Contacts: Hunter Thoreson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Mowing Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Mowing Services",
+  "owner_full_name": "Hunter Thoreson",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Hunter, I came across Next Level Lawn and Snow while looking at snow removal companies in West Fargo, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJAx1L5GHLyFIRpMgG04QQd04",
+  "business_name": "Polar Plowing Service",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(701) 404-7985",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/horace/profile/landscape-contractors/ecoscapes-lawn-and-landscape-llc-0704-1000069329",
+    "quote": "Phone: (701) 404-7985"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "8 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJ8zIgfuDKyFIRC0-9SJK7HGs",
+  "business_name": "All Terrain",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(701) 280-3125",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/fargo/profile/lawn-maintenance/all-terrain-grounds-maintenance-0704-96271091",
+    "quote": "Phone: (701) 280-3125"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Maintenance",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJ8zIgfuDKyFIRaQfz7uy3NIY",
+  "business_name": "Precision Lawn & Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nd/fargo/profile/lawn-maintenance/precision-lawn-landscape-0704-96161474",
+    "quote": "Skyler Akason, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 361-2498",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/fargo/profile/lawn-maintenance/precision-lawn-landscape-0704-96161474",
+    "quote": "Other Phone: (701) 361-2498"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: According to information supplied by Precision Lawn Care & Landscaping, this company provides lawn care, landscaping, and snow removal services",
+  "owner_full_name": "Skyler Akason",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Skyler, I came across Precision Lawn & Landscape while looking at snow removal companies in Fargo and saw you've been going since 2007."
+ },
+ {
+  "place_id": "ChIJmRelCdbLyFIRHO0qHzWW2jA",
+  "business_name": "Manny\u2019s Lawn & Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nd/west-fargo/profile/lawn-care/mannys-lawn-snow-llc-0704-1000052931",
+    "quote": "Scott Sanders, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 929-5456",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/west-fargo/profile/lawn-care/mannys-lawn-snow-llc-0704-1000052931",
+    "quote": "Phone: (701) 929-5456"
+   },
+   {
+    "number": "(701) 361-0556",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/west-fargo/profile/lawn-care/mannys-lawn-snow-llc-0704-1000052931",
+    "quote": "Other Phone: (701) 361-0556"
+   },
+   {
+    "number": "(701) 929-4840",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/west-fargo/profile/lawn-care/mannys-lawn-snow-llc-0704-1000052931",
+    "quote": "Other Phone: (701) 929-4840"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nd/west-fargo/profile/lawn-care/mannys-lawn-snow-llc-0704-1000052931",
+   "quote": "Customer Contacts: Scott Sanders, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn and snow services. Products and Services: Aeration, Dethatching, Fertilizer, Ice Dam Removal, Irrigation Startup",
+  "owner_full_name": "Scott Sanders",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Scott, I came across Manny\u2019s Lawn & Snow while looking at snow removal companies in Fargo and saw you've been going since 2020."
+ },
+ {
+  "place_id": "ChIJF8Pl05DLyFIR0qiz-_6GqMo",
+  "business_name": "S & S Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nd/fargo/profile/snow-removal-services/s-s-landscaping-company-inc-0704-96163600",
+    "quote": "David K Sholy, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 235-1515",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/fargo/profile/snow-removal-services/s-s-landscaping-company-inc-0704-96163600",
+    "quote": "Phone: (701) 235-1515"
+   },
+   {
+    "number": "(888) 235-1515",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/fargo/profile/snow-removal-services/s-s-landscaping-company-inc-0704-96163600",
+    "quote": "Other Phone: (888) 235-1515"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nd/fargo/profile/snow-removal-services/s-s-landscaping-company-inc-0704-96163600",
+   "quote": "Customer Contacts: David K Sholy, Owner (sole customer contact)"
+  },
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "owner_full_name": "David K Sholy",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey David, I came across S & S Landscaping while looking at snow removal companies in Fargo and saw you've been going since 1984."
+ },
+ {
+  "place_id": "ChIJYc1c-2vLyFIRMmS4oh9X3Zo",
+  "business_name": "SCS-Fargo, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nd/fargo/profile/landscape-contractors/scs-fargo-0704-1000038452",
+    "quote": "Festim \"Tim\" Hismet Luzha, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 799-9333",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/fargo/profile/landscape-contractors/scs-fargo-0704-1000038452",
+    "quote": "Phone: (701) 799-9333"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Festim Hismet Luzha",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Festim, I came across SCS-Fargo, LLC while looking at snow removal companies in Fargo and saw you've been going since 2012."
+ },
+ {
+  "place_id": "ChIJ8TC66hL2Tq8RDeGH9TWkZ-0",
+  "business_name": "Ground Control Stremick Solutions LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(701) 793-5376",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/harwood/profile/snow-removal-services/stremick-snow-ice-management-llc-0704-1000020234",
+    "quote": "Phone: (701) 793-5376"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "22 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJS3F2SC7LyFIRJHS-NYj6yHc",
+  "business_name": "Accelerated Green Works Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nd/west-fargo/profile/landscape-contractors/accelerated-green-works-inc-0704-96152198",
+    "quote": "Brett Kallias, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(701) 478-5643",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nd/west-fargo/profile/landscape-contractors/accelerated-green-works-inc-0704-96152198",
+    "quote": "Phone: (701) 478-5643"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nd/west-fargo/profile/landscape-contractors/accelerated-green-works-inc-0704-96152198",
+   "quote": "Customer Contacts: Brett Kallias, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: According to information supplied by the company, Accelerated Green Works offers lawncare, lawn maintenance, fence installation, landscaping installation",
+  "owner_full_name": "Brett Kallias",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Brett, I came across Accelerated Green Works Inc. while looking at snow removal companies in West Fargo and saw you've been going since 2006."
+ }
+]

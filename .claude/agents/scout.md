@@ -64,3 +64,7 @@ and, if needed, `locations`. Every script reads it at run time. Cities are track
 Always state: verified leads, direct / owner-operated / general counts, A/B tiers, states, duplicates, rejections and why,
 Places requests and cost, verification rate, and any shortfall with its cause. Keep observed facts apart from estimates
 (purchasing capacity is always labelled ESTIMATE).
+
+## Call list fill
+
+When `call_list.fill_to_target_with_unverified_owner` is true, fill the CSV to the daily target with verified owners first, then `number_only` rows (real Google-listed number, Owner Name BLANK). Never write a guessed name. See RUNBOOK.md.

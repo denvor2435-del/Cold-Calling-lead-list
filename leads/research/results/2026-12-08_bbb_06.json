@@ -1,0 +1,453 @@
+[
+ {
+  "place_id": "ChIJA5t4Lj7lImERIzTAhZEm9es",
+  "business_name": "Dreyfus Outdoor Services LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(814) 397-4135",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/erie/profile/home-improvement/dreyfus-outdoor-services-llc-0141-71121807",
+    "quote": "Phone: (814) 397-4135"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Home Improvement"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Home Improvement",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "21 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJrdqBaQgH5IkRWcTBFL4kKb0",
+  "business_name": "Mass Landscaping & Snow",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/worcester/profile/landscaping-clean-up/mass-landscaping-snow-0261-334405",
+    "quote": "Mr. Savvas Kosmidis, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 981-6446",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/landscaping-clean-up/mass-landscaping-snow-0261-334405",
+    "quote": "Phone: (508) 981-6446"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/worcester/profile/landscaping-clean-up/mass-landscaping-snow-0261-334405",
+   "quote": "Customer Contacts: Mr. Savvas Kosmidis, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscaping Clean Up",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscaping Clean Up, Snow Removal Services",
+  "owner_full_name": "Savvas Kosmidis",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Savvas, I came across Mass Landscaping & Snow while looking at snow removal companies in Worcester and saw you've been going since 2009."
+ },
+ {
+  "place_id": "ChIJ6WnUWJc8nAgRKy2xaRGXAg8",
+  "business_name": "Michael's Mowing & Landscape Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/michaels-mowing-and-landscape-inc-0261-323347",
+    "quote": "Mr. Tyler Lajoie, CEO"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(774) 641-7136",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/michaels-mowing-and-landscape-inc-0261-323347",
+    "quote": "Phone: (774) 641-7136"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/michaels-mowing-and-landscape-inc-0261-323347",
+   "quote": "Customer Contacts: Mr. Tyler Lajoie, CEO (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Tyler Lajoie",
+  "owner_role": "CEO",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tyler, I came across Michael's Mowing & Landscape Inc while looking at snow removal companies in Shrewsbury and saw you've been going since 2000."
+ },
+ {
+  "place_id": "ChIJPXpxBPEG5IkRC-XKlO15KYc",
+  "business_name": "A&J PROPERTY CARE Lawn Care Landscaping And Snow Plowing",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/jefferson/profile/landscape-contractors/a-j-property-care-0261-317170",
+    "quote": "Mr. Jeffrey Gardner, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(978) 833-4740",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/jefferson/profile/landscape-contractors/a-j-property-care-0261-317170",
+    "quote": "Phone: (978) 833-4740"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/jefferson/profile/landscape-contractors/a-j-property-care-0261-317170",
+   "quote": "Customer Contacts: Mr. Jeffrey Gardner, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: A & J Property Care of central Massachusetts is a lawn care and landscaping company.",
+  "owner_full_name": "Jeffrey Gardner",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jeffrey, I came across A&J PROPERTY CARE Lawn Care Landscaping And Snow Plowing while looking at snow removal companies in Jefferson and saw you've been going since 2009."
+ },
+ {
+  "place_id": "ChIJJVsb_pUG5IkRxQex6GTLyVQ",
+  "business_name": "Harris Lawn & Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/harris-lawn-landscape-0261-324783",
+    "quote": "Mr. Jeremy Harris, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 905-5296",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/harris-lawn-landscape-0261-324783",
+    "quote": "Phone: (508) 905-5296"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/harris-lawn-landscape-0261-324783",
+   "quote": "Customer Contacts: Mr. Jeremy Harris, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services",
+  "owner_full_name": "Jeremy Harris",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jeremy, I came across Harris Lawn & Landscape while looking at snow removal companies in Worcester and saw you've been going since 2017."
+ },
+ {
+  "place_id": "ChIJfb7i4pYI5IkRDX345AWUS14",
+  "business_name": "Campos Brothers Landscaping, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/campos-brothers-landscaping-llc-0261-319707",
+    "quote": "Mr. Jacob Campos, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 667-5059",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/campos-brothers-landscaping-llc-0261-319707",
+    "quote": "Phone: (508) 667-5059"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/campos-brothers-landscaping-llc-0261-319707",
+   "quote": "Customer Contacts: Mr. Jacob Campos, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Campos Brothers Landscaping provides landscape services, including lawn installation, hydroseeding, mulching",
+  "owner_full_name": "Jacob Campos",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jacob, I came across Campos Brothers Landscaping, LLC while looking at snow removal companies in Shrewsbury and saw you've been going since 2007."
+ },
+ {
+  "place_id": "ChIJC5ljqvkG5IkRd6MVNDpHjOc",
+  "business_name": "VIP Landscaping",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(508) 769-3015",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/vip-landscaping-llc-0261-317151",
+    "quote": "Phone: (508) 769-3015"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJOwq9pO0D5IkRRdxxw5muDmU",
+  "business_name": "Sunshine Landscaping Company, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/cherry-valley/profile/landscape-contractors/sunshine-landscaping-company-inc-0261-206710",
+    "quote": "Mr. Stephen L. Crowe, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 648-8831",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/cherry-valley/profile/landscape-contractors/sunshine-landscaping-company-inc-0261-206710",
+    "quote": "Phone: (508) 648-8831"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services",
+  "owner_full_name": "Stephen L. Crowe",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "17 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Stephen, I came across Sunshine Landscaping Company, Inc. in Cherry Valley and saw you've got a 3.8-star rating on Google, but only 17 reviews so far."
+ },
+ {
+  "place_id": "ChIJkyaAi9UJ5IkR_QQ6x65ivAQ",
+  "business_name": "Green Paradise Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/green-paradise-services-llc-0261-290633",
+    "quote": "Mr. Bruno Amaral, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 373-2287",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/green-paradise-services-llc-0261-290633",
+    "quote": "Phone: (508) 373-2287"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/shrewsbury/profile/landscape-contractors/green-paradise-services-llc-0261-290633",
+   "quote": "Customer Contacts: Mr. Bruno Amaral, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: GREEN Paradise Services provides landscaping and outdoor maintenance services, including seeding, sod installation",
+  "owner_full_name": "Bruno Amaral",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Bruno, I came across Green Paradise Services while looking at snow removal companies in Shrewsbury and saw you've been going since 2005."
+ },
+ {
+  "place_id": "ChIJD7XrNnYF5IkR1SVJVqKgKt8",
+  "business_name": "Mike Lynch Enterprises",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/millbury/profile/landscape-contractors/mike-lynch-enterprises-0261-273361",
+    "quote": "Mr. Mike Lynch, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 865-8508",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/millbury/profile/landscape-contractors/mike-lynch-enterprises-0261-273361",
+    "quote": "Phone: (508) 865-8508"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/millbury/profile/landscape-contractors/mike-lynch-enterprises-0261-273361",
+   "quote": "Customer Contacts: Mr. Mike Lynch, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Mike Lynch",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Mike, I came across Mike Lynch Enterprises while looking at snow removal companies in Millbury and saw you've been going since 1988."
+ },
+ {
+  "place_id": "ChIJZ5owz_AG5IkRHF_33NhSx5g",
+  "business_name": "Central Mass Landscapes",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/worcester/profile/landscape-maintenance/central-mass-landscape-0261-319093",
+    "quote": "Mr. Chris Duncan, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 740-2398",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/landscape-maintenance/central-mass-landscape-0261-319093",
+    "quote": "Phone: (508) 740-2398"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/worcester/profile/landscape-maintenance/central-mass-landscape-0261-319093",
+   "quote": "Customer Contacts: Mr. Chris Duncan, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Maintenance",
+  "owner_full_name": "Chris Duncan",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "20 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Chris, I came across Central Mass Landscapes in Worcester and saw you've got a 4.5-star rating on Google, but only 20 reviews so far."
+ },
+ {
+  "place_id": "ChIJ9Xvqf0UF5IkRKoDS8OcZpy8",
+  "business_name": "Miller's Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/millers-landscaping-0261-317218",
+    "quote": "Mr. Matthew Miller, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(774) 230-0422",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/millers-landscaping-0261-317218",
+    "quote": "Phone: (774) 230-0422"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/worcester/profile/landscape-contractors/millers-landscaping-0261-317218",
+   "quote": "Customer Contacts: Mr. Matthew Miller, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Miller's Landscaping provides landscaping and excavation services, including hardscapes, patios, walls, walkways",
+  "owner_full_name": "Matthew Miller",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "14 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Matthew, I came across Miller's Landscaping in Worcester and saw you've got a 4.7-star rating on Google, but only 14 reviews so far."
+ },
+ {
+  "place_id": "ChIJxQKuIGYG5IkRjs-fPnWPZY4",
+  "business_name": "May Property Management dba In Home",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/shrewsbury/profile/property-management/may-property-management-llc-0261-323434",
+    "quote": "Mr. Matthew Mayrand, Principal"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(508) 808-8508",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/shrewsbury/profile/property-management/may-property-management-llc-0261-323434",
+    "quote": "Phone: (508) 808-8508"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Property Management"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Property Management",
+  "owner_full_name": "Matthew Mayrand",
+  "owner_role": "Principal",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Matthew, I came across May Property Management dba In Home while looking at snow removal companies in Worcester and saw you've been going since 2010."
+ }
+]

@@ -47,6 +47,8 @@ def verify_owner(cfg, r):
         return None, f"owner name not a verifiable full name ('{name}')"
     if AGENT.search(role):
         return None, "only a registered agent / organizer was found (not proof of ownership)"
+    if re.search(r"\b(vice|assistant)\b", role, re.I):
+        return None, f"role '{role}' is not an owner/decision-maker role"
     roles = cfg["verification"]["owner_roles_accepted"]
     if not any(re.search(rf"\b{re.escape(x)}\b", role, re.I) for x in roles):
         return None, f"role '{role}' is not an owner/decision-maker role"
@@ -184,13 +186,14 @@ def apply_one(cfg, con, r, date):
     if r.get("employees_estimate"):
         upd["est_size"] = r["employees_estimate"]
         upd["est_size_basis"] = r.get("employees_basis") or ""
-    reject = ""
+    reject, hard = "", False
     if r.get("active") is False:
         reject = "inactive / closed"
     elif r.get("in_niche") is False:
         reject = "outside target niche"
     elif r.get("franchise_or_national"):
         reject = "franchise / national company"
+    hard = bool(reject)
     owner, why = verify_owner(cfg, r)
     if owner:
         upd.update({"owner_first": owner["first"], "owner_last": owner["last"], "owner_role": owner["role"],
@@ -202,15 +205,19 @@ def apply_one(cfg, con, r, date):
     upd.update({"phone_type": ptype, "phone_source_url": purl, "phone_evidence": pev})
     if ptype in (DIRECT, OWNOP):
         upd["phone_owner_e164"] = e
-    if not reject and ptype == UNVER:
-        reject = "no verifiable business phone number"
+    if ptype == UNVER:
+        reject, hard = reject or "no verifiable business phone number", True
     total, tier, parts, basis = score(cfg, lead, r, owner, ptype)
     upd.update({"score": total, "tier": tier, "score_json": json.dumps(parts), "purchasing_capacity_basis": basis})
     if not reject and tier == "Rejected":
         reject = f"score {total} below {cfg['scoring']['reject_below']}"
     if not reject and not (upd.get("opening") or "").strip():
         reject = "no personalised opening (no observed fact)"
-    if reject:
+    if reject and not hard and cfg.get("call_list", {}).get("fill_to_target_with_unverified_owner"):
+        # real, published business number but no verified owner: allowed only as call-list filler,
+        # with the Owner Name left blank (never guessed)
+        upd.update({"status": "number_only", "reject_reason": reject, "verified_date": date})
+    elif reject:
         upd.update({"status": "rejected", "reject_reason": reject})
     else:
         upd.update({"status": "verified" if ptype in cfg["verification"]["primary_phone_types"] else "backup",

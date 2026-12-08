@@ -20,7 +20,8 @@ web = [{"place_id": r["place_id"], "business_name": r["business_name"], "website
         "phone_on_google": r["phone_main_e164"], "address": r["address"], "google_maps_url": r["gbp_url"]}
        for r in rows if not r["bbb_url"]]
 files = []
-for kind, items, size in (("bbb", bbb, 6), ("web", web, 5)):
+BBB_SIZE = int(os.environ.get("BBB_BATCH", 6))
+for kind, items, size in (("bbb", bbb, BBB_SIZE), ("web", web, 5)):
     for i in range(0, len(items), size):
         name = f"{kind}_{start:02d}.json"; start += 1
         json.dump(items[i:i + size], open(os.path.join(wdir, name), "w"), indent=1)

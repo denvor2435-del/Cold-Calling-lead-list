@@ -1,0 +1,469 @@
+[
+ {
+  "place_id": "ChIJVVUZpyFP4okRkxAQv__GvOs",
+  "business_name": "Garcia's Landscaping LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/hardscaping/garcias-landscaping-llc-0051-92049989",
+    "quote": "Mr. Edgar Garcia, Member"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 820-2883",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/hardscaping/garcias-landscaping-llc-0051-92049989",
+    "quote": "Phone: (603) 820-2883"
+   },
+   {
+    "number": "(603) 820-9473",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/hardscaping/garcias-landscaping-llc-0051-92049989",
+    "quote": "Phone: (603) 820-9473"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Hardscaping",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Hardscaping, Snow Removal Services",
+  "owner_full_name": "Edgar Garcia",
+  "owner_role": "Member",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Edgar, I came across Garcia's Landscaping LLC while looking at snow removal companies in Manchester and saw you've been going since 2015."
+ },
+ {
+  "place_id": "ChIJE4Czb9NN4okRJKyI3iCE8Fw",
+  "business_name": "Outdoor Pride Landscaping Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/landscape-contractors/outdoor-pride-landscaping-inc-0051-16000516",
+    "quote": "Michael F. Aquilino, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 625-9738",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/landscape-contractors/outdoor-pride-landscaping-inc-0051-16000516",
+    "quote": "Phone: (603) 625-9738"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company offers landscape design, installation and commercial maintenance as well as commercial snow removal.",
+  "owner_full_name": "Michael F. Aquilino",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Michael, I came across Outdoor Pride Landscaping Inc while looking at snow removal companies in Manchester and saw you've been going since 1988."
+ },
+ {
+  "place_id": "ChIJo6G6CzlJ4okRidyG7YEZJew",
+  "business_name": "Quality Landscaping LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/goffstown/profile/landscape-contractors/quality-landscaping-llc-0051-92049982",
+    "quote": "Mr. Jacob Lambert, Member"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 391-8147",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/goffstown/profile/landscape-contractors/quality-landscaping-llc-0051-92049982",
+    "quote": "Phone: (603) 391-8147"
+   },
+   {
+    "number": "(603) 707-9275",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/goffstown/profile/landscape-contractors/quality-landscaping-llc-0051-92049982",
+    "quote": "Phone: (603) 707-9275"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nh/goffstown/profile/landscape-contractors/quality-landscaping-llc-0051-92049982",
+   "quote": "Customer Contacts: Mr. Jacob Lambert, Member (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services",
+  "owner_full_name": "Jacob Lambert",
+  "owner_role": "Member",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jacob, I came across Quality Landscaping LLC while looking at snow removal companies in Hooksett and saw you've been going since 2018."
+ },
+ {
+  "place_id": "ChIJcxOFRNJN4okRuIxH9sC1ntU",
+  "business_name": "Certified Maintenance Services, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/property-maintenance/certified-maintenance-services-inc-0051-12001949",
+    "quote": "Mr. Mark E. Shearholdt, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 626-0505",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/property-maintenance/certified-maintenance-services-inc-0051-12001949",
+    "quote": "Phone: (603) 626-0505"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Property Maintenance",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company is engaged in retail, office and industrial building maintenance, renovation, construction and commercial snow removal services.",
+  "owner_full_name": "Mark E. Shearholdt",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "9 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Mark, I came across Certified Maintenance Services, Inc. in Manchester and saw you've got a 4.6-star rating on Google, but only 9 reviews so far."
+ },
+ {
+  "place_id": "ChIJtW6YbSVP4okRq4M6iJhNPRo",
+  "business_name": "Accurate Landscape & Snow Management",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(603) 296-7792",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/landscape-contractors/accurate-landscape-plowing-llc-0051-92034731",
+    "quote": "Phone: (603) 296-7792"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company offers lawn maintenance, snow removal, and the removal of natural debris.",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "17 Google reviews (Google Business Profile, 2026-12-08)"
+ },
+ {
+  "place_id": "ChIJOXljT6ZN4okR6IVYmV9pYOw",
+  "business_name": "Trimmers Landscaping LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(603) 882-8888",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/londonderry/profile/landscape-contractors/trimmers-landscaping-inc-0051-12001589",
+    "quote": "Phone: (603) 882-8888"
+   },
+   {
+    "number": "(603) 432-3692",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/londonderry/profile/landscape-contractors/trimmers-landscaping-inc-0051-12001589",
+    "quote": "Phone: (603) 432-3692"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors, Snow Removal Services, Commercial Snow Removal Services",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJjVv_W3BT4okRlO8m33pnkvk",
+  "business_name": "Trophy Lawns, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/londonderry/profile/lawn-maintenance/trophy-lawns-llc-0051-92042284",
+    "quote": "Mark Edgecomb, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 475-6532",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/londonderry/profile/lawn-maintenance/trophy-lawns-llc-0051-92042284",
+    "quote": "Phone: (603) 475-6532"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/nh/londonderry/profile/lawn-maintenance/trophy-lawns-llc-0051-92042284",
+   "quote": "Customer Contacts: Mark Edgecomb, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Trophy Lawns is a full time landscape maintenance company offering a variety of landscape services all year round.",
+  "owner_full_name": "Mark Edgecomb",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "16 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Mark, I came across Trophy Lawns, LLC in Derry and saw you've got a 4.8-star rating on Google, but only 16 reviews so far."
+ },
+ {
+  "place_id": "ChIJ25lMrNNI4okRba7ylzwgP3s",
+  "business_name": "Bill Jones & Sons Lawn Care & Landscaping LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/nh/manchester/profile/lawn-maintenance/bill-jones-sons-lawn-care-0051-3007640",
+    "quote": "Mr. Bill Jones, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(603) 668-3267",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/lawn-maintenance/bill-jones-sons-lawn-care-0051-3007640",
+    "quote": "Phone: (603) 668-3267"
+   },
+   {
+    "number": "(603) 396-5959",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/nh/manchester/profile/lawn-maintenance/bill-jones-sons-lawn-care-0051-3007640",
+    "quote": "Phone: (603) 396-5959"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Maintenance, Snow Removal Services",
+  "owner_full_name": "Bill Jones",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "19 Google reviews (Google Business Profile, 2026-12-08)",
+  "opening": "Hey Bill, I came across Bill Jones & Sons Lawn Care & Landscaping LLC in Manchester and saw you've got a 4.4-star rating on Google, but only 19 reviews so far."
+ },
+ {
+  "place_id": "ChIJnXShTYR5ykwRq0bfSWomatg",
+  "business_name": "Pinnacle Properties",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/vt/williston/profile/landscape-contractors/pinnacle-properties-0021-60407",
+    "quote": "Mr. Matthew Cohen, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(802) 323-2954",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/williston/profile/landscape-contractors/pinnacle-properties-0021-60407",
+    "quote": "Phone: (802) 323-2954"
+   },
+   {
+    "number": "(802) 658-0809",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/williston/profile/landscape-contractors/pinnacle-properties-0021-60407",
+    "quote": "Phone: (802) 658-0809"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/vt/williston/profile/landscape-contractors/pinnacle-properties-0021-60407",
+   "quote": "Customer Contacts: Mr. Matthew Cohen, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Matthew Cohen",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Matthew, I came across Pinnacle Properties while looking at snow removal companies in South Burlington and saw you've been going since 2001."
+ },
+ {
+  "place_id": "ChIJcyyvmpP3tUwRTi06utXkmOk",
+  "business_name": "VT Outdoor Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/vt/jeffersonville/profile/excavating-contractors/vt-outdoor-services-0021-563456",
+    "quote": "Mr. Hugh Alrright, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(802) 644-2987",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/jeffersonville/profile/excavating-contractors/vt-outdoor-services-0021-563456",
+    "quote": "Phone: (802) 644-2987"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/vt/jeffersonville/profile/excavating-contractors/vt-outdoor-services-0021-563456",
+   "quote": "Customer Contacts: Mr. Hugh Alrright, Owner (sole customer contact)"
+  },
+  "services": [
+   "Excavating Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Excavating Contractors",
+  "owner_full_name": "Hugh Alrright",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Hugh, I came across VT Outdoor Services while looking at snow removal companies in Johnson and saw you've been going since 2021."
+ },
+ {
+  "place_id": "ChIJ9TfOb9T0tUwRIkdUaPEmwgw",
+  "business_name": "di Stefano Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/vt/essex-junction/profile/landscape-contractors/di-stefano-landscaping-0021-168942",
+    "quote": "Mr. Chris DiStefano, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(802) 279-5900",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/essex-junction/profile/landscape-contractors/di-stefano-landscaping-0021-168942",
+    "quote": "Phone: (802) 279-5900"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Chris DiStefano",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Chris, I came across di Stefano Landscaping while looking at snow removal companies in Essex and saw you've been going since 2004."
+ },
+ {
+  "place_id": "ChIJA4GUNs0GtUwR5-r_pAU71Mg",
+  "business_name": "DC Property Maintenance, LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/vt/barre/profile/landscape-contractors/dc-property-maintenance-0021-513029",
+    "quote": "Mr. David Cassell, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(802) 881-8406",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/barre/profile/landscape-contractors/dc-property-maintenance-0021-513029",
+    "quote": "Phone: (802) 881-8406"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/vt/barre/profile/landscape-contractors/dc-property-maintenance-0021-513029",
+   "quote": "Customer Contacts: Mr. David Cassell, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Snow Removal Services",
+   "Commercial Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: DC Property Maintenance offers a range of services, including landscaping and grounds maintenance",
+  "owner_full_name": "David Cassell",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey David, I came across DC Property Maintenance, LLC while looking at snow removal companies in Essex Junction and saw you've been going since 2014."
+ },
+ {
+  "place_id": "ChIJ862ZFS5uykwR4AMv9dDenpU",
+  "business_name": "Lund Landscaping Services Inc",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(802) 879-1353",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/vt/colchester/profile/landscape-maintenance/lund-landscaping-svc-inc-0021-175845",
+    "quote": "Phone: (802) 879-1353"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Maintenance"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Maintenance",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "9 Google reviews (Google Business Profile, 2026-12-08)"
+ }
+]

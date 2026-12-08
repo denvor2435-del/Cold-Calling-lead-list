@@ -126,7 +126,9 @@
       "principal",
       "proprietor",
       "managing member",
-      "operator"
+      "operator",
+      "member",
+      "partner"
     ],
     "owner_source_types_accepted": [
       "company_website",
@@ -170,15 +172,19 @@
   "delivery": {
     "email_to": "OWNER_EMAIL",
     "email_subject": "DNVRLEADS | Daily Verified Lead List | {date}",
-    "google_drive_folder_name": "DNVRLEADS \u2013 US Snow Removal",
+    "google_drive_folder_name": "DNVRLEADS – US Snow Removal",
     "fallback": "commit files to the repo and send a push notification",
     "google_drive_folder_id": "18e0CzZt5_bBmLstu2bSeMokgbG_upqaY",
-    "_drive_note": "When the niche changes, SCOUT creates a new folder 'DNVRLEADS \u2013 US <niche label>' and stores its id here."
+    "_drive_note": "When the niche changes, SCOUT creates a new folder 'DNVRLEADS – US <niche label>' and stores its id here."
   },
   "compliance": {
     "auto_contact": false,
     "dnc_check_required_before_dialling": true,
     "suppression_file": "leads/master/suppression.csv",
     "notes": "B2B calls are not automatically exempt from TCPA / state rules (e.g. some state mini-TCPA and DNC laws cover businesses, and cell numbers used for business can be on the National DNC). Scrub against the National DNC and the state lists before dialling, honour opt-outs immediately (add them to the suppression file), and call only within 8am-9pm prospect local time."
+  },
+  "call_list": {
+    "fill_to_target_with_unverified_owner": true,
+    "_note": "Account owner's instruction (2026-12-08): the call list must reach the daily target. Rows are ordered: verified owner + owner line, verified owner + general line, then real business numbers published on the Google Business Profile with Owner Name left blank (ask for the owner). Names are never guessed. Set false to deliver verified owners only."
   }
 }

@@ -17,7 +17,7 @@ import argparse, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import scout_common as sc
 
-OWNER_TITLE = re.compile(r"\b(owner|co-owner|founder|co-founder|president|ceo|principal|proprietor|managing member|operator)\b", re.I)
+OWNER_TITLE = re.compile(r"\b(owner|co-owner|founder|co-founder|president|ceo|principal|proprietor|managing member|member|partner|operator)\b", re.I)
 ENTRY = re.compile(r"^(?:(?:Mr|Mrs|Ms|Miss|Dr)\.?\s+)?(?P<name>[^,]+?)\s*,\s*(?P<title>.+)$")
 
 
@@ -25,7 +25,8 @@ def parse_entry(s):
     m = ENTRY.match((s or "").strip())
     if not m:
         return None
-    name = re.sub(r"\s+", " ", m.group("name")).strip()
+    name = re.sub(r"\([^)]*\)|\"[^\"]*\"|\u201c[^\u201d]*\u201d", " ", m.group("name"))  # drop nicknames
+    name = re.sub(r"\s+", " ", name).strip()
     return name, m.group("title").strip()
 
 
@@ -39,10 +40,18 @@ def build(lead, b, cfg):
     if not b.get("loaded"):
         rec["notes"] = "BBB profile not loaded"
         return rec
-    rec["active"] = not bool(b.get("out_of_business"))
+    oob = b.get("out_of_business")
+    if isinstance(oob, str):  # readers sometimes write "not marked" / "no" instead of false
+        oob = bool(re.search(r"out of business|closed|inactive", oob, re.I)) and not re.search(r"\bnot\b|\bno\b", oob, re.I)
+    rec["active"] = not bool(oob)
+    for f in ("business_management", "principal_contacts", "customer_contacts"):
+        if isinstance(b.get(f), str):  # "A, Owner; B, Secretary" -> list
+            b[f] = [x.strip() for x in b[f].split(";") if x.strip()]
     core = re.compile(cfg["niche"]["core_regex"], re.I)
     blob = " ".join(b.get("categories") or []) + " " + (b.get("description_quote") or "") + " " + (b.get("bbb_business_name") or "")
-    rec["in_niche"] = bool(core.search(blob) or core.search(lead["business_name"]))
+    # True only with evidence; BBB categories often omit snow work, so absence is not proof of off-niche
+    if core.search(blob) or core.search(lead["business_name"]):
+        rec["in_niche"] = True
     rec["niche_evidence"] = ("BBB: " + (b.get("description_quote") or ", ".join(b.get("categories") or [])))[:300]
     rec["services"] = [c for c in (b.get("categories") or [])][:6]
     if "commercial" in blob.lower():
@@ -51,7 +60,7 @@ def build(lead, b, cfg):
     for field in ("business_management", "principal_contacts"):
         for e in b.get(field) or []:
             p = parse_entry(e)
-            if p and OWNER_TITLE.search(p[1]) and not re.search(r"registered agent|organizer", p[1], re.I):
+            if p and OWNER_TITLE.search(p[1]) and not re.search(r"registered agent|organizer|vice|assistant", p[1], re.I):
                 owner = owner or (p[0], p[1], e)
     if owner:
         rec["owner_full_name"], rec["owner_role"] = owner[0], owner[1]
