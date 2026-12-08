@@ -100,5 +100,53 @@
    "not bathroom": 135,
    "under 15 reviews": 228
   }
+ },
+ {
+  "api_requests": 310,
+  "date": "2026-12-08",
+  "new": 212,
+  "per_town": {
+   "Aberdeen": 5,
+   "Belfast": 13,
+   "Blackpool": 11,
+   "Bolton": 11,
+   "Bournemouth": 11,
+   "Cambridge": 4,
+   "Chelmsford": 4,
+   "Chester": 6,
+   "Colchester": 6,
+   "Doncaster": 5,
+   "Huddersfield": 7,
+   "Hull": 8,
+   "Ipswich": 5,
+   "Luton": 5,
+   "Middlesbrough": 7,
+   "Northampton": 7,
+   "Norwich": 8,
+   "Oxford": 6,
+   "Peterborough": 11,
+   "Plymouth": 7,
+   "Poole": 1,
+   "Preston": 5,
+   "Solihull": 4,
+   "Southport": 5,
+   "Stockport": 5,
+   "Sunderland": 8,
+   "Swindon": 6,
+   "Wakefield": 9,
+   "Warrington": 8,
+   "Wigan": 7,
+   "York": 7
+  },
+  "reasons": {
+   "brand/showroom/repairs": 184,
+   "duplicate": 29,
+   "full bathroom fit not shown": 354,
+   "kept": 212,
+   "no phone": 116,
+   "not UK": 13,
+   "not bathroom": 268,
+   "under 15 reviews": 489
+  }
  }
 ]
