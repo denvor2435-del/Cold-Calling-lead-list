@@ -82,3 +82,8 @@ numbers a day). The daily CSV is filled in this order, up to `daily_target`:
 Unused `number_only` rows carry over to the next day. Hard rejects (inactive, off-niche, franchise, no phone, opt-out)
 never enter the call list. To reach 200 a day, discovery needs about 75 Places requests (≈ $2.60/day list price, inside the
 free 1,000/month for ~13 days); `budget.places_api_max_requests_per_day` stays at 33 until the owner approves more.
+
+## Daily Google Sheet (owner's preferred format)
+
+Every day, create ONE Google Sheet in the Drive folder: "DNVRLEADS <date> – 200 Call List", made by uploading the call list CSV
+with conversion on (single tab: Owner Name | Phone | Business Name). Put its link at the top of the daily email.
