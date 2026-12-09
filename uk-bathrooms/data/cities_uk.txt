@@ -76,3 +76,58 @@ Rhyl
 Colwyn Bay
 Dundee
 Inverness
+# added 2026-12-09 (next-largest towns not yet searched)
+Southend-on-Sea
+Slough
+Watford
+Basildon
+Crawley
+Maidstone
+Worcester
+Telford
+Rotherham
+Barnsley
+Halifax
+Blackburn
+Burnley
+Oldham
+Rochdale
+Salford
+Bury
+Mansfield
+Chesterfield
+Grimsby
+Bedford
+Basingstoke
+Guildford
+Woking
+St Albans
+High Wycombe
+Stevenage
+Harlow
+Hemel Hempstead
+Aylesbury
+Tunbridge Wells
+Canterbury
+Ashford
+Hastings
+Shrewsbury
+Stafford
+Hereford
+Darlington
+Durham
+Carlisle
+Lancaster
+Rugby
+Leamington Spa
+Kettering
+Salisbury
+Winchester
+Yeovil
+Wrexham
+Stirling
+Perth
+Paisley
+Ayr
+Falkirk
+Londonderry
