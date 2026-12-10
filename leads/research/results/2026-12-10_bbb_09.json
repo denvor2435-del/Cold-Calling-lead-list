@@ -1,0 +1,200 @@
+[
+ {
+  "place_id": "ChIJl_tpi5DzNIgRqQDeyjQzRe0",
+  "business_name": "AGS Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/pa/pittsburgh/profile/landscape-contractors/ags-landscaping-llc-0141-71088436",
+    "quote": "Ms. Jackie Clarke, Co-Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(412) 969-5734",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/pittsburgh/profile/landscape-contractors/ags-landscaping-llc-0141-71088436",
+    "quote": "Phone: (412) 969-5734"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/pa/pittsburgh/profile/landscape-contractors/ags-landscaping-llc-0141-71088436",
+   "quote": "Customer Contacts: Ms. Jackie Clarke, Co-Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Jackie Clarke",
+  "owner_role": "Co-Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Jackie, I came across AGS Landscaping while looking at snow removal companies in Pittsburgh."
+ },
+ {
+  "place_id": "ChIJGb1d0Hb6NIgRtBvSVQyIrao",
+  "business_name": "Dirt Works Excavation Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/pa/clairton/profile/excavating-contractors/dirt-works-landscape-excavation-llc-0141-71037747",
+    "quote": "Mr. Brian Patter, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(412) 770-5334",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/clairton/profile/excavating-contractors/dirt-works-landscape-excavation-llc-0141-71037747",
+    "quote": "Phone: (412) 770-5334"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/pa/clairton/profile/excavating-contractors/dirt-works-landscape-excavation-llc-0141-71037747",
+   "quote": "Customer Contacts: Mr. Brian Patter, Owner (sole customer contact)"
+  },
+  "services": [
+   "Excavating Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: specializes in excavation, landscaping, retaining walls, hydroseeding and concrete services.",
+  "owner_full_name": "Brian Patter",
+  "owner_role": "Owner",
+  "facebook": "https://www.facebook.com/dirtworks.excavation1",
+  "instagram": "https://www.instagram.com/dirtworks_excinc/",
+  "linkedin": "",
+  "opening": "Hey Brian, I came across Dirt Works Excavation Inc. while looking at snow removal companies in Pittsburgh and saw you've been going since 2017."
+ },
+ {
+  "place_id": "ChIJCUOcGk_zNIgR7y5mPGJW12o",
+  "business_name": "Sage Lawn and Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/pa/pittsburgh/profile/lawn-care/sage-lawn-and-landscaping-0141-71112337",
+    "quote": "Mr. Matt Puwalowski, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(412) 390-4106",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/pittsburgh/profile/lawn-care/sage-lawn-and-landscaping-0141-71112337",
+    "quote": "Phone: (412) 390-4106"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/pa/pittsburgh/profile/lawn-care/sage-lawn-and-landscaping-0141-71112337",
+   "quote": "Customer Contacts: Mr. Matt Puwalowski, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "owner_full_name": "Matt Puwalowski",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "20 Google reviews (Google Business Profile, 2026-12-10)",
+  "opening": "Hey Matt, I came across Sage Lawn and Landscaping in Pittsburgh and saw you've got a 4.8-star rating on Google, but only 20 reviews so far."
+ },
+ {
+  "place_id": "ChIJiX0PvqBZNIgRz0-iLyGrueI",
+  "business_name": "G's Landscaping",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(412) 726-0035",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/carnegie/profile/window-cleaning/gs-landscaping-supply-0141-71021579",
+    "quote": "Phone: (412) 726-0035"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Window Cleaning"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Window Cleaning",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "18 Google reviews (Google Business Profile, 2026-12-10)"
+ },
+ {
+  "place_id": "ChIJU6FXpJxbCkcRB5YgUctMTQY",
+  "business_name": "RMK Concrete Services",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/pa/pittsburgh/profile/mason-contractors/rmk-concrete-services-0141-71134608",
+    "quote": "Mr. Ryan Kelley, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(352) 978-5567",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/pittsburgh/profile/mason-contractors/rmk-concrete-services-0141-71134608",
+    "quote": "Phone: (352) 978-5567"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/pa/pittsburgh/profile/mason-contractors/rmk-concrete-services-0141-71134608",
+   "quote": "Customer Contacts: Mr. Ryan Kelley, Owner (sole customer contact)"
+  },
+  "services": [
+   "Mason Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: RMK Services LLC specializes in masonry and concrete services, including patios, driveways, foundations,",
+  "owner_full_name": "Ryan Kelley",
+  "owner_role": "Owner",
+  "facebook": "https://www.facebook.com/profile.php?id=61579140219223",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Ryan, I came across RMK Concrete Services while looking at snow removal companies in Pittsburgh and saw you've been going since 2025."
+ },
+ {
+  "place_id": "ChIJn0Hsgjj6NIgR4nkWPX-vto4",
+  "business_name": "Zalar's LLC",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(412) 848-5889",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/pleasant-hls/profile/landscape-contractors/zalars-llc-0141-71010096",
+    "quote": "Phone: (412) 848-5889"
+   },
+   {
+    "number": "(412) 401-6554",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/pleasant-hls/profile/landscape-contractors/zalars-llc-0141-71010096",
+    "quote": "Other Phone: (412) 401-6554"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "9 Google reviews (Google Business Profile, 2026-12-10)"
+ }
+]

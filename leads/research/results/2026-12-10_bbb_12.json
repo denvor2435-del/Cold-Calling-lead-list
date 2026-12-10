@@ -1,0 +1,39 @@
+[
+ {
+  "place_id": "ChIJm7d_v63n5okRYyWvS0jn0Uo",
+  "business_name": "A & M Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/springfield/profile/landscape-contractors/am-landscaping-0261-325163",
+    "quote": "Mr. Anthony Daniele, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(413) 262-6423",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/springfield/profile/landscape-contractors/am-landscaping-0261-325163",
+    "quote": "Phone: (413) 262-6423"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/springfield/profile/landscape-contractors/am-landscaping-0261-325163",
+   "quote": "Customer Contacts: Mr. Anthony Daniele, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Anthony Daniele",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "15 Google reviews (Google Business Profile, 2026-12-10)",
+  "opening": "Hey Anthony, I came across A & M Landscaping in Springfield and saw you've got a 3.9-star rating on Google, but only 15 reviews so far."
+ }
+]

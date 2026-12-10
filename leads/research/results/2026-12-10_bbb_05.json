@@ -1,0 +1,459 @@
+[
+ {
+  "place_id": "ChIJ-zMeCXqtD4gRgu1dCsUzSr8",
+  "business_name": "Just Live Lawn and Snow",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(630) 626-1949",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/medinah/profile/lawn-care/just-live-lawn-and-snow-0654-1000127873",
+    "quote": "Phone: (630) 626-1949"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Care"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Lawn Care",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "24 Google reviews (Google Business Profile, 2026-12-10)"
+ },
+ {
+  "place_id": "ChIJtd_NtQisD4gRjLO-V1k5jvo",
+  "business_name": "Home Pride Landscape & Design",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(630) 401-8558",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/roselle/profile/landscape-contractors/home-pride-landscape-design-0654-1000151792",
+    "quote": "Phone: (630) 401-8558"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJU6MXUEapD4gRmgJNZce7viU",
+  "business_name": "Naturescape Lawn and Landscape Care",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Todd A. Furry, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(414) 533-0366",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Phone: (414) 533-0366"
+   },
+   {
+    "number": "(414) 425-4331",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (414) 425-4331"
+   },
+   {
+    "number": "(608) 270-9740",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (608) 270-9740"
+   },
+   {
+    "number": "(262) 884-4939",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (262) 884-4939"
+   },
+   {
+    "number": "(715) 298-2030",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (715) 298-2030"
+   },
+   {
+    "number": "(262) 361-3795",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (262) 361-3795"
+   },
+   {
+    "number": "(920) 922-3400",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (920) 922-3400"
+   },
+   {
+    "number": "(920) 499-7233",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (920) 499-7233"
+   },
+   {
+    "number": "(715) 318-4510",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (715) 318-4510"
+   },
+   {
+    "number": "(608) 373-5872",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (608) 373-5872"
+   },
+   {
+    "number": "(319) 366-0040",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (319) 366-0040"
+   },
+   {
+    "number": "(563) 386-1609",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (563) 386-1609"
+   },
+   {
+    "number": "(847) 923-1961",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (847) 923-1961"
+   },
+   {
+    "number": "(815) 282-0701",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (815) 282-0701"
+   },
+   {
+    "number": "(815) 725-2800",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (815) 725-2800"
+   },
+   {
+    "number": "(630) 530-8885",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (630) 530-8885"
+   },
+   {
+    "number": "(309) 263-2561",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (309) 263-2561"
+   },
+   {
+    "number": "(317) 577-2717",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (317) 577-2717"
+   },
+   {
+    "number": "(317) 865-3407",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (317) 865-3407"
+   },
+   {
+    "number": "(765) 474-0641",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (765) 474-0641"
+   },
+   {
+    "number": "(219) 472-6414",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (219) 472-6414"
+   },
+   {
+    "number": "(859) 721-1455",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (859) 721-1455"
+   },
+   {
+    "number": "(502) 493-4524",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (502) 493-4524"
+   },
+   {
+    "number": "(763) 383-8489",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (763) 383-8489"
+   },
+   {
+    "number": "(651) 994-1995",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (651) 994-1995"
+   },
+   {
+    "number": "(864) 881-3096",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (864) 881-3096"
+   },
+   {
+    "number": "(865) 268-4068",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (865) 268-4068"
+   },
+   {
+    "number": "(269) 358-8677",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (269) 358-8677"
+   },
+   {
+    "number": "(770) 731-8687",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (770) 731-8687"
+   },
+   {
+    "number": "(616) 425-5510",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (616) 425-5510"
+   },
+   {
+    "number": "(515) 512-1010",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (515) 512-1010"
+   },
+   {
+    "number": "(402) 403-5787",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (402) 403-5787"
+   },
+   {
+    "number": "(847) 855-8703",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (847) 855-8703"
+   },
+   {
+    "number": "(630) 348-6482",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (630) 348-6482"
+   },
+   {
+    "number": "(217) 529-5999",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (217) 529-5999"
+   },
+   {
+    "number": "(574) 406-7406",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (574) 406-7406"
+   },
+   {
+    "number": "(920) 788-2404",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (920) 788-2404"
+   },
+   {
+    "number": "(262) 532-4132",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (262) 532-4132"
+   },
+   {
+    "number": "(636) 888-4242",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (636) 888-4242"
+   },
+   {
+    "number": "(919) 355-3395",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (919) 355-3395"
+   },
+   {
+    "number": "(920) 547-2121",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (920) 547-2121"
+   },
+   {
+    "number": "(763) 316-3633",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (763) 316-3633"
+   },
+   {
+    "number": "(618) 726-8777",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/wi/muskego/profile/lawn-maintenance/naturescape-lawn-and-landscape-care-0694-15000704",
+    "quote": "Other Phone: (618) 726-8777"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Lawn Maintenance",
+   "Tree Services",
+   "Landscape Maintenance",
+   "Lawn Care",
+   "Landscaping Clean Up",
+   "Snow Removal Services",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Naturescape Lawn and Landscape Care headquarted in Muskego, WI. offers lawn care and snow removal services.",
+  "owner_full_name": "Todd A. Furry",
+  "owner_role": "President",
+  "facebook": "https://www.facebook.com/naturescapelawncare",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Todd, I came across Naturescape Lawn and Landscape Care while looking at snow removal companies in Schaumburg and saw you've been going since 1985."
+ },
+ {
+  "place_id": "ChIJ1-eZ0b4aD4gR57tqjQnZHbU",
+  "business_name": "Great Lakes Snow Systems",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/il/elgin/profile/commercial-snow-removal-service/great-lakes-snow-systems-0654-88157560",
+    "quote": "Mr. Howard Meyers, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(847) 742-7669",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/elgin/profile/commercial-snow-removal-service/great-lakes-snow-systems-0654-88157560",
+    "quote": "Phone: (847) 742-7669"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/il/elgin/profile/commercial-snow-removal-service/great-lakes-snow-systems-0654-88157560",
+   "quote": "Customer Contacts: Mr. Howard Meyers, President (sole customer contact)"
+  },
+  "services": [
+   "Commercial Snow Removal Services",
+   "Snow Removal Services",
+   "Snow Melting Systems",
+   "Ice Melting Equipment",
+   "Commercial (per BBB)"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: COMMERCIAL ONLY SNOW PLOWING.",
+  "owner_full_name": "Howard Meyers",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "16 Google reviews (Google Business Profile, 2026-12-10)",
+  "opening": "Hey Howard, I came across Great Lakes Snow Systems in Elgin and saw you've got a 4.6-star rating on Google, but only 16 reviews so far."
+ },
+ {
+  "place_id": "ChIJqRU3pl6kD4gRiWaMx5o5HYk",
+  "business_name": "Complete Lawn And Snow Services Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/il/rolling-meadows/profile/landscape-contractors/class-landscaping-0654-88217015",
+    "quote": "Paul Munagian, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(847) 776-7287",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/rolling-meadows/profile/landscape-contractors/class-landscaping-0654-88217015",
+    "quote": "Phone: (847) 776-7287"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/il/rolling-meadows/profile/landscape-contractors/class-landscaping-0654-88217015",
+   "quote": "Customer Contacts: Paul Munagian, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Paul Munagian",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "17 Google reviews (Google Business Profile, 2026-12-10)",
+  "opening": "Hey Paul, I came across Complete Lawn And Snow Services Inc. in Palatine and saw you've got a 4.8-star rating on Google, but only 17 reviews so far."
+ },
+ {
+  "place_id": "ChIJMZNqwYgHD4gRSzeRrgSwXOQ",
+  "business_name": "Inspire Outdoor Living, Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/il/bartlett/profile/landscape-contractors/inspire-outdoor-living-inc-0654-1000039202",
+    "quote": "Mr. Edvin Lopez, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(630) 888-9271",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/il/bartlett/profile/landscape-contractors/inspire-outdoor-living-inc-0654-1000039202",
+    "quote": "Phone: (630) 888-9271"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/il/bartlett/profile/landscape-contractors/inspire-outdoor-living-inc-0654-1000039202",
+   "quote": "Customer Contacts: Mr. Edvin Lopez, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors",
+   "Paving Contractors",
+   "Patios and Decks"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Inspire Outdoor Living, Inc. is a landscaping and Hardscaping contractor.",
+  "owner_full_name": "Edvin Lopez",
+  "owner_role": "President",
+  "facebook": "https://www.facebook.com/YourInspireCompany/",
+  "instagram": "https://www.instagram.com/inspireoutdoorlivinginc/?hl=en",
+  "linkedin": "https://www.linkedin.com/company/inspire-outdoor-living-inc/posts/?feedView=all",
+  "opening": "Hey Edvin, I came across Inspire Outdoor Living, Inc. while looking at snow removal companies in Bartlett and saw you've been going since 2020."
+ }
+]

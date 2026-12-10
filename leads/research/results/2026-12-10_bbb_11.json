@@ -1,0 +1,228 @@
+[
+ {
+  "place_id": "ChIJl0b_gy6NNIgR5RAf76jeF2U",
+  "business_name": "Leo's Landscaping LLC",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/pa/glenshaw/profile/landscape-contractors/leos-landscaping-llc-0141-71022153",
+    "quote": "Mr. Joe Leo, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(412) 779-7662",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/glenshaw/profile/landscape-contractors/leos-landscaping-llc-0141-71022153",
+    "quote": "Other Phone: (412) 779-7662"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/pa/glenshaw/profile/landscape-contractors/leos-landscaping-llc-0141-71022153",
+   "quote": "Customer Contacts: Mr. Joe Leo, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Joe Leo",
+  "owner_role": "Owner",
+  "facebook": "https://www.facebook.com/leoslandscapingllc?fref=ts",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Joe, I came across Leo's Landscaping LLC while looking at snow removal companies in Glenshaw and saw you've been going since 2011."
+ },
+ {
+  "place_id": "ChIJsyDKbQ6NNIgR14gCwkyKzEY",
+  "business_name": "Apex Landscaping & Lawncare",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/pa/glenshaw/profile/landscape-contractors/brent-trgovic-0141-71077747",
+    "quote": "Mr. Brent Trgovic, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(412) 480-1934",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/pa/glenshaw/profile/landscape-contractors/brent-trgovic-0141-71077747",
+    "quote": "Phone: (412) 480-1934"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/pa/glenshaw/profile/landscape-contractors/brent-trgovic-0141-71077747",
+   "quote": "Customer Contacts: Mr. Brent Trgovic, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Brent Trgovic",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Brent, I came across Apex Landscaping & Lawncare while looking at snow removal companies in Glenshaw, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJAQAQtRrn5okROw5TwzJ3avg",
+  "business_name": "Master Lawn Care Solution",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/springfield/profile/landscaping-clean-up/master-lawn-care-solution-0261-338076",
+    "quote": "Mr. Edjardo Ojeda, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(413) 693-8621",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/springfield/profile/landscaping-clean-up/master-lawn-care-solution-0261-338076",
+    "quote": "Phone: (413) 693-8621"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/springfield/profile/landscaping-clean-up/master-lawn-care-solution-0261-338076",
+   "quote": "Customer Contacts: Mr. Edjardo Ojeda, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscaping Clean Up"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscaping Clean Up",
+  "owner_full_name": "Edjardo Ojeda",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Edjardo, I came across Master Lawn Care Solution while looking at snow removal companies in Springfield, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJvdQCbkfn5okRKGUYVLUzBMY",
+  "business_name": "C2C Landscaping Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/indian-orchard/profile/landscape-contractors/c2c-landscaping-0261-331302",
+    "quote": "Mr. Steven Buzzell, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(413) 426-0506",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/indian-orchard/profile/landscape-contractors/c2c-landscaping-0261-331302",
+    "quote": "Phone: (413) 426-0506"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/indian-orchard/profile/landscape-contractors/c2c-landscaping-0261-331302",
+   "quote": "Customer Contacts: Mr. Steven Buzzell, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Steven Buzzell",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Steven, I came across C2C Landscaping Inc while looking at snow removal companies in Chicopee, and noticed there's no website on your Google listing."
+ },
+ {
+  "place_id": "ChIJoeOeBE7R5okR23fznvwHmIc",
+  "business_name": "Spring Valley Landscaping Inc.",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/hatfield/profile/landscape-maintenance/spring-valley-landscaping-inc-0261-250010",
+    "quote": "Mr. Jonathan Hancock, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(413) 247-0022",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/hatfield/profile/landscape-maintenance/spring-valley-landscaping-inc-0261-250010",
+    "quote": "Phone: (413) 247-0022"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/hatfield/profile/landscape-maintenance/spring-valley-landscaping-inc-0261-250010",
+   "quote": "Customer Contacts: Mr. Jonathan Hancock, President (sole customer contact)"
+  },
+  "services": [
+   "Landscape Maintenance",
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: According to information provided by the company, they offer landscaping services.",
+  "owner_full_name": "Jonathan Hancock",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opportunity": "Limited online reviews",
+  "opportunity_evidence": "17 Google reviews (Google Business Profile, 2026-12-10)",
+  "opening": "Hey Jonathan, I came across Spring Valley Landscaping Inc. in Hatfield and saw you've got a 4.3-star rating on Google, but only 17 reviews so far."
+ },
+ {
+  "place_id": "ChIJqQYQE4zn5okR31Z2NVq886Q",
+  "business_name": "Anderson Services Inc",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/ma/springfield/profile/garbage-removal/american-waste-removal-llc-0261-343889",
+    "quote": "Mr. Mark Anderson, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(413) 787-9929",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/ma/springfield/profile/garbage-removal/american-waste-removal-llc-0261-343889",
+    "quote": "Phone: (413) 787-9929"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/ma/springfield/profile/garbage-removal/american-waste-removal-llc-0261-343889",
+   "quote": "Customer Contacts: Mr. Mark Anderson, Owner (sole customer contact)"
+  },
+  "services": [
+   "Garbage Removal",
+   "Dumpster Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Garbage Removal, Dumpster Services",
+  "owner_full_name": "Mark Anderson",
+  "owner_role": "Owner",
+  "facebook": "https://facebook.com/americanwasteremovaldumpsterrental/about_profile_transparency",
+  "instagram": "",
+  "linkedin": "",
+  "website_quality": "None",
+  "opportunity": "No website",
+  "opportunity_evidence": "Google Business Profile lists no website",
+  "opening": "Hey Mark, I came across Anderson Services Inc while looking at snow removal companies in Springfield, and noticed there's no website on your Google listing."
+ }
+]
