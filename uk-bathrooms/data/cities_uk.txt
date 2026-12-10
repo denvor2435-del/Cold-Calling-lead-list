@@ -131,3 +131,68 @@ Paisley
 Ayr
 Falkirk
 Londonderry
+# added 2026-12-10 (more mid-size towns, roughly largest first)
+Chatham
+Dartford
+Gravesend
+Tonbridge
+Sevenoaks
+Folkestone
+Dover
+Margate
+Horsham
+Haywards Heath
+Reigate
+Epsom
+Chichester
+Havant
+Gosport
+Fareham
+Eastleigh
+Andover
+Bracknell
+Maidenhead
+Newbury
+Banbury
+Loughborough
+Nuneaton
+Tamworth
+Lichfield
+Cannock
+Burton upon Trent
+Macclesfield
+Crewe
+Northwich
+Runcorn
+Lytham St Annes
+Morecambe
+Kendal
+Keighley
+Dewsbury
+Pontefract
+Selby
+Bridlington
+Beverley
+Hartlepool
+Stockton-on-Tees
+Hexham
+Livingston
+Kirkcaldy
+Dunfermline
+Motherwell
+Hamilton
+East Kilbride
+Kilmarnock
+Dumfries
+Lisburn
+Bangor Northern Ireland
+Newry
+Ballymena
+Merthyr Tydfil
+Exmouth
+Barnstaple
+Newquay
+Bridgwater
+Frome
+Trowbridge
+Chippenham
