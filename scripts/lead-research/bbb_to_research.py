@@ -27,6 +27,8 @@ def parse_entry(s):
         return None
     name = re.sub(r"\([^)]*\)|\"[^\"]*\"|\u201c[^\u201d]*\u201d", " ", m.group("name"))  # drop nicknames
     name = re.sub(r"\s+", " ", name).strip()
+    if re.search(r"\b(customer|support|service|business|office|team|manager|department|staff|owner)\b", name, re.I):
+        return None  # a role/department, not a person
     return name, m.group("title").strip()
 
 

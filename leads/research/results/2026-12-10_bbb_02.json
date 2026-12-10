@@ -1,0 +1,191 @@
+[
+ {
+  "place_id": "ChIJP7LwO77hIogRWCULswHszII",
+  "business_name": "HMK Landscaping",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(517) 490-1600",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/lansing/profile/snow-removal-services/hmk-landscaping-llc-0372-90012806",
+    "quote": "Phone: (517) 490-1600"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Snow Removal Services"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Snow Removal Services",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJmTPecw3AIogR_CwKt8dzx6A",
+  "business_name": "Land Visions, Inc",
+  "owner_sources": [],
+  "phones": [
+   {
+    "number": "(517) 853-8725",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/lansing/profile/landscape-contractors/land-visions-inc-0372-49003592",
+    "quote": "Phone: (517) 853-8725"
+   }
+  ],
+  "owner_operated_evidence": null,
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: This company describes its product/service as lawn, landscaping and snow and ice management.",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": ""
+ },
+ {
+  "place_id": "ChIJoa_HrIofaoMR7c1w4GkcCNs",
+  "business_name": "Sustain Lawn & Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/lansing/profile/lawn-and-garden/sustain-lawn-landscape-0372-90069900",
+    "quote": "Mr. Eijah Motley, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(517) 515-2344",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/lansing/profile/lawn-and-garden/sustain-lawn-landscape-0372-90069900",
+    "quote": "Phone: (517) 515-2344"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/lansing/profile/lawn-and-garden/sustain-lawn-landscape-0372-90069900",
+   "quote": "Customer Contacts: Mr. Eijah Motley, Owner (sole customer contact)"
+  },
+  "services": [
+   "Lawn and Garden"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Lawn and Garden",
+  "owner_full_name": "Eijah Motley",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Eijah, I came across Sustain Lawn & Landscape while looking at snow removal companies in Holt and saw you've been going since 2018."
+ },
+ {
+  "place_id": "ChIJoWVEl0S3IogReh7HKLIpkco",
+  "business_name": "R&D Landscape",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/eaton-rapids/profile/landscape-contractors/rd-landscape-0372-38266908",
+    "quote": "Mr. Doug Reaves, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(517) 202-5543",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/eaton-rapids/profile/landscape-contractors/rd-landscape-0372-38266908",
+    "quote": "Phone: (517) 202-5543"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/eaton-rapids/profile/landscape-contractors/rd-landscape-0372-38266908",
+   "quote": "Customer Contacts: Mr. Doug Reaves, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Doug Reaves",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Doug, I came across R&D Landscape while looking at snow removal companies in Eaton Rapids and saw you've been going since 2006."
+ },
+ {
+  "place_id": "ChIJBZhZxs-9IogRZz7LFKvwJM4",
+  "business_name": "All Phases Landscaping",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/grand-ledge/profile/landscaping-clean-up/all-phases-landscaping-0372-38266931",
+    "quote": "Mr. Tim Hulbert, President"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(517) 622-2780",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/grand-ledge/profile/landscaping-clean-up/all-phases-landscaping-0372-38266931",
+    "quote": "Phone: (517) 622-2780"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/grand-ledge/profile/landscaping-clean-up/all-phases-landscaping-0372-38266931",
+   "quote": "Customer Contacts: Mr. Tim Hulbert, President (sole customer contact)"
+  },
+  "services": [
+   "Landscaping Clean Up"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "niche_evidence": "BBB: Landscaping Clean Up",
+  "owner_full_name": "Tim Hulbert",
+  "owner_role": "President",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Tim, I came across All Phases Landscaping while looking at snow removal companies in Grand Ledge and saw you've been going since 1992."
+ },
+ {
+  "place_id": "ChIJq6e9Zx24IogRpfs5cE9TBCs",
+  "business_name": "Lake State Lawn, Landscaping & Snow Removal",
+  "owner_sources": [
+   {
+    "type": "bbb_profile",
+    "url": "https://www.bbb.org/us/mi/eaton-rapids/profile/landscape-contractors/lake-state-landscaping-snow-0372-38171212",
+    "quote": "Mr. Steve Kolonich, Owner"
+   }
+  ],
+  "phones": [
+   {
+    "number": "(517) 322-2646",
+    "attributed_to": "business",
+    "source_url": "https://www.bbb.org/us/mi/eaton-rapids/profile/landscape-contractors/lake-state-landscaping-snow-0372-38171212",
+    "quote": "Phone: (517) 322-2646"
+   }
+  ],
+  "owner_operated_evidence": {
+   "url": "https://www.bbb.org/us/mi/eaton-rapids/profile/landscape-contractors/lake-state-landscaping-snow-0372-38171212",
+   "quote": "Customer Contacts: Mr. Steve Kolonich, Owner (sole customer contact)"
+  },
+  "services": [
+   "Landscape Contractors"
+  ],
+  "notes": "source: BBB profile + Google Business Profile",
+  "active": true,
+  "in_niche": true,
+  "niche_evidence": "BBB: Landscape Contractors",
+  "owner_full_name": "Steve Kolonich",
+  "owner_role": "Owner",
+  "facebook": "",
+  "instagram": "",
+  "linkedin": "",
+  "opening": "Hey Steve, I came across Lake State Lawn, Landscaping & Snow Removal while looking at snow removal companies in Eaton Rapids."
+ }
+]
