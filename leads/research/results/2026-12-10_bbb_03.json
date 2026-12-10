@@ -111,10 +111,11 @@
     "quote": "Phone: (612) 366-9183"
    }
   ],
+  "owner_operated_evidence": null,
   "services": [
    "Lawn Maintenance"
   ],
-  "notes": "source: BBB profile + Google Business Profile; BBB lists 'Customer Support, Owner' (not a person) - owner not verified",
+  "notes": "source: BBB profile + Google Business Profile",
   "active": true,
   "niche_evidence": "BBB: Lawn Maintenance",
   "facebook": "",
