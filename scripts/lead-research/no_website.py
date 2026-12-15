@@ -10,6 +10,11 @@ CITIES = ["Houston, TX", "Dallas, TX", "San Antonio, TX", "Austin, TX", "Fort Wo
           "Orlando, FL", "Miami, FL", "Columbus, OH", "Indianapolis, IN", "Chicago, IL", "Detroit, MI", "Kansas City, MO",
           "St. Louis, MO", "Oklahoma City, OK", "Denver, CO", "Los Angeles, CA", "San Diego, CA", "Sacramento, CA",
           "Philadelphia, PA", "Baltimore, MD", "Birmingham, AL", "New Orleans, LA", "Louisville, KY", "Albuquerque, NM"]
+WEAK = re.compile(r"wixsite\.com|weebly\.com|godaddysites\.com|business\.site|square\.site|squarespace\.com|"
+                  r"webs\.com|yolasite\.com|site123\.me|jimdosite\.com|homeadvisor\.com|angi\.com|thumbtack\.com|"
+                  r"nextdoor\.com|mapquest\.com|yellowpages\.com|bbb\.org|/pages?/", re.I)
+FRANCHISE = re.compile(r"davey|bartlett|savatree|monster tree|aspen tree|asplundh|wright tree|arborwell|"
+                       r"ruppert|brightview|got junk|college hunks|junk king|neighborly", re.I)
 SOCIAL = re.compile(r"facebook\.com|instagram\.com|yelp\.com|tiktok\.com|linktr\.ee|business\.site|g\.page", re.I)
 FIELDS = ",".join("places." + f for f in ["id", "displayName", "formattedAddress", "nationalPhoneNumber", "websiteUri",
                                          "rating", "userRatingCount", "businessStatus", "googleMapsUri"])
@@ -25,6 +30,7 @@ def search(q):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("niche"); ap.add_argument("--max-requests", type=int, default=33)
     ap.add_argument("--min-reviews", type=int, default=5)
+    ap.add_argument("--keep-websites", action="store_true", help="also keep businesses with a website (no-website first)")
     ap.add_argument("--cities-file", help="one 'City, ST' per line (default: big US metros)"); a = ap.parse_args()
     cities = [l.strip() for l in open(a.cities_file) if l.strip() and not l.startswith("#")] if a.cities_file else CITIES
     cfg, con, date = sc.load_config(), sc.db(), sc.run_date()
@@ -39,32 +45,39 @@ def main():
         for row in csv.DictReader(open(f, newline="", encoding="utf-8", errors="ignore")):
             p = sc.e164_us(row.get("Phone") or row.get("phone") or "")
             if p: seen.add(p)
-    out, used, stats = [], 0, {}
+    out, used, stats, raw = [], 0, {}, []
     for city in cities[:n]:
         used += 1
-        for p in search(f"{a.niche} in {city}"):
+        res = search(f"{a.niche} in {city}")
+        raw.append({"city": city, "places": res})
+        for p in res:
             web = p.get("websiteUri") or ""
             phone = sc.e164_us(p.get("nationalPhoneNumber") or "")
             addr = p.get("formattedAddress") or ""
             why = ("closed" if p.get("businessStatus", "OPERATIONAL") != "OPERATIONAL" else
-                   "has website" if web and not SOCIAL.search(web) else "no phone" if not phone else
-                   "toll-free" if sc.is_toll_free(phone) else "not US" if not addr.endswith("USA") else
+                   "franchise" if FRANCHISE.search(p["displayName"]["text"]) else
+                   "has website" if web and not SOCIAL.search(web) and not a.keep_websites else "no phone" if not phone else
+                   "toll-free" if sc.is_toll_free(phone) else "not US" if not sc.parse_us_address(addr)[1] else
                    f"under {a.min_reviews} reviews" if (p.get("userRatingCount") or 0) < a.min_reviews else
                    "duplicate" if phone in seen else "")
             stats[why or "kept"] = stats.get(why or "kept", 0) + 1
             if why: continue
             seen.add(phone)
-            m = re.search(r",\s*([^,]+),\s*([A-Z]{2})\s+\d{5}", addr)
+            pc, ps, _ = sc.parse_us_address(addr)
             out.append({"Business Name": p["displayName"]["text"], "Phone": phone,
-                        "City": m.group(1) if m else city.split(",")[0], "State": m.group(2) if m else city.split(", ")[1],
+                        "City": pc or city.split(",")[0], "State": ps or city.split(", ")[1],
                         "Google Rating": p.get("rating", ""), "Google Reviews": p.get("userRatingCount", 0),
-                        "Web Presence": ("Social page only: " + web) if web else "None",
+                        "Web Presence": ("None" if not web else "Social/directory page only: " + web if SOCIAL.search(web)
+                                         else "Free builder / directory site: " + web if WEAK.search(web) else "Website: " + web),
                         "Google Maps": p.get("googleMapsUri", "")})
-    out.sort(key=lambda r: -r["Google Reviews"])
+    rank = lambda r: 0 if r["Web Presence"] == "None" else 1 if r["Web Presence"].startswith("Social") else \
+        2 if r["Web Presence"].startswith("Free") else 3
+    out.sort(key=lambda r: (rank(r), -r["Google Reviews"]))
     path = os.path.join(sc.ROOT, "leads", "no-website", f"{re.sub(r'[^A-Za-z]+', '_', a.niche).upper()}_{date}.csv")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0].keys()) if out else ["Business Name"]); w.writeheader(); w.writerows(out)
+    json.dump(raw, open(path.replace(".csv", "_RAW.json"), "w"))
     sc.log_run(con, date, "no_website", {"niche": a.niche, "places_api_requests": used, "kept": len(out), "filtered": stats})
     con.commit()
     print(json.dumps({"file": path, "rows": len(out), "requests": used, "filtered": stats}, indent=1))

@@ -116,7 +116,7 @@ def norm_name(name):
     return re.sub(r"[^a-z0-9]", "", s)
 
 
-ADDR = re.compile(r",\s*([^,]+),\s*([A-Z]{2})\s+(\d{5})(?:-\d{4})?(?:,\s*USA)?$")
+ADDR = re.compile(r",\s*([^,]+),\s*([A-Z]{2})\s+(\d{5})(?:-\d{4})?(?:,\s*(?:USA|United States))?$")
 
 
 def parse_us_address(addr):
