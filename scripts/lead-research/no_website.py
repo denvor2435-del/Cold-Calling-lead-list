@@ -30,6 +30,7 @@ def search(q):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("niche"); ap.add_argument("--max-requests", type=int, default=33)
     ap.add_argument("--min-reviews", type=int, default=5)
+    ap.add_argument("--approved-extra", type=int, default=0, help="extra requests the owner approved today over the cap")
     ap.add_argument("--keep-websites", action="store_true", help="also keep businesses with a website (no-website first)")
     ap.add_argument("--cities-file", help="one 'City, ST' per line (default: big US metros)"); a = ap.parse_args()
     cities = [l.strip() for l in open(a.cities_file) if l.strip() and not l.startswith("#")] if a.cities_file else CITIES
@@ -37,7 +38,7 @@ def main():
     cap = cfg["budget"]["places_api_max_requests_per_day"]
     used_today = sum(json.loads(m).get("places_api_requests", 0) for (m,) in
                      con.execute("SELECT metrics_json FROM runs WHERE date=?", (date,)))
-    n = min(a.max_requests, cap - used_today)
+    n = min(a.max_requests, cap + a.approved_extra - used_today)
     if n <= 0:
         sys.exit(f"Places cap reached for {date} ({used_today}/{cap})")
     seen = {r[0] for r in con.execute("SELECT phone_main_e164 FROM leads WHERE phone_main_e164 IS NOT NULL")}
