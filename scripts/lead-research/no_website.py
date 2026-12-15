@@ -24,7 +24,9 @@ def search(q):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("niche"); ap.add_argument("--max-requests", type=int, default=33)
-    ap.add_argument("--min-reviews", type=int, default=5); a = ap.parse_args()
+    ap.add_argument("--min-reviews", type=int, default=5)
+    ap.add_argument("--cities-file", help="one 'City, ST' per line (default: big US metros)"); a = ap.parse_args()
+    cities = [l.strip() for l in open(a.cities_file) if l.strip() and not l.startswith("#")] if a.cities_file else CITIES
     cfg, con, date = sc.load_config(), sc.db(), sc.run_date()
     cap = cfg["budget"]["places_api_max_requests_per_day"]
     used_today = sum(json.loads(m).get("places_api_requests", 0) for (m,) in
@@ -38,7 +40,7 @@ def main():
             p = sc.e164_us(row.get("Phone") or row.get("phone") or "")
             if p: seen.add(p)
     out, used, stats = [], 0, {}
-    for city in CITIES[:n]:
+    for city in cities[:n]:
         used += 1
         for p in search(f"{a.niche} in {city}"):
             web = p.get("websiteUri") or ""
