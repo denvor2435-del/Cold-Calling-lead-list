@@ -335,3 +335,146 @@ Carrickfergus
 Antrim
 Banbridge
 Armagh
+Wokingham
+Thatcham
+Hungerford
+Marlborough
+Devizes
+Warminster
+Westbury
+Calne
+Corsham
+Malmesbury
+Wells
+Glastonbury
+Street
+Shepton Mallet
+Burnham-on-Sea
+Chard
+Crewkerne
+Honiton
+Axminster
+Sidmouth
+Crediton
+Okehampton
+Tavistock
+Ivybridge
+Kingsbridge
+Dartmouth
+Teignmouth
+Dawlish
+Brixham
+Liskeard
+Saltash
+Launceston
+Bude
+Penzance
+Helston
+Redruth
+Camborne
+Hayle
+St Ives Cornwall
+Wimborne
+Ferndown
+Verwood
+Ringwood
+Christchurch
+Swanage
+Wareham
+Lymington
+New Milton
+Totton
+Hythe Hampshire
+Bishops Waltham
+Whitchurch Hampshire
+Hedge End
+Romsey
+Midhurst
+Petworth
+Arundel
+Littlehampton
+Shoreham-by-Sea
+Steyning
+Henfield
+Hailsham
+Heathfield
+Crowborough
+Uckfield
+Rye
+Tenterden
+Cranbrook
+Paddock Wood
+Edenbridge
+Westerham
+Oxted
+Caterham
+Redhill
+Dorking
+Leatherhead
+Cobham
+Weybridge
+Walton-on-Thames
+Staines
+Egham
+Windsor
+Marlow
+Henley-on-Thames
+Wallingford
+Thame
+Princes Risborough
+Tring
+Berkhamsted
+Leighton Buzzard
+Dunstable
+Ampthill
+Biggleswade
+Sandy
+Potton
+Buckingham
+Brackley
+Towcester
+Market Harborough
+Lutterworth
+Oakham
+Melton Mowbray
+Coalville
+Ashby-de-la-Zouch
+Belper
+Ripley
+Heanor
+Bakewell
+Ashbourne
+Cheadle Staffordshire
+Stone
+Market Drayton
+Whitchurch Shropshire
+Wellington Shropshire
+Bridgnorth
+Church Stretton
+Leominster
+Ross-on-Wye
+Ledbury
+Monmouth
+Chepstow
+Caldicot
+Cowbridge
+Porthcawl
+Maesteg
+Ammanford
+Llandeilo
+Cardigan
+Tenby
+Pembroke
+Newtown Powys
+Welshpool
+Llandrindod Wells
+Brecon
+Ruthin
+Denbigh
+Prestatyn
+Abergele
+Conwy
+Llangefni
+Pwllheli
+Porthmadog
+Dolgellau
