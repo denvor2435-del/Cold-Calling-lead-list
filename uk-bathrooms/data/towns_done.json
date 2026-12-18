@@ -43,6 +43,10 @@
   "date": "2026-12-17",
   "leads": 1
  },
+ "Arundel": {
+  "date": "2026-12-18",
+  "leads": 1
+ },
  "Ashford": {
   "date": "2026-12-10",
   "leads": 3
@@ -163,6 +167,10 @@
   "date": "2026-12-15",
   "leads": 0
  },
+ "Bishops Waltham": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Blackburn": {
   "date": "2026-12-09",
   "leads": 10
@@ -231,12 +239,20 @@
   "date": "2026-12-06",
   "leads": 15
  },
+ "Brixham": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Bromley": {
   "date": "2026-12-06",
   "leads": 1
  },
  "Bromsgrove": {
   "date": "2026-12-16",
+  "leads": 1
+ },
+ "Bude": {
+  "date": "2026-12-18",
   "leads": 1
  },
  "Burgess Hill": {
@@ -277,6 +293,10 @@
  },
  "Camberley": {
   "date": "2026-12-15",
+  "leads": 0
+ },
+ "Camborne": {
+  "date": "2026-12-18",
   "leads": 0
  },
  "Cambridge": {
@@ -346,6 +366,10 @@
  "Chorley": {
   "date": "2026-12-16",
   "leads": 6
+ },
+ "Christchurch": {
+  "date": "2026-12-18",
+  "leads": 1
  },
  "Cirencester": {
   "date": "2026-12-16",
@@ -419,9 +443,17 @@
   "date": "2026-12-10",
   "leads": 4
  },
+ "Dartmouth": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Daventry": {
   "date": "2026-12-14",
   "leads": 2
+ },
+ "Dawlish": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Derby": {
   "date": "2026-12-07",
@@ -559,6 +591,10 @@
   "date": "2026-12-15",
   "leads": 1
  },
+ "Ferndown": {
+  "date": "2026-12-18",
+  "leads": 1
+ },
  "Fleet": {
   "date": "2026-12-15",
   "leads": 0
@@ -635,6 +671,10 @@
   "date": "2026-12-09",
   "leads": 7
  },
+ "Hailsham": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Halifax": {
   "date": "2026-12-09",
   "leads": 2
@@ -679,13 +719,33 @@
   "date": "2026-12-15",
   "leads": 1
  },
+ "Hayle": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Haywards Heath": {
   "date": "2026-12-10",
+  "leads": 0
+ },
+ "Heathfield": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
+ "Hedge End": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
+ "Helston": {
+  "date": "2026-12-18",
   "leads": 0
  },
  "Hemel Hempstead": {
   "date": "2026-12-10",
   "leads": 2
+ },
+ "Henfield": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Hereford": {
   "date": "2026-12-10",
@@ -739,6 +799,10 @@
   "date": "2026-12-14",
   "leads": 0
  },
+ "Hythe Hampshire": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Ilkeston": {
   "date": "2026-12-14",
   "leads": 1
@@ -754,6 +818,10 @@
  "Ipswich": {
   "date": "2026-12-08",
   "leads": 5
+ },
+ "Ivybridge": {
+  "date": "2026-12-18",
+  "leads": 2
  },
  "Keighley": {
   "date": "2026-12-11",
@@ -779,6 +847,10 @@
   "date": "2026-12-15",
   "leads": 0
  },
+ "Kingsbridge": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Kingston upon Thames": {
   "date": "2026-12-06",
   "leads": 11
@@ -794,6 +866,10 @@
  "Larne": {
   "date": "2026-12-17",
   "leads": 3
+ },
+ "Launceston": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Leamington Spa": {
   "date": "2026-12-10",
@@ -834,6 +910,14 @@
  "Lisburn": {
   "date": "2026-12-11",
   "leads": 4
+ },
+ "Liskeard": {
+  "date": "2026-12-18",
+  "leads": 1
+ },
+ "Littlehampton": {
+  "date": "2026-12-18",
+  "leads": 1
  },
  "Liverpool": {
   "date": "2026-12-06",
@@ -878,6 +962,10 @@
  "Luton": {
   "date": "2026-12-08",
   "leads": 5
+ },
+ "Lymington": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Lytham St Annes": {
   "date": "2026-12-11",
@@ -935,6 +1023,10 @@
   "date": "2026-12-08",
   "leads": 7
  },
+ "Midhurst": {
+  "date": "2026-12-18",
+  "leads": 1
+ },
  "Milton Keynes": {
   "date": "2026-12-07",
   "leads": 3
@@ -958,6 +1050,10 @@
  "Neath": {
   "date": "2026-12-06",
   "leads": 3
+ },
+ "New Milton": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Newark": {
   "date": "2026-12-16",
@@ -1015,6 +1111,10 @@
   "date": "2026-12-11",
   "leads": 5
  },
+ "Okehampton": {
+  "date": "2026-12-18",
+  "leads": 2
+ },
  "Oldham": {
   "date": "2026-12-09",
   "leads": 11
@@ -1051,6 +1151,10 @@
   "date": "2026-12-16",
   "leads": 0
  },
+ "Penzance": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Perth": {
   "date": "2026-12-10",
   "leads": 1
@@ -1070,6 +1174,10 @@
  "Petersfield": {
   "date": "2026-12-15",
   "leads": 1
+ },
+ "Petworth": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Plymouth": {
   "date": "2026-12-08",
@@ -1119,6 +1227,10 @@
   "date": "2026-12-16",
   "leads": 1
  },
+ "Redruth": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Reigate": {
   "date": "2026-12-10",
   "leads": 1
@@ -1131,6 +1243,10 @@
   "date": "2026-12-09",
   "leads": 2
  },
+ "Ringwood": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Ripon": {
   "date": "2026-12-16",
   "leads": 0
@@ -1138,6 +1254,10 @@
  "Rochdale": {
   "date": "2026-12-09",
   "leads": 3
+ },
+ "Romsey": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Rotherham": {
   "date": "2026-12-09",
@@ -1171,6 +1291,10 @@
   "date": "2026-12-10",
   "leads": 3
  },
+ "Saltash": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Scarborough": {
   "date": "2026-12-09",
   "leads": 0
@@ -1194,6 +1318,10 @@
  "Shepton Mallet": {
   "date": "2026-12-17",
   "leads": 1
+ },
+ "Shoreham-by-Sea": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Shrewsbury": {
   "date": "2026-12-10",
@@ -1255,6 +1383,10 @@
   "date": "2026-12-16",
   "leads": 6
  },
+ "St Ives Cornwall": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "St Neots": {
   "date": "2026-12-15",
   "leads": 2
@@ -1269,6 +1401,10 @@
  },
  "Stevenage": {
   "date": "2026-12-10",
+  "leads": 3
+ },
+ "Steyning": {
+  "date": "2026-12-18",
   "leads": 3
  },
  "Stirling": {
@@ -1311,6 +1447,10 @@
   "date": "2026-12-14",
   "leads": 0
  },
+ "Swanage": {
+  "date": "2026-12-18",
+  "leads": 1
+ },
  "Swansea": {
   "date": "2026-12-06",
   "leads": 5
@@ -1326,6 +1466,14 @@
  "Taunton": {
   "date": "2026-12-06",
   "leads": 1
+ },
+ "Tavistock": {
+  "date": "2026-12-18",
+  "leads": 1
+ },
+ "Teignmouth": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Telford": {
   "date": "2026-12-09",
@@ -1355,6 +1503,10 @@
   "date": "2026-12-06",
   "leads": 3
  },
+ "Totton": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Trowbridge": {
   "date": "2026-12-14",
   "leads": 3
@@ -1371,6 +1523,10 @@
   "date": "2026-12-16",
   "leads": 1
  },
+ "Verwood": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Wakefield": {
   "date": "2026-12-08",
   "leads": 9
@@ -1378,6 +1534,10 @@
  "Wallasey": {
   "date": "2026-12-14",
   "leads": 11
+ },
+ "Wareham": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Warminster": {
   "date": "2026-12-17",
@@ -1423,6 +1583,10 @@
   "date": "2026-12-16",
   "leads": 2
  },
+ "Whitchurch Hampshire": {
+  "date": "2026-12-18",
+  "leads": 0
+ },
  "Whitehaven": {
   "date": "2026-12-16",
   "leads": 0
@@ -1438,6 +1602,10 @@
  "Wigan": {
   "date": "2026-12-08",
   "leads": 7
+ },
+ "Wimborne": {
+  "date": "2026-12-18",
+  "leads": 0
  },
  "Winchester": {
   "date": "2026-12-10",
